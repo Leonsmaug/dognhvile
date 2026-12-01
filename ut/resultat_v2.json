@@ -1,0 +1,3731 @@
+{
+ "laget": "2026-12-01T01:17",
+ "kilder": "NVDB API Les v4 (NLOD), Natural Earth 10m riksgrenser",
+ "dognhvileplasser": 63,
+ "med_lading_tunge": 12,
+ "lading_oppstillingsplasser": 7,
+ "lading_ovrig_ja": 6,
+ "antakelser": {
+  "terskel_fast_t": 2.5,
+  "diff_lite_lange_lt": 200,
+  "diff_stor_lange_ge": 2500,
+  "grense_m": 3000,
+  "vogntog_maks_kmt": 80,
+  "ferje_kjoretid": 0,
+  "tilkomst_maks_m": 5000,
+  "rasteplass_tilkomst_maks_m": 1000
+ },
+ "varianter": {
+  "fast_2.5_grense": {
+   "terskel": "2,5 t",
+   "grense_som_plass": true,
+   "km_er": 10911,
+   "km_hull": 1155,
+   "andel_hull": 0.1059,
+   "vtkm_andel_hull": 0.0474,
+   "antall_hull_1km": 22,
+   "antall_hull_10km": 20,
+   "klasser_10km": {
+    "blindveg": 4,
+    "mellom plasser": 16
+   },
+   "per_fylke": [
+    {
+     "fylke": "Finnmark",
+     "km": 1296,
+     "km_hull": 407,
+     "andel": 0.314
+    },
+    {
+     "fylke": "Troms",
+     "km": 642,
+     "km_hull": 120,
+     "andel": 0.187
+    },
+    {
+     "fylke": "Buskerud",
+     "km": 564,
+     "km_hull": 75,
+     "andel": 0.132
+    },
+    {
+     "fylke": "Nordland",
+     "km": 1221,
+     "km_hull": 138,
+     "andel": 0.113
+    },
+    {
+     "fylke": "Vestland",
+     "km": 1505,
+     "km_hull": 159,
+     "andel": 0.105
+    },
+    {
+     "fylke": "Agder",
+     "km": 701,
+     "km_hull": 68,
+     "andel": 0.097
+    },
+    {
+     "fylke": "Møre og Romsdal",
+     "km": 518,
+     "km_hull": 45,
+     "andel": 0.086
+    },
+    {
+     "fylke": "Rogaland",
+     "km": 534,
+     "km_hull": 43,
+     "andel": 0.081
+    },
+    {
+     "fylke": "Innlandet",
+     "km": 1433,
+     "km_hull": 74,
+     "andel": 0.052
+    },
+    {
+     "fylke": "Trøndelag",
+     "km": 848,
+     "km_hull": 23,
+     "andel": 0.028
+    },
+    {
+     "fylke": "Telemark",
+     "km": 446,
+     "km_hull": 3,
+     "andel": 0.006
+    },
+    {
+     "fylke": "Vestfold",
+     "km": 170,
+     "km_hull": 0,
+     "andel": 0.001
+    },
+    {
+     "fylke": "Akershus",
+     "km": 544,
+     "km_hull": 0,
+     "andel": 0.0
+    },
+    {
+     "fylke": "Østfold",
+     "km": 289,
+     "km_hull": 0,
+     "andel": 0.0
+    },
+    {
+     "fylke": "Oslo",
+     "km": 201,
+     "km_hull": 0,
+     "andel": 0.0
+    }
+   ],
+   "hull": [
+    {
+     "km": 313.9,
+     "spenn_t": 7.54,
+     "veger": [
+      "E69",
+      "E6",
+      "R94"
+     ],
+     "fylke": "Finnmark",
+     "klasse": "blindveg",
+     "lange_snitt": 215,
+     "vtkm": 67425,
+     "midt": [
+      25.7815,
+      71.1678
+     ],
+     "id": 1
+    },
+    {
+     "km": 119.9,
+     "spenn_t": 4.39,
+     "veger": [
+      "E10"
+     ],
+     "fylke": "Nordland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 374,
+     "vtkm": 44903,
+     "midt": [
+      14.5653,
+      68.237
+     ],
+     "id": 2
+    },
+    {
+     "km": 85.7,
+     "spenn_t": 3.72,
+     "veger": [
+      "E16"
+     ],
+     "fylke": "Innlandet",
+     "klasse": "mellom plasser",
+     "lange_snitt": 370,
+     "vtkm": 31677,
+     "midt": [
+      9.9459,
+      60.6123
+     ],
+     "id": 3
+    },
+    {
+     "km": 79.9,
+     "spenn_t": 3.69,
+     "veger": [
+      "R7"
+     ],
+     "fylke": "Vestland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 232,
+     "vtkm": 18585,
+     "midt": [
+      7.3994,
+      60.3857
+     ],
+     "id": 4
+    },
+    {
+     "km": 67.0,
+     "spenn_t": 4.55,
+     "veger": [
+      "E75"
+     ],
+     "fylke": "Finnmark",
+     "klasse": "blindveg",
+     "lange_snitt": 100,
+     "vtkm": 6687,
+     "midt": [
+      31.1035,
+      70.3741
+     ],
+     "id": 5
+    },
+    {
+     "km": 66.4,
+     "spenn_t": 4.03,
+     "veger": [
+      "E10",
+      "R83"
+     ],
+     "fylke": "Troms",
+     "klasse": "mellom plasser",
+     "lange_snitt": 797,
+     "vtkm": 52948,
+     "midt": [
+      16.5088,
+      68.8078
+     ],
+     "id": 6
+    },
+    {
+     "km": 53.4,
+     "spenn_t": 4.04,
+     "veger": [
+      "E8"
+     ],
+     "fylke": "Troms",
+     "klasse": "blindveg",
+     "lange_snitt": 892,
+     "vtkm": 47637,
+     "midt": [
+      18.9044,
+      69.6789
+     ],
+     "id": 7
+    },
+    {
+     "km": 48.7,
+     "spenn_t": 3.21,
+     "veger": [
+      "R41"
+     ],
+     "fylke": "Agder",
+     "klasse": "mellom plasser",
+     "lange_snitt": 165,
+     "vtkm": 8040,
+     "midt": [
+      8.4784,
+      58.7512
+     ],
+     "id": 8
+    },
+    {
+     "km": 44.9,
+     "spenn_t": 3.13,
+     "veger": [
+      "E136"
+     ],
+     "fylke": "Møre og Romsdal",
+     "klasse": "mellom plasser",
+     "lange_snitt": 456,
+     "vtkm": 20489,
+     "midt": [
+      7.9309,
+      62.4285
+     ],
+     "id": 9
+    },
+    {
+     "km": 39.7,
+     "spenn_t": 3.08,
+     "veger": [
+      "R15"
+     ],
+     "fylke": "Innlandet",
+     "klasse": "mellom plasser",
+     "lange_snitt": 255,
+     "vtkm": 10126,
+     "midt": [
+      7.5079,
+      62.0265
+     ],
+     "id": 10
+    },
+    {
+     "km": 35.2,
+     "spenn_t": 3.16,
+     "veger": [
+      "R13"
+     ],
+     "fylke": "Rogaland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 154,
+     "vtkm": 5413,
+     "midt": [
+      6.3366,
+      59.3074
+     ],
+     "id": 11
+    },
+    {
+     "km": 25.4,
+     "spenn_t": 3.09,
+     "veger": [
+      "E39"
+     ],
+     "fylke": "Vestland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 447,
+     "vtkm": 11369,
+     "midt": [
+      5.5798,
+      61.1265
+     ],
+     "id": 12
+    },
+    {
+     "km": 24.1,
+     "spenn_t": 3.25,
+     "veger": [
+      "R5"
+     ],
+     "fylke": "Vestland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 395,
+     "vtkm": 9524,
+     "midt": [
+      5.0272,
+      61.6014
+     ],
+     "id": 13
+    },
+    {
+     "km": 22.4,
+     "spenn_t": 2.82,
+     "veger": [
+      "R92"
+     ],
+     "fylke": "Finnmark",
+     "klasse": "mellom plasser",
+     "lange_snitt": 113,
+     "vtkm": 2521,
+     "midt": [
+      23.8702,
+      69.2776
+     ],
+     "id": 14
+    },
+    {
+     "km": 21.6,
+     "spenn_t": 2.92,
+     "veger": [
+      "R13"
+     ],
+     "fylke": "Vestland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 263,
+     "vtkm": 5667,
+     "midt": [
+      6.6914,
+      60.3855
+     ],
+     "id": 15
+    },
+    {
+     "km": 21.4,
+     "spenn_t": 2.8,
+     "veger": [
+      "E6"
+     ],
+     "fylke": "Trøndelag",
+     "klasse": "mellom plasser",
+     "lange_snitt": 729,
+     "vtkm": 15592,
+     "midt": [
+      12.0601,
+      64.2225
+     ],
+     "id": 16
+    },
+    {
+     "km": 20.5,
+     "spenn_t": 2.83,
+     "veger": [
+      "R9"
+     ],
+     "fylke": "Agder",
+     "klasse": "mellom plasser",
+     "lange_snitt": 505,
+     "vtkm": 10361,
+     "midt": [
+      7.8082,
+      58.6111
+     ],
+     "id": 17
+    },
+    {
+     "km": 16.8,
+     "spenn_t": 3.01,
+     "veger": [
+      "R85"
+     ],
+     "fylke": "Nordland",
+     "klasse": "blindveg",
+     "lange_snitt": 343,
+     "vtkm": 5746,
+     "midt": [
+      15.4132,
+      68.7063
+     ],
+     "id": 18
+    },
+    {
+     "km": 15.4,
+     "spenn_t": 2.93,
+     "veger": [
+      "E39"
+     ],
+     "fylke": "Vestland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 384,
+     "vtkm": 5916,
+     "midt": [
+      5.5043,
+      61.0547
+     ],
+     "id": 19
+    },
+    {
+     "km": 12.5,
+     "spenn_t": 2.67,
+     "veger": [
+      "R7"
+     ],
+     "fylke": "Buskerud",
+     "klasse": "mellom plasser",
+     "lange_snitt": 606,
+     "vtkm": 7601,
+     "midt": [
+      9.8974,
+      60.2526
+     ],
+     "id": 20
+    },
+    {
+     "km": 8.3,
+     "spenn_t": 2.78,
+     "veger": [
+      "R13"
+     ],
+     "fylke": "Rogaland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 219,
+     "vtkm": 1816,
+     "midt": [
+      6.1656,
+      59.2343
+     ],
+     "id": 21
+    },
+    {
+     "km": 3.6,
+     "spenn_t": null,
+     "veger": [
+      "E6"
+     ],
+     "fylke": "Finnmark",
+     "klasse": "uten plass",
+     "lange_snitt": 0,
+     "vtkm": 0,
+     "midt": [
+      22.9318,
+      70.1234
+     ],
+     "id": 22
+    }
+   ],
+   "fri_plassering": [
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E69",
+     "xy": [
+      873703.8143963907,
+      7855458.737091389
+     ],
+     "km_fjernet": 267.5,
+     "km_igjen": 887.8
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E10",
+     "xy": [
+      489325.5650862202,
+      7582578.443949506
+     ],
+     "km_fjernet": 131.5,
+     "km_igjen": 756.3
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R7",
+     "xy": [
+      56263.101259192044,
+      6731243.186117042
+     ],
+     "km_fjernet": 101.9,
+     "km_igjen": 654.4
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E16",
+     "xy": [
+      229079.97911621002,
+      6703892.368312021
+     ],
+     "km_fjernet": 98.2,
+     "km_igjen": 556.2
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E10",
+     "xy": [
+      555672.2939445714,
+      7606903.49929851
+     ],
+     "km_fjernet": 69.7,
+     "km_igjen": 486.5
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E75",
+     "xy": [
+      1095329.5542062444,
+      7882974.164425865
+     ],
+     "km_fjernet": 67.0,
+     "km_igjen": 419.5
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E39",
+     "xy": [
+      7970.672664948797,
+      6820836.334315521
+     ],
+     "km_fjernet": 55.4,
+     "km_igjen": 364.1
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E8",
+     "xy": [
+      661521.5118295529,
+      7722789.0064547
+     ],
+     "km_fjernet": 53.5,
+     "km_igjen": 310.6
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R41",
+     "xy": [
+      126487.39248605433,
+      6537189.223966582
+     ],
+     "km_fjernet": 49.0,
+     "km_igjen": 261.6
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E136",
+     "xy": [
+      143897.254223864,
+      6925942.796421507
+     ],
+     "km_fjernet": 45.4,
+     "km_igjen": 216.2
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R13",
+     "xy": [
+      -3145.1404333987157,
+      6599573.658671355
+     ],
+     "km_fjernet": 43.5,
+     "km_igjen": 172.7
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R15",
+     "xy": [
+      94426.38375138666,
+      6894317.802665265
+     ],
+     "km_fjernet": 39.7,
+     "km_igjen": 133.0
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E69",
+     "xy": [
+      888165.391361628,
+      7918316.215396063
+     ],
+     "km_fjernet": 35.9,
+     "km_igjen": 97.1
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R92",
+     "xy": [
+      846785.0964425479,
+      7706445.7612604145
+     ],
+     "km_fjernet": 22.4,
+     "km_igjen": 74.7
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E6",
+     "xy": [
+      359336.2502614035,
+      7126018.720627279
+     ],
+     "km_fjernet": 21.4,
+     "km_igjen": 53.3
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R9",
+     "xy": [
+      80026.29480995965,
+      6511545.243212132
+     ],
+     "km_fjernet": 21.0,
+     "km_igjen": 32.2
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R94",
+     "xy": [
+      818594.8463016655,
+      7863835.263214076
+     ],
+     "km_fjernet": 10.7,
+     "km_igjen": 21.5
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R5",
+     "xy": [
+      -6346.180484010023,
+      6866538.444643748
+     ],
+     "km_fjernet": 9.6,
+     "km_igjen": 12.0
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E6",
+     "xy": [
+      801587.0335310139,
+      7800994.272090986
+     ],
+     "km_fjernet": 3.6,
+     "km_igjen": 8.4
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E10",
+     "xy": [
+      451511.68085797457,
+      7572663.713862964
+     ],
+     "km_fjernet": 1.9,
+     "km_igjen": 6.5
+    }
+   ],
+   "rasteplass_forst": [
+    {
+     "type": "rasteplass",
+     "navn": "Skarvbergvika",
+     "veg": "EV69 S8D1 m1701 SD2 m5-105",
+     "nvdb_id": 1017152545,
+     "store_kjt": 2,
+     "xy": [
+      880936.8,
+      7868404.0
+     ],
+     "km_fjernet": 253.1,
+     "km_igjen": 902.2
+    },
+    {
+     "type": "rasteplass",
+     "navn": null,
+     "veg": "FV837 S1D1 m19-80",
+     "nvdb_id": 89248010,
+     "store_kjt": 1,
+     "xy": [
+      536567.3,
+      7595288.3
+     ],
+     "km_fjernet": 134.7,
+     "km_igjen": 767.5
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Bu",
+     "veg": "RV7 S25D1 m4713 SD1 m107-164",
+     "nvdb_id": 591243320,
+     "store_kjt": 2,
+     "xy": [
+      51815.0,
+      6731654.3
+     ],
+     "km_fjernet": 101.3,
+     "km_igjen": 666.2
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Bergsund",
+     "veg": "EV16 S45D1 m10840-10963",
+     "nvdb_id": 132238292,
+     "store_kjt": 4,
+     "xy": [
+      231144.9,
+      6697921.2
+     ],
+     "km_fjernet": 98.2,
+     "km_igjen": 568.0
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Votteskaret",
+     "veg": "EV75 S2D1 m2088 SD1 m3-107",
+     "nvdb_id": 92841737,
+     "store_kjt": 1,
+     "xy": [
+      1095344.1,
+      7882943.4
+     ],
+     "km_fjernet": 67.0,
+     "km_igjen": 501.0
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Erdal",
+     "veg": "RV5 S14D1 m4889 SD1 m4-89",
+     "nvdb_id": 456355880,
+     "store_kjt": 4,
+     "xy": [
+      11842.4,
+      6851039.3
+     ],
+     "km_fjernet": 64.9,
+     "km_igjen": 436.1
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Torvdalshalsen",
+     "veg": "EV10 S9D1 m7467 SD1 m3-144",
+     "nvdb_id": 197800045,
+     "store_kjt": 2,
+     "xy": [
+      451498.2,
+      7572611.0
+     ],
+     "km_fjernet": 61.3,
+     "km_igjen": 374.8
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Aspenes",
+     "veg": "EV8 S7D1 m10480 SD1 m5-149",
+     "nvdb_id": 91594776,
+     "store_kjt": 2,
+     "xy": [
+      674058.4,
+      7693218.3
+     ],
+     "km_fjernet": 53.5,
+     "km_igjen": 321.2
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Hauglandsfossen",
+     "veg": "RV41 S6D1 m7525 SD1 m4-140",
+     "nvdb_id": 408018302,
+     "store_kjt": 0,
+     "xy": [
+      117059.7,
+      6514801.3
+     ],
+     "km_fjernet": 49.0,
+     "km_igjen": 272.2
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Lora",
+     "veg": "EV136 S15D1 m8038 SD1 m3-161",
+     "nvdb_id": 91204073,
+     "store_kjt": 6,
+     "xy": [
+      170319.2,
+      6908189.6
+     ],
+     "km_fjernet": 45.4,
+     "km_igjen": 226.8
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Lovrabakkane I",
+     "veg": "RV13 S13D1 m2846-2895",
+     "nvdb_id": 79696405,
+     "store_kjt": 1,
+     "xy": [
+      2651.8,
+      6619692.9
+     ],
+     "km_fjernet": 43.5,
+     "km_igjen": 183.4
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Skjeringsdalen",
+     "veg": "RV15 S14D1 m9254 SD1 m18-186",
+     "nvdb_id": 78911377,
+     "store_kjt": 0,
+     "xy": [
+      94446.0,
+      6894374.8
+     ],
+     "km_fjernet": 39.7,
+     "km_igjen": 143.6
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Kargeneset",
+     "veg": "RV94 S4D1 m709 SD1 m3-87",
+     "nvdb_id": 363387907,
+     "store_kjt": 5,
+     "xy": [
+      824298.1,
+      7848025.3
+     ],
+     "km_fjernet": 29.0,
+     "km_igjen": 114.6
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Pikefossen",
+     "veg": "EV45 S7D1 m2052 SD1 m74-92",
+     "nvdb_id": 92725195,
+     "store_kjt": 2,
+     "xy": [
+      837178.5,
+      7711864.1
+     ],
+     "km_fjernet": 22.4,
+     "km_igjen": 92.2
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Koltjønna",
+     "veg": "EV6 S96D1 m1484 SD1 m3-168",
+     "nvdb_id": 87072193,
+     "store_kjt": 5,
+     "xy": [
+      371263.8,
+      7137549.1
+     ],
+     "km_fjernet": 21.4,
+     "km_igjen": 70.8
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Voilan",
+     "veg": "RV9 S7D1 m5881 SD1 m5-47",
+     "nvdb_id": 84545138,
+     "store_kjt": 1,
+     "xy": [
+      80041.9,
+      6512391.0
+     ],
+     "km_fjernet": 21.0,
+     "km_igjen": 49.8
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Veidnessletta",
+     "veg": "EV69 S4D1 m14137 SD1 m3-218",
+     "nvdb_id": 92848091,
+     "store_kjt": 4,
+     "xy": [
+      887989.5,
+      7906814.6
+     ],
+     "km_fjernet": 17.7,
+     "km_igjen": 32.0
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Bjørnnes rasteplass",
+     "veg": "EV6 S217D1 m8679 SD1 m3-197",
+     "nvdb_id": 92775338,
+     "store_kjt": 10,
+     "xy": [
+      875267.0,
+      7808131.6
+     ],
+     "km_fjernet": 14.3,
+     "km_igjen": 17.8
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Lille Skånland",
+     "veg": "EV10 S27D1 m6062 SD1 m3-107",
+     "nvdb_id": 91602646,
+     "store_kjt": 3,
+     "xy": [
+      564792.4,
+      7609979.1
+     ],
+     "km_fjernet": 7.1,
+     "km_igjen": 10.6
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E6",
+     "xy": [
+      801587.0335310139,
+      7800994.272090986
+     ],
+     "km_fjernet": 3.6,
+     "km_igjen": 7.0
+    }
+   ],
+   "rangert_etter_vogntogkm": [
+    {
+     "type": "rasteplass",
+     "navn": "Oterberget",
+     "veg": "EV10 S23D1 m9214 SD1 m3-75",
+     "nvdb_id": 89318303,
+     "store_kjt": 2,
+     "xy": [
+      544791.2,
+      7599244.1
+     ],
+     "km_fjernet": 69831.6,
+     "km_igjen": 320353.4,
+     "vtkm_fjernet": 69831.6
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Repparfjord sletta",
+     "veg": "RV94 S1D1 m6367 SD1 m4-108",
+     "nvdb_id": 844915630,
+     "store_kjt": 6,
+     "xy": [
+      847880.4,
+      7842612.4
+     ],
+     "km_fjernet": 55269.5,
+     "km_igjen": 265083.8,
+     "vtkm_fjernet": 55269.5
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Aspenes",
+     "veg": "EV8 S7D1 m10480 SD1 m5-149",
+     "nvdb_id": 91594776,
+     "store_kjt": 2,
+     "xy": [
+      674058.4,
+      7693218.3
+     ],
+     "km_fjernet": 47636.8,
+     "km_igjen": 217447.1,
+     "vtkm_fjernet": 47636.8
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Bergsund",
+     "veg": "EV16 S45D1 m10840-10963",
+     "nvdb_id": 132238292,
+     "store_kjt": 4,
+     "xy": [
+      231144.9,
+      6697921.2
+     ],
+     "km_fjernet": 39278.7,
+     "km_igjen": 178168.4,
+     "vtkm_fjernet": 39278.7
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Torvdalshalsen",
+     "veg": "EV10 S9D1 m7467 SD1 m3-144",
+     "nvdb_id": 197800045,
+     "store_kjt": 2,
+     "xy": [
+      451498.2,
+      7572611.0
+     ],
+     "km_fjernet": 33765.7,
+     "km_igjen": 144402.7,
+     "vtkm_fjernet": 33765.7
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Erdal",
+     "veg": "RV5 S14D1 m4889 SD1 m4-89",
+     "nvdb_id": 456355880,
+     "store_kjt": 4,
+     "xy": [
+      11842.4,
+      6851039.3
+     ],
+     "km_fjernet": 26809.1,
+     "km_igjen": 117593.6,
+     "vtkm_fjernet": 26809.1
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Bu",
+     "veg": "RV7 S25D1 m4713 SD1 m107-164",
+     "nvdb_id": 591243320,
+     "store_kjt": 2,
+     "xy": [
+      51815.0,
+      6731654.3
+     ],
+     "km_fjernet": 24137.8,
+     "km_igjen": 93455.8,
+     "vtkm_fjernet": 24137.8
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Lora",
+     "veg": "EV136 S15D1 m8038 SD1 m3-161",
+     "nvdb_id": 91204073,
+     "store_kjt": 6,
+     "xy": [
+      170319.2,
+      6908189.6
+     ],
+     "km_fjernet": 20488.8,
+     "km_igjen": 72967.0,
+     "vtkm_fjernet": 20488.8
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Koltjønna",
+     "veg": "EV6 S96D1 m1484 SD1 m3-168",
+     "nvdb_id": 87072193,
+     "store_kjt": 5,
+     "xy": [
+      371263.8,
+      7137549.1
+     ],
+     "km_fjernet": 15591.7,
+     "km_igjen": 57375.3,
+     "vtkm_fjernet": 15591.7
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Voilan",
+     "veg": "RV9 S7D1 m5881 SD1 m5-47",
+     "nvdb_id": 84545138,
+     "store_kjt": 1,
+     "xy": [
+      80041.9,
+      6512391.0
+     ],
+     "km_fjernet": 10360.9,
+     "km_igjen": 47014.4,
+     "vtkm_fjernet": 10360.9
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Skjeringsdalen",
+     "veg": "RV15 S14D1 m9254 SD1 m18-186",
+     "nvdb_id": 78911377,
+     "store_kjt": 0,
+     "xy": [
+      94446.0,
+      6894374.8
+     ],
+     "km_fjernet": 10125.7,
+     "km_igjen": 36888.7,
+     "vtkm_fjernet": 10125.7
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Utsiken - Turfjordhøyda",
+     "veg": "EV69 S2D1 m4677 SD1 m3-70",
+     "nvdb_id": 92846903,
+     "store_kjt": 6,
+     "xy": [
+      888161.9,
+      7918327.2
+     ],
+     "km_fjernet": 8577.0,
+     "km_igjen": 28311.7,
+     "vtkm_fjernet": 8577.0
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Hauglandsfossen",
+     "veg": "RV41 S6D1 m7525 SD1 m4-140",
+     "nvdb_id": 408018302,
+     "store_kjt": 0,
+     "xy": [
+      117059.7,
+      6514801.3
+     ],
+     "km_fjernet": 8093.7,
+     "km_igjen": 20218.0,
+     "vtkm_fjernet": 8093.7
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Lovrabakkane I",
+     "veg": "RV13 S13D1 m2846-2895",
+     "nvdb_id": 79696405,
+     "store_kjt": 1,
+     "xy": [
+      2651.8,
+      6619692.9
+     ],
+     "km_fjernet": 7228.6,
+     "km_igjen": 12989.3,
+     "vtkm_fjernet": 7228.6
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Votteskaret",
+     "veg": "EV75 S2D1 m2088 SD1 m3-107",
+     "nvdb_id": 92841737,
+     "store_kjt": 1,
+     "xy": [
+      1095344.1,
+      7882943.4
+     ],
+     "km_fjernet": 6686.6,
+     "km_igjen": 6302.7,
+     "vtkm_fjernet": 6686.6
+    }
+   ]
+  },
+  "fast_2.5_uten_grense": {
+   "terskel": "2,5 t",
+   "grense_som_plass": false,
+   "km_er": 10911,
+   "km_hull": 1908,
+   "andel_hull": 0.1749,
+   "vtkm_andel_hull": 0.0665,
+   "antall_hull_1km": 26,
+   "antall_hull_10km": 24,
+   "klasser_10km": {
+    "blindveg": 4,
+    "ved grensen": 6,
+    "mellom plasser": 14
+   },
+   "per_fylke": [
+    {
+     "fylke": "Finnmark",
+     "km": 1296,
+     "km_hull": 827,
+     "andel": 0.638
+    },
+    {
+     "fylke": "Troms",
+     "km": 642,
+     "km_hull": 226,
+     "andel": 0.352
+    },
+    {
+     "fylke": "Nordland",
+     "km": 1221,
+     "km_hull": 316,
+     "andel": 0.259
+    },
+    {
+     "fylke": "Buskerud",
+     "km": 564,
+     "km_hull": 75,
+     "andel": 0.132
+    },
+    {
+     "fylke": "Vestland",
+     "km": 1505,
+     "km_hull": 159,
+     "andel": 0.105
+    },
+    {
+     "fylke": "Agder",
+     "km": 701,
+     "km_hull": 68,
+     "andel": 0.097
+    },
+    {
+     "fylke": "Møre og Romsdal",
+     "km": 518,
+     "km_hull": 45,
+     "andel": 0.086
+    },
+    {
+     "fylke": "Rogaland",
+     "km": 534,
+     "km_hull": 43,
+     "andel": 0.081
+    },
+    {
+     "fylke": "Innlandet",
+     "km": 1433,
+     "km_hull": 99,
+     "andel": 0.069
+    },
+    {
+     "fylke": "Trøndelag",
+     "km": 848,
+     "km_hull": 47,
+     "andel": 0.056
+    },
+    {
+     "fylke": "Telemark",
+     "km": 446,
+     "km_hull": 3,
+     "andel": 0.006
+    },
+    {
+     "fylke": "Østfold",
+     "km": 289,
+     "km_hull": 1,
+     "andel": 0.003
+    },
+    {
+     "fylke": "Vestfold",
+     "km": 170,
+     "km_hull": 0,
+     "andel": 0.001
+    },
+    {
+     "fylke": "Akershus",
+     "km": 544,
+     "km_hull": 0,
+     "andel": 0.0
+    },
+    {
+     "fylke": "Oslo",
+     "km": 201,
+     "km_hull": 0,
+     "andel": 0.0
+    }
+   ],
+   "hull": [
+    {
+     "km": 670.2,
+     "spenn_t": 7.54,
+     "veger": [
+      "E6",
+      "E69",
+      "R92"
+     ],
+     "fylke": "Finnmark",
+     "klasse": "blindveg",
+     "lange_snitt": 161,
+     "vtkm": 107885,
+     "midt": [
+      25.7815,
+      71.1678
+     ],
+     "id": 1
+    },
+    {
+     "km": 223.3,
+     "spenn_t": 4.23,
+     "veger": [
+      "E10",
+      "E6",
+      "R83"
+     ],
+     "fylke": "Nordland",
+     "klasse": "ved grensen",
+     "lange_snitt": 553,
+     "vtkm": 123536,
+     "midt": [
+      18.1,
+      68.4375
+     ],
+     "id": 2
+    },
+    {
+     "km": 119.9,
+     "spenn_t": 4.39,
+     "veger": [
+      "E10"
+     ],
+     "fylke": "Nordland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 374,
+     "vtkm": 44903,
+     "midt": [
+      14.5653,
+      68.237
+     ],
+     "id": 3
+    },
+    {
+     "km": 97.9,
+     "spenn_t": 3.96,
+     "veger": [
+      "E6",
+      "E8"
+     ],
+     "fylke": "Troms",
+     "klasse": "ved grensen",
+     "lange_snitt": 203,
+     "vtkm": 19902,
+     "midt": [
+      20.7491,
+      69.1126
+     ],
+     "id": 4
+    },
+    {
+     "km": 85.8,
+     "spenn_t": 4.4,
+     "veger": [
+      "E6",
+      "E105",
+      "R92"
+     ],
+     "fylke": "Finnmark",
+     "klasse": "ved grensen",
+     "lange_snitt": 215,
+     "vtkm": 18416,
+     "midt": [
+      30.2041,
+      69.6576
+     ],
+     "id": 5
+    },
+    {
+     "km": 85.7,
+     "spenn_t": 3.72,
+     "veger": [
+      "E16"
+     ],
+     "fylke": "Innlandet",
+     "klasse": "mellom plasser",
+     "lange_snitt": 370,
+     "vtkm": 31677,
+     "midt": [
+      9.9459,
+      60.6123
+     ],
+     "id": 6
+    },
+    {
+     "km": 79.9,
+     "spenn_t": 3.69,
+     "veger": [
+      "R7"
+     ],
+     "fylke": "Vestland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 232,
+     "vtkm": 18585,
+     "midt": [
+      7.3994,
+      60.3857
+     ],
+     "id": 7
+    },
+    {
+     "km": 67.0,
+     "spenn_t": 4.55,
+     "veger": [
+      "E75"
+     ],
+     "fylke": "Finnmark",
+     "klasse": "blindveg",
+     "lange_snitt": 100,
+     "vtkm": 6687,
+     "midt": [
+      31.1035,
+      70.3741
+     ],
+     "id": 8
+    },
+    {
+     "km": 53.4,
+     "spenn_t": 4.04,
+     "veger": [
+      "E8"
+     ],
+     "fylke": "Troms",
+     "klasse": "blindveg",
+     "lange_snitt": 892,
+     "vtkm": 47637,
+     "midt": [
+      18.9044,
+      69.6789
+     ],
+     "id": 9
+    },
+    {
+     "km": 48.7,
+     "spenn_t": 3.21,
+     "veger": [
+      "R41"
+     ],
+     "fylke": "Agder",
+     "klasse": "mellom plasser",
+     "lange_snitt": 165,
+     "vtkm": 8040,
+     "midt": [
+      8.4784,
+      58.7512
+     ],
+     "id": 10
+    },
+    {
+     "km": 44.9,
+     "spenn_t": 3.13,
+     "veger": [
+      "E136"
+     ],
+     "fylke": "Møre og Romsdal",
+     "klasse": "mellom plasser",
+     "lange_snitt": 456,
+     "vtkm": 20489,
+     "midt": [
+      7.9309,
+      62.4285
+     ],
+     "id": 11
+    },
+    {
+     "km": 39.7,
+     "spenn_t": 3.08,
+     "veger": [
+      "R15"
+     ],
+     "fylke": "Innlandet",
+     "klasse": "mellom plasser",
+     "lange_snitt": 255,
+     "vtkm": 10126,
+     "midt": [
+      7.5079,
+      62.0265
+     ],
+     "id": 12
+    },
+    {
+     "km": 35.2,
+     "spenn_t": 3.16,
+     "veger": [
+      "R13"
+     ],
+     "fylke": "Rogaland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 154,
+     "vtkm": 5413,
+     "midt": [
+      6.3366,
+      59.3074
+     ],
+     "id": 13
+    },
+    {
+     "km": 28.4,
+     "spenn_t": 3.3,
+     "veger": [
+      "R73"
+     ],
+     "fylke": "Nordland",
+     "klasse": "ved grensen",
+     "lange_snitt": 34,
+     "vtkm": 959,
+     "midt": [
+      14.5371,
+      65.6819
+     ],
+     "id": 14
+    },
+    {
+     "km": 25.4,
+     "spenn_t": 3.09,
+     "veger": [
+      "E39"
+     ],
+     "fylke": "Vestland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 447,
+     "vtkm": 11369,
+     "midt": [
+      5.5798,
+      61.1265
+     ],
+     "id": 15
+    },
+    {
+     "km": 24.6,
+     "spenn_t": 3.2,
+     "veger": [
+      "R25"
+     ],
+     "fylke": "Innlandet",
+     "klasse": "ved grensen",
+     "lange_snitt": 157,
+     "vtkm": 3872,
+     "midt": [
+      12.8358,
+      61.2656
+     ],
+     "id": 16
+    },
+    {
+     "km": 24.1,
+     "spenn_t": 3.25,
+     "veger": [
+      "R5"
+     ],
+     "fylke": "Vestland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 395,
+     "vtkm": 9524,
+     "midt": [
+      5.0272,
+      61.6014
+     ],
+     "id": 17
+    },
+    {
+     "km": 23.7,
+     "spenn_t": 3.26,
+     "veger": [
+      "E14"
+     ],
+     "fylke": "Trøndelag",
+     "klasse": "ved grensen",
+     "lange_snitt": 208,
+     "vtkm": 4937,
+     "midt": [
+      12.0512,
+      63.3385
+     ],
+     "id": 18
+    },
+    {
+     "km": 21.6,
+     "spenn_t": 2.92,
+     "veger": [
+      "R13"
+     ],
+     "fylke": "Vestland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 263,
+     "vtkm": 5667,
+     "midt": [
+      6.6914,
+      60.3855
+     ],
+     "id": 19
+    },
+    {
+     "km": 21.4,
+     "spenn_t": 2.8,
+     "veger": [
+      "E6"
+     ],
+     "fylke": "Trøndelag",
+     "klasse": "mellom plasser",
+     "lange_snitt": 729,
+     "vtkm": 15592,
+     "midt": [
+      12.0601,
+      64.2225
+     ],
+     "id": 20
+    },
+    {
+     "km": 20.5,
+     "spenn_t": 2.83,
+     "veger": [
+      "R9"
+     ],
+     "fylke": "Agder",
+     "klasse": "mellom plasser",
+     "lange_snitt": 505,
+     "vtkm": 10361,
+     "midt": [
+      7.8082,
+      58.6111
+     ],
+     "id": 21
+    },
+    {
+     "km": 16.8,
+     "spenn_t": 3.01,
+     "veger": [
+      "R85"
+     ],
+     "fylke": "Nordland",
+     "klasse": "blindveg",
+     "lange_snitt": 343,
+     "vtkm": 5746,
+     "midt": [
+      15.4132,
+      68.7063
+     ],
+     "id": 22
+    },
+    {
+     "km": 15.4,
+     "spenn_t": 2.93,
+     "veger": [
+      "E39"
+     ],
+     "fylke": "Vestland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 384,
+     "vtkm": 5916,
+     "midt": [
+      5.5043,
+      61.0547
+     ],
+     "id": 23
+    },
+    {
+     "km": 12.5,
+     "spenn_t": 2.67,
+     "veger": [
+      "R7"
+     ],
+     "fylke": "Buskerud",
+     "klasse": "mellom plasser",
+     "lange_snitt": 606,
+     "vtkm": 7601,
+     "midt": [
+      9.8974,
+      60.2526
+     ],
+     "id": 24
+    },
+    {
+     "km": 8.3,
+     "spenn_t": 2.78,
+     "veger": [
+      "R13"
+     ],
+     "fylke": "Rogaland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 219,
+     "vtkm": 1816,
+     "midt": [
+      6.1656,
+      59.2343
+     ],
+     "id": 25
+    },
+    {
+     "km": 3.6,
+     "spenn_t": null,
+     "veger": [
+      "E6"
+     ],
+     "fylke": "Finnmark",
+     "klasse": "uten plass",
+     "lange_snitt": 0,
+     "vtkm": 0,
+     "midt": [
+      22.9318,
+      70.1234
+     ],
+     "id": 26
+    }
+   ],
+   "fri_plassering": [
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E6",
+     "xy": [
+      909297.5198654865,
+      7742323.960442377
+     ],
+     "km_fjernet": 277.2,
+     "km_igjen": 1630.6
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E69",
+     "xy": [
+      878460.1165989037,
+      7863678.568100849
+     ],
+     "km_fjernet": 250.0,
+     "km_igjen": 1380.6
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E10",
+     "xy": [
+      582003.8151828044,
+      7602508.41027671
+     ],
+     "km_fjernet": 223.4,
+     "km_igjen": 1157.2
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E10",
+     "xy": [
+      489329.6765358251,
+      7582577.311684994
+     ],
+     "km_fjernet": 131.5,
+     "km_igjen": 1025.6
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E6",
+     "xy": [
+      699572.4054130681,
+      7702015.27516706
+     ],
+     "km_fjernet": 111.2,
+     "km_igjen": 914.5
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R7",
+     "xy": [
+      56139.20708135422,
+      6731247.2515527215
+     ],
+     "km_fjernet": 101.9,
+     "km_igjen": 812.5
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E16",
+     "xy": [
+      229060.20728272328,
+      6703864.782691314
+     ],
+     "km_fjernet": 98.2,
+     "km_igjen": 714.3
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E45",
+     "xy": [
+      823220.422267877,
+      7671651.725886276
+     ],
+     "km_fjernet": 91.3,
+     "km_igjen": 623.0
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E105",
+     "xy": [
+      1084498.701979057,
+      7801187.441544641
+     ],
+     "km_fjernet": 86.1,
+     "km_igjen": 536.9
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E75",
+     "xy": [
+      1095329.5542062444,
+      7882974.164425865
+     ],
+     "km_fjernet": 67.0,
+     "km_igjen": 469.9
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E39",
+     "xy": [
+      7970.672664948797,
+      6820836.334315521
+     ],
+     "km_fjernet": 55.4,
+     "km_igjen": 414.5
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R41",
+     "xy": [
+      126487.39248605433,
+      6537189.223966582
+     ],
+     "km_fjernet": 49.0,
+     "km_igjen": 365.5
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E136",
+     "xy": [
+      143897.254223864,
+      6925942.796421507
+     ],
+     "km_fjernet": 45.4,
+     "km_igjen": 320.1
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R13",
+     "xy": [
+      -3086.7491922852932,
+      6602853.123323403
+     ],
+     "km_fjernet": 43.5,
+     "km_igjen": 276.7
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E8",
+     "xy": [
+      666107.2208693358,
+      7712695.7849152945
+     ],
+     "km_fjernet": 40.3,
+     "km_igjen": 236.4
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R15",
+     "xy": [
+      94459.82042808499,
+      6894389.113721432
+     ],
+     "km_fjernet": 39.7,
+     "km_igjen": 196.6
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R73",
+     "xy": [
+      464232.66808374494,
+      7283886.666907122
+     ],
+     "km_fjernet": 28.4,
+     "km_igjen": 168.3
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R25",
+     "xy": [
+      368330.20564318344,
+      6793219.471793109
+     ],
+     "km_fjernet": 24.6,
+     "km_igjen": 143.6
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E69",
+     "xy": [
+      890613.5167506905,
+      7896743.906938007
+     ],
+     "km_fjernet": 23.8,
+     "km_igjen": 119.9
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E14",
+     "xy": [
+      334777.24941351084,
+      7038978.954633317
+     ],
+     "km_fjernet": 23.7,
+     "km_igjen": 96.2
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E6",
+     "xy": [
+      359260.28721557406,
+      7125993.1771173505
+     ],
+     "km_fjernet": 21.4,
+     "km_igjen": 74.8
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R94",
+     "xy": [
+      820092.902960242,
+      7859705.084842676
+     ],
+     "km_fjernet": 21.4,
+     "km_igjen": 53.4
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R9",
+     "xy": [
+      80026.29480995965,
+      6511545.243212132
+     ],
+     "km_fjernet": 21.0,
+     "km_igjen": 32.3
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R5",
+     "xy": [
+      -19478.75067938026,
+      6869566.950207374
+     ],
+     "km_fjernet": 9.6,
+     "km_igjen": 22.8
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E6",
+     "xy": [
+      922145.9902312423,
+      7746199.779695299
+     ],
+     "km_fjernet": 6.7,
+     "km_igjen": 16.1
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E6",
+     "xy": [
+      801587.0335310139,
+      7800994.272090986
+     ],
+     "km_fjernet": 3.6,
+     "km_igjen": 12.5
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R85",
+     "xy": [
+      525463.6869506818,
+      7614746.870156273
+     ],
+     "km_fjernet": 3.3,
+     "km_igjen": 9.2
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E10",
+     "xy": [
+      451498.52960252383,
+      7572559.137106753
+     ],
+     "km_fjernet": 1.9,
+     "km_igjen": 7.3
+    }
+   ],
+   "rasteplass_forst": [
+    {
+     "type": "rasteplass",
+     "navn": "Ássebákti",
+     "veg": "RV92 S3D1 m11918 SD1 m3-122",
+     "nvdb_id": 787928583,
+     "store_kjt": 5,
+     "xy": [
+      899168.6,
+      7737344.4
+     ],
+     "km_fjernet": 266.4,
+     "km_igjen": 1641.5
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Skarvbergvika",
+     "veg": "EV69 S8D1 m1701 SD2 m5-105",
+     "nvdb_id": 1017152545,
+     "store_kjt": 2,
+     "xy": [
+      880936.8,
+      7868404.0
+     ],
+     "km_fjernet": 253.1,
+     "km_igjen": 1388.4
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Bakkejord",
+     "veg": "EV10 S31D1 m4301 SD1 m5-145",
+     "nvdb_id": 89318783,
+     "store_kjt": 4,
+     "xy": [
+      600040.2,
+      7604020.3
+     ],
+     "km_fjernet": 219.8,
+     "km_igjen": 1168.5
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Hattneset",
+     "veg": "EV10 S17D1 m8018 SD1 m3-92",
+     "nvdb_id": 89342975,
+     "store_kjt": 0,
+     "xy": [
+      493516.6,
+      7589355.0
+     ],
+     "km_fjernet": 125.8,
+     "km_igjen": 1042.8
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Aspenes",
+     "veg": "EV8 S7D1 m10480 SD1 m5-149",
+     "nvdb_id": 91594776,
+     "store_kjt": 2,
+     "xy": [
+      674058.4,
+      7693218.3
+     ],
+     "km_fjernet": 124.8,
+     "km_igjen": 918.0
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Bu",
+     "veg": "RV7 S25D1 m4713 SD1 m107-164",
+     "nvdb_id": 591243320,
+     "store_kjt": 2,
+     "xy": [
+      51815.0,
+      6731654.3
+     ],
+     "km_fjernet": 101.3,
+     "km_igjen": 816.6
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Bergsund",
+     "veg": "EV16 S45D1 m10840-10963",
+     "nvdb_id": 132238292,
+     "store_kjt": 4,
+     "xy": [
+      231144.9,
+      6697921.2
+     ],
+     "km_fjernet": 98.2,
+     "km_igjen": 718.4
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Storskog",
+     "veg": "EV105 S2D1 m4428 SD1 m3-90",
+     "nvdb_id": 92840709,
+     "store_kjt": 5,
+     "xy": [
+      1084468.3,
+      7801222.2
+     ],
+     "km_fjernet": 86.1,
+     "km_igjen": 632.4
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Áidejávri",
+     "veg": "EV45 S12D1 m4303 SD1 m3-144",
+     "nvdb_id": 92724130,
+     "store_kjt": 2,
+     "xy": [
+      835079.5,
+      7648045.0
+     ],
+     "km_fjernet": 76.0,
+     "km_igjen": 556.3
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Votteskaret",
+     "veg": "EV75 S2D1 m2088 SD1 m3-107",
+     "nvdb_id": 92841737,
+     "store_kjt": 1,
+     "xy": [
+      1095344.1,
+      7882943.4
+     ],
+     "km_fjernet": 67.0,
+     "km_igjen": 489.3
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Erdal",
+     "veg": "RV5 S14D1 m4889 SD1 m4-89",
+     "nvdb_id": 456355880,
+     "store_kjt": 4,
+     "xy": [
+      11842.4,
+      6851039.3
+     ],
+     "km_fjernet": 64.9,
+     "km_igjen": 424.4
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Hauglandsfossen",
+     "veg": "RV41 S6D1 m7525 SD1 m4-140",
+     "nvdb_id": 408018302,
+     "store_kjt": 0,
+     "xy": [
+      117059.7,
+      6514801.3
+     ],
+     "km_fjernet": 49.0,
+     "km_igjen": 375.4
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Lora",
+     "veg": "EV136 S15D1 m8038 SD1 m3-161",
+     "nvdb_id": 91204073,
+     "store_kjt": 6,
+     "xy": [
+      170319.2,
+      6908189.6
+     ],
+     "km_fjernet": 45.4,
+     "km_igjen": 330.0
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Lovrabakkane I",
+     "veg": "RV13 S13D1 m2846-2895",
+     "nvdb_id": 79696405,
+     "store_kjt": 1,
+     "xy": [
+      2651.8,
+      6619692.9
+     ],
+     "km_fjernet": 43.5,
+     "km_igjen": 286.5
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Skjeringsdalen",
+     "veg": "RV15 S14D1 m9254 SD1 m18-186",
+     "nvdb_id": 78911377,
+     "store_kjt": 0,
+     "xy": [
+      94446.0,
+      6894374.8
+     ],
+     "km_fjernet": 39.7,
+     "km_igjen": 246.8
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Kargeneset",
+     "veg": "RV94 S4D1 m709 SD1 m3-87",
+     "nvdb_id": 363387907,
+     "store_kjt": 5,
+     "xy": [
+      824298.1,
+      7848025.3
+     ],
+     "km_fjernet": 29.0,
+     "km_igjen": 217.8
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Krutvatn",
+     "veg": "RV73 S4D1 m11139-11195",
+     "nvdb_id": 89578631,
+     "store_kjt": 1,
+     "xy": [
+      471716.1,
+      7285466.1
+     ],
+     "km_fjernet": 28.4,
+     "km_igjen": 189.4
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Nallavuopia",
+     "veg": "EV6 S182D1 m8474 SD1 m3-166",
+     "nvdb_id": 91600843,
+     "store_kjt": 2,
+     "xy": [
+      704820.2,
+      7705441.7
+     ],
+     "km_fjernet": 26.7,
+     "km_igjen": 162.7
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Støa rasteplass",
+     "veg": "RV25 S14D1 m8757 SD1 m4-111",
+     "nvdb_id": 88704875,
+     "store_kjt": 2,
+     "xy": [
+      382927.8,
+      6793787.6
+     ],
+     "km_fjernet": 24.6,
+     "km_igjen": 138.1
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Tovmodalen",
+     "veg": "EV14 S7D1 m9150 SD1 m3-163",
+     "nvdb_id": 87323095,
+     "store_kjt": 4,
+     "xy": [
+      348075.1,
+      7029858.9
+     ],
+     "km_fjernet": 23.7,
+     "km_igjen": 114.4
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Koltjønna",
+     "veg": "EV6 S96D1 m1484 SD1 m3-168",
+     "nvdb_id": 87072193,
+     "store_kjt": 5,
+     "xy": [
+      371263.8,
+      7137549.1
+     ],
+     "km_fjernet": 21.4,
+     "km_igjen": 93.0
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Voilan",
+     "veg": "RV9 S7D1 m5881 SD1 m5-47",
+     "nvdb_id": 84545138,
+     "store_kjt": 1,
+     "xy": [
+      80041.9,
+      6512391.0
+     ],
+     "km_fjernet": 21.0,
+     "km_igjen": 71.9
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Vidis",
+     "veg": "EV6 S229D1 m2561 SD1 m3-56",
+     "nvdb_id": 92772991,
+     "store_kjt": 2,
+     "xy": [
+      948118.1,
+      7804870.9
+     ],
+     "km_fjernet": 20.0,
+     "km_igjen": 51.9
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Utsiken - Turfjordhøyda",
+     "veg": "EV69 S2D1 m4677 SD1 m3-70",
+     "nvdb_id": 92846903,
+     "store_kjt": 6,
+     "xy": [
+      888161.9,
+      7918327.2
+     ],
+     "km_fjernet": 17.7,
+     "km_igjen": 34.2
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Skreda",
+     "veg": "EV10 S7D1 m609 SD1 m127-141",
+     "nvdb_id": 89342870,
+     "store_kjt": 2,
+     "xy": [
+      437982.4,
+      7560275.9
+     ],
+     "km_fjernet": 10.9,
+     "km_igjen": 23.3
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Bjørnnes rasteplass",
+     "veg": "EV6 S217D1 m8679 SD1 m3-197",
+     "nvdb_id": 92775338,
+     "store_kjt": 10,
+     "xy": [
+      875267.0,
+      7808131.6
+     ],
+     "km_fjernet": 8.2,
+     "km_igjen": 15.1
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Lille Skånland",
+     "veg": "EV10 S27D1 m6062 SD1 m3-107",
+     "nvdb_id": 91602646,
+     "store_kjt": 3,
+     "xy": [
+      564792.4,
+      7609979.1
+     ],
+     "km_fjernet": 3.6,
+     "km_igjen": 11.5
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E6",
+     "xy": [
+      801587.0335310139,
+      7800994.272090986
+     ],
+     "km_fjernet": 3.6,
+     "km_igjen": 7.9
+    }
+   ],
+   "rangert_etter_vogntogkm": [
+    {
+     "type": "rasteplass",
+     "navn": "Bakkejord",
+     "veg": "EV10 S31D1 m4301 SD1 m5-145",
+     "nvdb_id": 89318783,
+     "store_kjt": 4,
+     "xy": [
+      600040.2,
+      7604020.3
+     ],
+     "km_fjernet": 120739.3,
+     "km_igjen": 426058.4,
+     "vtkm_fjernet": 120739.3
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Aspenes",
+     "veg": "EV8 S7D1 m10480 SD1 m5-149",
+     "nvdb_id": 91594776,
+     "store_kjt": 2,
+     "xy": [
+      674058.4,
+      7693218.3
+     ],
+     "km_fjernet": 63631.4,
+     "km_igjen": 362427.0,
+     "vtkm_fjernet": 63631.4
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Veidnes",
+     "veg": "EV6 S215D1 m196 SD1 m4-189",
+     "nvdb_id": 92775383,
+     "store_kjt": 4,
+     "xy": [
+      878214.8,
+      7844126.4
+     ],
+     "km_fjernet": 55582.3,
+     "km_igjen": 306844.7,
+     "vtkm_fjernet": 55582.3
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Hattneset",
+     "veg": "EV10 S17D1 m8018 SD1 m3-92",
+     "nvdb_id": 89342975,
+     "store_kjt": 0,
+     "xy": [
+      493516.6,
+      7589355.0
+     ],
+     "km_fjernet": 46492.4,
+     "km_igjen": 260352.3,
+     "vtkm_fjernet": 46492.4
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Bergsund",
+     "veg": "EV16 S45D1 m10840-10963",
+     "nvdb_id": 132238292,
+     "store_kjt": 4,
+     "xy": [
+      231144.9,
+      6697921.2
+     ],
+     "km_fjernet": 39278.7,
+     "km_igjen": 221073.6,
+     "vtkm_fjernet": 39278.7
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Lahppujavri",
+     "veg": "RV92 S7D1 m11937 SD1 m3-24",
+     "nvdb_id": 92761721,
+     "store_kjt": 3,
+     "xy": [
+      846767.3,
+      7706447.4
+     ],
+     "km_fjernet": 26919.9,
+     "km_igjen": 194153.7,
+     "vtkm_fjernet": 26919.9
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Erdal",
+     "veg": "RV5 S14D1 m4889 SD1 m4-89",
+     "nvdb_id": 456355880,
+     "store_kjt": 4,
+     "xy": [
+      11842.4,
+      6851039.3
+     ],
+     "km_fjernet": 26809.1,
+     "km_igjen": 167344.6,
+     "vtkm_fjernet": 26809.1
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Bu",
+     "veg": "RV7 S25D1 m4713 SD1 m107-164",
+     "nvdb_id": 591243320,
+     "store_kjt": 2,
+     "xy": [
+      51815.0,
+      6731654.3
+     ],
+     "km_fjernet": 24137.8,
+     "km_igjen": 143206.9,
+     "vtkm_fjernet": 24137.8
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Lora",
+     "veg": "EV136 S15D1 m8038 SD1 m3-161",
+     "nvdb_id": 91204073,
+     "store_kjt": 6,
+     "xy": [
+      170319.2,
+      6908189.6
+     ],
+     "km_fjernet": 20488.8,
+     "km_igjen": 122718.1,
+     "vtkm_fjernet": 20488.8
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Storskog",
+     "veg": "EV105 S2D1 m4428 SD1 m3-90",
+     "nvdb_id": 92840709,
+     "store_kjt": 5,
+     "xy": [
+      1084468.3,
+      7801222.2
+     ],
+     "km_fjernet": 18416.0,
+     "km_igjen": 104302.0,
+     "vtkm_fjernet": 18416.0
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Koltjønna",
+     "veg": "EV6 S96D1 m1484 SD1 m3-168",
+     "nvdb_id": 87072193,
+     "store_kjt": 5,
+     "xy": [
+      371263.8,
+      7137549.1
+     ],
+     "km_fjernet": 15591.7,
+     "km_igjen": 88710.4,
+     "vtkm_fjernet": 15591.7
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Voilan",
+     "veg": "RV9 S7D1 m5881 SD1 m5-47",
+     "nvdb_id": 84545138,
+     "store_kjt": 1,
+     "xy": [
+      80041.9,
+      6512391.0
+     ],
+     "km_fjernet": 10360.9,
+     "km_igjen": 78349.4,
+     "vtkm_fjernet": 10360.9
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Skjeringsdalen",
+     "veg": "RV15 S14D1 m9254 SD1 m18-186",
+     "nvdb_id": 78911377,
+     "store_kjt": 0,
+     "xy": [
+      94446.0,
+      6894374.8
+     ],
+     "km_fjernet": 10125.7,
+     "km_igjen": 68223.7,
+     "vtkm_fjernet": 10125.7
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Váljohka",
+     "veg": "EV6 S226D1 m572 SD1 m3-62",
+     "nvdb_id": 92860757,
+     "store_kjt": 2,
+     "xy": [
+      921423.3,
+      7769692.5
+     ],
+     "km_fjernet": 8922.0,
+     "km_igjen": 59301.8,
+     "vtkm_fjernet": 8922.0
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Hauglandsfossen",
+     "veg": "RV41 S6D1 m7525 SD1 m4-140",
+     "nvdb_id": 408018302,
+     "store_kjt": 0,
+     "xy": [
+      117059.7,
+      6514801.3
+     ],
+     "km_fjernet": 8093.7,
+     "km_igjen": 51208.0,
+     "vtkm_fjernet": 8093.7
+    }
+   ]
+  },
+  "diff_grense": {
+   "terskel": "differensiert",
+   "grense_som_plass": true,
+   "km_er": 10911,
+   "km_hull": 1026,
+   "andel_hull": 0.094,
+   "vtkm_andel_hull": 0.0451,
+   "antall_hull_1km": 23,
+   "antall_hull_10km": 19,
+   "klasser_10km": {
+    "blindveg": 4,
+    "mellom plasser": 15
+   },
+   "per_fylke": [
+    {
+     "fylke": "Finnmark",
+     "km": 1296,
+     "km_hull": 362,
+     "andel": 0.28
+    },
+    {
+     "fylke": "Troms",
+     "km": 642,
+     "km_hull": 120,
+     "andel": 0.187
+    },
+    {
+     "fylke": "Vestland",
+     "km": 1505,
+     "km_hull": 158,
+     "andel": 0.105
+    },
+    {
+     "fylke": "Buskerud",
+     "km": 564,
+     "km_hull": 59,
+     "andel": 0.104
+    },
+    {
+     "fylke": "Nordland",
+     "km": 1221,
+     "km_hull": 127,
+     "andel": 0.104
+    },
+    {
+     "fylke": "Møre og Romsdal",
+     "km": 518,
+     "km_hull": 45,
+     "andel": 0.086
+    },
+    {
+     "fylke": "Agder",
+     "km": 701,
+     "km_hull": 39,
+     "andel": 0.056
+    },
+    {
+     "fylke": "Innlandet",
+     "km": 1433,
+     "km_hull": 74,
+     "andel": 0.052
+    },
+    {
+     "fylke": "Rogaland",
+     "km": 534,
+     "km_hull": 20,
+     "andel": 0.037
+    },
+    {
+     "fylke": "Trøndelag",
+     "km": 848,
+     "km_hull": 23,
+     "andel": 0.028
+    },
+    {
+     "fylke": "Vestfold",
+     "km": 170,
+     "km_hull": 0,
+     "andel": 0.001
+    },
+    {
+     "fylke": "Akershus",
+     "km": 544,
+     "km_hull": 0,
+     "andel": 0.0
+    },
+    {
+     "fylke": "Østfold",
+     "km": 289,
+     "km_hull": 0,
+     "andel": 0.0
+    },
+    {
+     "fylke": "Oslo",
+     "km": 201,
+     "km_hull": 0,
+     "andel": 0.0
+    },
+    {
+     "fylke": "Telemark",
+     "km": 446,
+     "km_hull": 0,
+     "andel": 0.0
+    }
+   ],
+   "hull": [
+    {
+     "km": 297.7,
+     "spenn_t": 7.54,
+     "veger": [
+      "E69",
+      "E6",
+      "R94"
+     ],
+     "fylke": "Finnmark",
+     "klasse": "blindveg",
+     "lange_snitt": 216,
+     "vtkm": 64202,
+     "midt": [
+      25.7815,
+      71.1678
+     ],
+     "id": 1
+    },
+    {
+     "km": 108.0,
+     "spenn_t": 4.39,
+     "veger": [
+      "E10"
+     ],
+     "fylke": "Nordland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 396,
+     "vtkm": 42797,
+     "midt": [
+      14.5653,
+      68.237
+     ],
+     "id": 2
+    },
+    {
+     "km": 85.7,
+     "spenn_t": 3.72,
+     "veger": [
+      "E16"
+     ],
+     "fylke": "Innlandet",
+     "klasse": "mellom plasser",
+     "lange_snitt": 370,
+     "vtkm": 31677,
+     "midt": [
+      9.9459,
+      60.6123
+     ],
+     "id": 3
+    },
+    {
+     "km": 66.4,
+     "spenn_t": 4.03,
+     "veger": [
+      "E10",
+      "R83"
+     ],
+     "fylke": "Troms",
+     "klasse": "mellom plasser",
+     "lange_snitt": 797,
+     "vtkm": 52948,
+     "midt": [
+      16.5088,
+      68.8078
+     ],
+     "id": 4
+    },
+    {
+     "km": 64.6,
+     "spenn_t": 3.69,
+     "veger": [
+      "R7"
+     ],
+     "fylke": "Vestland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 243,
+     "vtkm": 15724,
+     "midt": [
+      7.3994,
+      60.3857
+     ],
+     "id": 5
+    },
+    {
+     "km": 53.4,
+     "spenn_t": 4.04,
+     "veger": [
+      "E8"
+     ],
+     "fylke": "Troms",
+     "klasse": "blindveg",
+     "lange_snitt": 892,
+     "vtkm": 47637,
+     "midt": [
+      18.9044,
+      69.6789
+     ],
+     "id": 6
+    },
+    {
+     "km": 52.0,
+     "spenn_t": 4.55,
+     "veger": [
+      "E75"
+     ],
+     "fylke": "Finnmark",
+     "klasse": "blindveg",
+     "lange_snitt": 102,
+     "vtkm": 5318,
+     "midt": [
+      31.1035,
+      70.3741
+     ],
+     "id": 7
+    },
+    {
+     "km": 44.9,
+     "spenn_t": 3.13,
+     "veger": [
+      "E136"
+     ],
+     "fylke": "Møre og Romsdal",
+     "klasse": "mellom plasser",
+     "lange_snitt": 456,
+     "vtkm": 20489,
+     "midt": [
+      7.9309,
+      62.4285
+     ],
+     "id": 8
+    },
+    {
+     "km": 39.7,
+     "spenn_t": 3.08,
+     "veger": [
+      "R15"
+     ],
+     "fylke": "Innlandet",
+     "klasse": "mellom plasser",
+     "lange_snitt": 255,
+     "vtkm": 10126,
+     "midt": [
+      7.5079,
+      62.0265
+     ],
+     "id": 9
+    },
+    {
+     "km": 25.4,
+     "spenn_t": 3.09,
+     "veger": [
+      "E39"
+     ],
+     "fylke": "Vestland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 447,
+     "vtkm": 11369,
+     "midt": [
+      5.5798,
+      61.1265
+     ],
+     "id": 10
+    },
+    {
+     "km": 24.1,
+     "spenn_t": 3.25,
+     "veger": [
+      "R5"
+     ],
+     "fylke": "Vestland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 395,
+     "vtkm": 9524,
+     "midt": [
+      5.0272,
+      61.6014
+     ],
+     "id": 11
+    },
+    {
+     "km": 21.4,
+     "spenn_t": 2.8,
+     "veger": [
+      "E6"
+     ],
+     "fylke": "Trøndelag",
+     "klasse": "mellom plasser",
+     "lange_snitt": 729,
+     "vtkm": 15592,
+     "midt": [
+      12.0601,
+      64.2225
+     ],
+     "id": 12
+    },
+    {
+     "km": 21.2,
+     "spenn_t": 2.92,
+     "veger": [
+      "R13"
+     ],
+     "fylke": "Vestland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 267,
+     "vtkm": 5663,
+     "midt": [
+      6.6914,
+      60.3855
+     ],
+     "id": 13
+    },
+    {
+     "km": 20.5,
+     "spenn_t": 2.83,
+     "veger": [
+      "R9"
+     ],
+     "fylke": "Agder",
+     "klasse": "mellom plasser",
+     "lange_snitt": 505,
+     "vtkm": 10361,
+     "midt": [
+      7.8082,
+      58.6111
+     ],
+     "id": 14
+    },
+    {
+     "km": 16.8,
+     "spenn_t": 3.01,
+     "veger": [
+      "R85"
+     ],
+     "fylke": "Nordland",
+     "klasse": "blindveg",
+     "lange_snitt": 343,
+     "vtkm": 5746,
+     "midt": [
+      15.4132,
+      68.7063
+     ],
+     "id": 15
+    },
+    {
+     "km": 15.1,
+     "spenn_t": 2.93,
+     "veger": [
+      "E39"
+     ],
+     "fylke": "Vestland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 392,
+     "vtkm": 5915,
+     "midt": [
+      5.5043,
+      61.0547
+     ],
+     "id": 16
+    },
+    {
+     "km": 14.7,
+     "spenn_t": 3.21,
+     "veger": [
+      "R41"
+     ],
+     "fylke": "Agder",
+     "klasse": "mellom plasser",
+     "lange_snitt": 167,
+     "vtkm": 2449,
+     "midt": [
+      8.4784,
+      58.7512
+     ],
+     "id": 17
+    },
+    {
+     "km": 11.6,
+     "spenn_t": 2.67,
+     "veger": [
+      "R7"
+     ],
+     "fylke": "Buskerud",
+     "klasse": "mellom plasser",
+     "lange_snitt": 654,
+     "vtkm": 7571,
+     "midt": [
+      9.8974,
+      60.2526
+     ],
+     "id": 18
+    },
+    {
+     "km": 11.3,
+     "spenn_t": 3.16,
+     "veger": [
+      "R13"
+     ],
+     "fylke": "Rogaland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 145,
+     "vtkm": 1639,
+     "midt": [
+      6.3366,
+      59.3074
+     ],
+     "id": 19
+    },
+    {
+     "km": 8.5,
+     "spenn_t": 2.81,
+     "veger": [
+      "E6"
+     ],
+     "fylke": "Finnmark",
+     "klasse": "mellom plasser",
+     "lange_snitt": 253,
+     "vtkm": 2157,
+     "midt": [
+      24.949,
+      70.0512
+     ],
+     "id": 20
+    },
+    {
+     "km": 7.8,
+     "spenn_t": 2.77,
+     "veger": [
+      "R13"
+     ],
+     "fylke": "Rogaland",
+     "klasse": "mellom plasser",
+     "lange_snitt": 229,
+     "vtkm": 1791,
+     "midt": [
+      6.165,
+      59.2325
+     ],
+     "id": 21
+    },
+    {
+     "km": 3.6,
+     "spenn_t": null,
+     "veger": [
+      "E6"
+     ],
+     "fylke": "Finnmark",
+     "klasse": "uten plass",
+     "lange_snitt": 0,
+     "vtkm": 0,
+     "midt": [
+      22.9318,
+      70.1234
+     ],
+     "id": 22
+    },
+    {
+     "km": 2.0,
+     "spenn_t": 2.56,
+     "veger": [
+      "R41"
+     ],
+     "fylke": "Agder",
+     "klasse": "mellom plasser",
+     "lange_snitt": 193,
+     "vtkm": 395,
+     "midt": [
+      8.3947,
+      58.6172
+     ],
+     "id": 23
+    }
+   ],
+   "fri_plassering": [
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E69",
+     "xy": [
+      874088.7080177404,
+      7856392.14469761
+     ],
+     "km_fjernet": 277.3,
+     "km_igjen": 748.8
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E10",
+     "xy": [
+      489329.6765358251,
+      7582577.311684994
+     ],
+     "km_fjernet": 120.0,
+     "km_igjen": 628.7
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E16",
+     "xy": [
+      229060.20728272328,
+      6703864.782691314
+     ],
+     "km_fjernet": 97.3,
+     "km_igjen": 531.4
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R7",
+     "xy": [
+      80127.0885404151,
+      6720750.89688822
+     ],
+     "km_fjernet": 85.9,
+     "km_igjen": 445.5
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E10",
+     "xy": [
+      555749.431060593,
+      7606919.710912682
+     ],
+     "km_fjernet": 69.6,
+     "km_igjen": 375.8
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E39",
+     "xy": [
+      7969.4783338084235,
+      6820843.273452605
+     ],
+     "km_fjernet": 55.1,
+     "km_igjen": 320.8
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E8",
+     "xy": [
+      661521.5118295529,
+      7722789.0064547
+     ],
+     "km_fjernet": 53.5,
+     "km_igjen": 267.2
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E75",
+     "xy": [
+      1095330.133301659,
+      7882977.801800118
+     ],
+     "km_fjernet": 52.0,
+     "km_igjen": 215.2
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E136",
+     "xy": [
+      142778.16584239405,
+      6928089.105447395
+     ],
+     "km_fjernet": 45.4,
+     "km_igjen": 169.9
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R15",
+     "xy": [
+      94428.46001117694,
+      6894313.056275758
+     ],
+     "km_fjernet": 39.7,
+     "km_igjen": 130.1
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E6",
+     "xy": [
+      359336.5825217461,
+      7126015.358086801
+     ],
+     "km_fjernet": 21.4,
+     "km_igjen": 108.7
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R9",
+     "xy": [
+      80026.29480995965,
+      6511545.243212132
+     ],
+     "km_fjernet": 21.0,
+     "km_igjen": 87.7
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R13",
+     "xy": [
+      4878.206529902469,
+      6605186.607738075
+     ],
+     "km_fjernet": 19.5,
+     "km_igjen": 68.2
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E69",
+     "xy": [
+      890613.5167506905,
+      7896743.906938007
+     ],
+     "km_fjernet": 17.9,
+     "km_igjen": 50.3
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R41",
+     "xy": [
+      116548.89305909269,
+      6528030.8530984465
+     ],
+     "km_fjernet": 17.1,
+     "km_igjen": 33.2
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R94",
+     "xy": [
+      820137.3418366634,
+      7859765.63452674
+     ],
+     "km_fjernet": 11.3,
+     "km_igjen": 21.8
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R5",
+     "xy": [
+      -6362.610120047291,
+      6866551.047100071
+     ],
+     "km_fjernet": 9.5,
+     "km_igjen": 12.3
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E6",
+     "xy": [
+      801587.0335310139,
+      7800994.272090986
+     ],
+     "km_fjernet": 3.6,
+     "km_igjen": 8.7
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E10",
+     "xy": [
+      465332.5508517365,
+      7572996.916069879
+     ],
+     "km_fjernet": 1.9,
+     "km_igjen": 6.8
+    }
+   ],
+   "rasteplass_forst": [
+    {
+     "type": "rasteplass",
+     "navn": "Skarvbergvika",
+     "veg": "EV69 S8D1 m1701 SD2 m5-105",
+     "nvdb_id": 1017152545,
+     "store_kjt": 2,
+     "xy": [
+      880936.8,
+      7868404.0
+     ],
+     "km_fjernet": 268.5,
+     "km_igjen": 757.5
+    },
+    {
+     "type": "rasteplass",
+     "navn": null,
+     "veg": "FV837 S1D1 m19-80",
+     "nvdb_id": 89248010,
+     "store_kjt": 1,
+     "xy": [
+      536567.3,
+      7595288.3
+     ],
+     "km_fjernet": 123.6,
+     "km_igjen": 633.9
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Bergsund",
+     "veg": "EV16 S45D1 m10840-10963",
+     "nvdb_id": 132238292,
+     "store_kjt": 4,
+     "xy": [
+      231144.9,
+      6697921.2
+     ],
+     "km_fjernet": 97.3,
+     "km_igjen": 536.6
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Bu",
+     "veg": "RV7 S25D1 m4713 SD1 m107-164",
+     "nvdb_id": 591243320,
+     "store_kjt": 2,
+     "xy": [
+      51815.0,
+      6731654.3
+     ],
+     "km_fjernet": 85.9,
+     "km_igjen": 450.7
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Erdal",
+     "veg": "RV5 S14D1 m4889 SD1 m4-89",
+     "nvdb_id": 456355880,
+     "store_kjt": 4,
+     "xy": [
+      11842.4,
+      6851039.3
+     ],
+     "km_fjernet": 64.6,
+     "km_igjen": 386.1
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Gimsøystraumen",
+     "veg": "EV10 S12D1 m5705 SD1 m3-144",
+     "nvdb_id": 89342905,
+     "store_kjt": 2,
+     "xy": [
+      469860.3,
+      7572060.0
+     ],
+     "km_fjernet": 61.3,
+     "km_igjen": 324.7
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Aspenes",
+     "veg": "EV8 S7D1 m10480 SD1 m5-149",
+     "nvdb_id": 91594776,
+     "store_kjt": 2,
+     "xy": [
+      674058.4,
+      7693218.3
+     ],
+     "km_fjernet": 53.5,
+     "km_igjen": 271.2
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Votteskaret",
+     "veg": "EV75 S2D1 m2088 SD1 m3-107",
+     "nvdb_id": 92841737,
+     "store_kjt": 1,
+     "xy": [
+      1095344.1,
+      7882943.4
+     ],
+     "km_fjernet": 52.0,
+     "km_igjen": 219.2
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Lora",
+     "veg": "EV136 S15D1 m8038 SD1 m3-161",
+     "nvdb_id": 91204073,
+     "store_kjt": 6,
+     "xy": [
+      170319.2,
+      6908189.6
+     ],
+     "km_fjernet": 45.4,
+     "km_igjen": 173.8
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Skjeringsdalen",
+     "veg": "RV15 S14D1 m9254 SD1 m18-186",
+     "nvdb_id": 78911377,
+     "store_kjt": 0,
+     "xy": [
+      94446.0,
+      6894374.8
+     ],
+     "km_fjernet": 39.7,
+     "km_igjen": 134.1
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Kargeneset",
+     "veg": "RV94 S4D1 m709 SD1 m3-87",
+     "nvdb_id": 363387907,
+     "store_kjt": 5,
+     "xy": [
+      824298.1,
+      7848025.3
+     ],
+     "km_fjernet": 29.0,
+     "km_igjen": 105.1
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Koltjønna",
+     "veg": "EV6 S96D1 m1484 SD1 m3-168",
+     "nvdb_id": 87072193,
+     "store_kjt": 5,
+     "xy": [
+      371263.8,
+      7137549.1
+     ],
+     "km_fjernet": 21.4,
+     "km_igjen": 83.7
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Voilan",
+     "veg": "RV9 S7D1 m5881 SD1 m5-47",
+     "nvdb_id": 84545138,
+     "store_kjt": 1,
+     "xy": [
+      80041.9,
+      6512391.0
+     ],
+     "km_fjernet": 21.0,
+     "km_igjen": 62.6
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Lovrabakkane I",
+     "veg": "RV13 S13D1 m2846-2895",
+     "nvdb_id": 79696405,
+     "store_kjt": 1,
+     "xy": [
+      2651.8,
+      6619692.9
+     ],
+     "km_fjernet": 19.5,
+     "km_igjen": 43.1
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Hauglandsfossen",
+     "veg": "RV41 S6D1 m7525 SD1 m4-140",
+     "nvdb_id": 408018302,
+     "store_kjt": 0,
+     "xy": [
+      117059.7,
+      6514801.3
+     ],
+     "km_fjernet": 17.1,
+     "km_igjen": 26.0
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Bjørnnes rasteplass",
+     "veg": "EV6 S217D1 m8679 SD1 m3-197",
+     "nvdb_id": 92775338,
+     "store_kjt": 10,
+     "xy": [
+      875267.0,
+      7808131.6
+     ],
+     "km_fjernet": 8.5,
+     "km_igjen": 17.4
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Oterberget",
+     "veg": "EV10 S23D1 m9214 SD1 m3-75",
+     "nvdb_id": 89318303,
+     "store_kjt": 2,
+     "xy": [
+      544791.2,
+      7599244.1
+     ],
+     "km_fjernet": 6.8,
+     "km_igjen": 10.7
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E6",
+     "xy": [
+      801587.0335310139,
+      7800994.272090986
+     ],
+     "km_fjernet": 3.6,
+     "km_igjen": 7.1
+    }
+   ],
+   "rangert_etter_vogntogkm": [
+    {
+     "type": "rasteplass",
+     "navn": "Oterberget",
+     "veg": "EV10 S23D1 m9214 SD1 m3-75",
+     "nvdb_id": 89318303,
+     "store_kjt": 2,
+     "xy": [
+      544791.2,
+      7599244.1
+     ],
+     "km_fjernet": 67725.3,
+     "km_igjen": 303507.6,
+     "vtkm_fjernet": 67725.3
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Repparfjord sletta",
+     "veg": "RV94 S1D1 m6367 SD1 m4-108",
+     "nvdb_id": 844915630,
+     "store_kjt": 6,
+     "xy": [
+      847880.4,
+      7842612.4
+     ],
+     "km_fjernet": 56982.1,
+     "km_igjen": 246525.4,
+     "vtkm_fjernet": 56982.1
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Aspenes",
+     "veg": "EV8 S7D1 m10480 SD1 m5-149",
+     "nvdb_id": 91594776,
+     "store_kjt": 2,
+     "xy": [
+      674058.4,
+      7693218.3
+     ],
+     "km_fjernet": 47636.8,
+     "km_igjen": 198888.7,
+     "vtkm_fjernet": 47636.8
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Bergsund",
+     "veg": "EV16 S45D1 m10840-10963",
+     "nvdb_id": 132238292,
+     "store_kjt": 4,
+     "xy": [
+      231144.9,
+      6697921.2
+     ],
+     "km_fjernet": 39248.7,
+     "km_igjen": 159640.0,
+     "vtkm_fjernet": 39248.7
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Torvdalshalsen",
+     "veg": "EV10 S9D1 m7467 SD1 m3-144",
+     "nvdb_id": 197800045,
+     "store_kjt": 2,
+     "xy": [
+      451498.2,
+      7572611.0
+     ],
+     "km_fjernet": 33765.7,
+     "km_igjen": 125874.3,
+     "vtkm_fjernet": 33765.7
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Erdal",
+     "veg": "RV5 S14D1 m4889 SD1 m4-89",
+     "nvdb_id": 456355880,
+     "store_kjt": 4,
+     "xy": [
+      11842.4,
+      6851039.3
+     ],
+     "km_fjernet": 26807.3,
+     "km_igjen": 99067.0,
+     "vtkm_fjernet": 26807.3
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Bu",
+     "veg": "RV7 S25D1 m4713 SD1 m107-164",
+     "nvdb_id": 591243320,
+     "store_kjt": 2,
+     "xy": [
+      51815.0,
+      6731654.3
+     ],
+     "km_fjernet": 21387.2,
+     "km_igjen": 77679.8,
+     "vtkm_fjernet": 21387.2
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Lora",
+     "veg": "EV136 S15D1 m8038 SD1 m3-161",
+     "nvdb_id": 91204073,
+     "store_kjt": 6,
+     "xy": [
+      170319.2,
+      6908189.6
+     ],
+     "km_fjernet": 20488.8,
+     "km_igjen": 57191.0,
+     "vtkm_fjernet": 20488.8
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Koltjønna",
+     "veg": "EV6 S96D1 m1484 SD1 m3-168",
+     "nvdb_id": 87072193,
+     "store_kjt": 5,
+     "xy": [
+      371263.8,
+      7137549.1
+     ],
+     "km_fjernet": 15591.7,
+     "km_igjen": 41599.3,
+     "vtkm_fjernet": 15591.7
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Voilan",
+     "veg": "RV9 S7D1 m5881 SD1 m5-47",
+     "nvdb_id": 84545138,
+     "store_kjt": 1,
+     "xy": [
+      80041.9,
+      6512391.0
+     ],
+     "km_fjernet": 10360.9,
+     "km_igjen": 31238.4,
+     "vtkm_fjernet": 10360.9
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Skjeringsdalen",
+     "veg": "RV15 S14D1 m9254 SD1 m18-186",
+     "nvdb_id": 78911377,
+     "store_kjt": 0,
+     "xy": [
+      94446.0,
+      6894374.8
+     ],
+     "km_fjernet": 10125.7,
+     "km_igjen": 21112.7,
+     "vtkm_fjernet": 10125.7
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Ytre sortvik",
+     "veg": "EV69 S7D1 m13420 SD1 m3-128",
+     "nvdb_id": 92849157,
+     "store_kjt": 3,
+     "xy": [
+      882175.7,
+      7873176.4
+     ],
+     "km_fjernet": 7234.1,
+     "km_igjen": 13878.6,
+     "vtkm_fjernet": 7234.1
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Votteskaret",
+     "veg": "EV75 S2D1 m2088 SD1 m3-107",
+     "nvdb_id": 92841737,
+     "store_kjt": 1,
+     "xy": [
+      1095344.1,
+      7882943.4
+     ],
+     "km_fjernet": 5318.5,
+     "km_igjen": 8560.1,
+     "vtkm_fjernet": 5318.5
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Lovrabakkane I",
+     "veg": "RV13 S13D1 m2846-2895",
+     "nvdb_id": 79696405,
+     "store_kjt": 1,
+     "xy": [
+      2651.8,
+      6619692.9
+     ],
+     "km_fjernet": 3429.9,
+     "km_igjen": 5130.2,
+     "vtkm_fjernet": 3429.9
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Hauglandsfossen",
+     "veg": "RV41 S6D1 m7525 SD1 m4-140",
+     "nvdb_id": 408018302,
+     "store_kjt": 0,
+     "xy": [
+      117059.7,
+      6514801.3
+     ],
+     "km_fjernet": 2897.5,
+     "km_igjen": 2232.8,
+     "vtkm_fjernet": 2897.5
+    }
+   ]
+  }
+ }
+}

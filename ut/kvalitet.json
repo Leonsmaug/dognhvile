@@ -1,0 +1,148 @@
+{
+ "logisk_konsistens": {
+  "mulige_dobbeltregistreringer": [
+   {
+    "a": "E18 Lillesand YX",
+    "b": "E18 Lillesand Circle K",
+    "id_a": 628556737,
+    "id_b": 741429134,
+    "avstand_m": 473
+   },
+   {
+    "a": "E39 Sokn",
+    "b": "E39 Sokn",
+    "id_a": 1027710246,
+    "id_b": 1027840766,
+    "avstand_m": 0
+   }
+  ],
+  "plasser_ikke_stedfestet_paa_E_R": [
+   {
+    "navn": "E134 Liamyrane Best Røldal",
+    "vsr": "EA134 S13D1000 m677"
+   }
+  ]
+ },
+ "stedfesting": {
+  "median_m": 69.6,
+  "maks_m": 920,
+  "over_200_m": [
+   {
+    "navn": "E6 Mosjøen St1",
+    "m": 246
+   },
+   {
+    "navn": "E39 Bergen travpark",
+    "m": 588
+   },
+   {
+    "navn": "Rv. 70 Håsøran (Ottem transport)",
+    "m": 888
+   },
+   {
+    "navn": "E39 Digerneset",
+    "m": 614
+   },
+   {
+    "navn": "E6/E75 Tana Bru",
+    "m": 323
+   },
+   {
+    "navn": "E6 Fugleåsen",
+    "m": 920
+   },
+   {
+    "navn": "E6 Ormlia",
+    "m": 294
+   },
+   {
+    "navn": "E39/E134 Aksdal",
+    "m": 275
+   }
+  ]
+ },
+ "egenskaper_utfylt": {
+  "Antall oppstillingsplasser vogntog": "63/63",
+  "Antall oppstillingspl. med lading, store kjt.": "39/63",
+  "Øvrig tungbil-lading": "13/63",
+  "Etableringsår": "60/63",
+  "Toalett": "62/63",
+  "Dusj": "61/63",
+  "Belysning": "59/63",
+  "Eier": "58/63",
+  "Lokalisert ved": "62/63"
+ },
+ "under_10_oppstillingsplasser": 11,
+ "tidsmessig": {
+  "adt_aar_gjelder_for": {
+   "2020": 7,
+   "2021": 4,
+   "2022": 5,
+   "2023": 20,
+   "2024": 17,
+   "2025": 7108
+  },
+  "adt_grunnlag": {
+   "Statistisk estimat": 3232,
+   "Erfaringsbasert estimat": 2038,
+   "Kontinuerlig trafikkregistrering": 1219,
+   "Utledet": 423,
+   "Periodisk trafikkregistrering": 142,
+   "Bomstasjon": 47,
+   "Skjønn (Historisk)": 33,
+   "Ferjedatabanken": 25,
+   "Trafikkdatasystemet (Historisk)": 2
+  },
+  "dhp_sist_endret_aar": {
+   "2025": 35,
+   "2026": 28
+  },
+  "dhp_etableringsaar": {
+   "1977": 1,
+   "2003": 1,
+   "2007": 1,
+   "2011": 1,
+   "2012": 3,
+   "2013": 2,
+   "2014": 5,
+   "2015": 7,
+   "2016": 7,
+   "2017": 3,
+   "2018": 6,
+   "2019": 2,
+   "2020": 6,
+   "2021": 2,
+   "2022": 1,
+   "2023": 1,
+   "2024": 1,
+   "2025": 5,
+   "2026": 5,
+   "None": 3
+  },
+  "kravkilde": "Håndbok V136 er fra 2014. Sjekk om den fortsatt gjelder (Statens vegvesen)."
+ },
+ "vegnett_uten_adt_km": 394,
+ "fullstendighet_overture": {
+  "release": "2026-11-18.0",
+  "overture_relevante_ved_er": 52,
+  "kategorier": {
+   "parking": 11,
+   "truck_gas_station": 10,
+   "ingen": 6,
+   "community_and_government": 6,
+   "arts_and_entertainment": 3,
+   "truck_stop": 3,
+   "burger_restaurant": 2,
+   "hiking_trail": 2,
+   "park": 2,
+   "campground": 2,
+   "public_restroom": 2,
+   "restaurant": 1,
+   "gas_station": 1,
+   "monument": 1
+  },
+  "nvdb_plasser_med_overture_innen_1km": "7/63",
+  "overture_uten_nvdb_plass_innen_2km": 44,
+  "overture_uten_nvdb_i_hull": []
+ }
+}

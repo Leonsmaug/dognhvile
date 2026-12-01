@@ -1,0 +1,27 @@
+{
+"type": "FeatureCollection",
+"name": "kandidater_fri_plassering",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "type": "ny", "navn": null, "veg": "E69", "km_fjernet": 267.5, "km_igjen": 887.8, "rang": 1 }, "geometry": { "type": "Point", "coordinates": [ 25.08352, 70.52443 ] } },
+{ "type": "Feature", "properties": { "type": "ny", "navn": null, "veg": "E10", "km_fjernet": 131.5, "km_igjen": 756.3, "rang": 2 }, "geometry": { "type": "Point", "coordinates": [ 14.74067, 68.356 ] } },
+{ "type": "Feature", "properties": { "type": "ny", "navn": null, "veg": "R7", "km_fjernet": 101.9, "km_igjen": 654.4, "rang": 3 }, "geometry": { "type": "Point", "coordinates": [ 6.91555, 60.47162 ] } },
+{ "type": "Feature", "properties": { "type": "ny", "navn": null, "veg": "E16", "km_fjernet": 98.2, "km_igjen": 556.2, "rang": 4 }, "geometry": { "type": "Point", "coordinates": [ 10.08325, 60.38041 ] } },
+{ "type": "Feature", "properties": { "type": "ny", "navn": null, "veg": "E10", "km_fjernet": 69.7, "km_igjen": 486.5, "rang": 5 }, "geometry": { "type": "Point", "coordinates": [ 16.3654, 68.56883 ] } },
+{ "type": "Feature", "properties": { "type": "ny", "navn": null, "veg": "E75", "km_fjernet": 67.0, "km_igjen": 419.5, "rang": 6 }, "geometry": { "type": "Point", "coordinates": [ 31.01832, 70.34166 ] } },
+{ "type": "Feature", "properties": { "type": "ny", "navn": null, "veg": "E39", "km_fjernet": 55.4, "km_igjen": 364.1, "rang": 7 }, "geometry": { "type": "Point", "coordinates": [ 5.82111, 61.21008 ] } },
+{ "type": "Feature", "properties": { "type": "ny", "navn": null, "veg": "E8", "km_fjernet": 53.5, "km_igjen": 310.6, "rang": 8 }, "geometry": { "type": "Point", "coordinates": [ 19.14786, 69.56449 ] } },
+{ "type": "Feature", "properties": { "type": "ny", "navn": null, "veg": "R41", "km_fjernet": 49.0, "km_igjen": 261.6, "rang": 9 }, "geometry": { "type": "Point", "coordinates": [ 8.52756, 58.81194 ] } },
+{ "type": "Feature", "properties": { "type": "ny", "navn": null, "veg": "E136", "km_fjernet": 45.4, "km_igjen": 216.2, "rang": 10 }, "geometry": { "type": "Point", "coordinates": [ 8.12544, 62.29457 ] } },
+{ "type": "Feature", "properties": { "type": "ny", "navn": null, "veg": "R13", "km_fjernet": 43.5, "km_igjen": 172.7, "rang": 11 }, "geometry": { "type": "Point", "coordinates": [ 6.16563, 59.2343 ] } },
+{ "type": "Feature", "properties": { "type": "ny", "navn": null, "veg": "R15", "km_fjernet": 39.7, "km_igjen": 133.0, "rang": 12 }, "geometry": { "type": "Point", "coordinates": [ 7.25284, 61.96304 ] } },
+{ "type": "Feature", "properties": { "type": "ny", "navn": null, "veg": "E69", "km_fjernet": 35.9, "km_igjen": 97.1, "rang": 13 }, "geometry": { "type": "Point", "coordinates": [ 25.76329, 71.05659 ] } },
+{ "type": "Feature", "properties": { "type": "ny", "navn": null, "veg": "R92", "km_fjernet": 22.4, "km_igjen": 74.7, "rang": 14 }, "geometry": { "type": "Point", "coordinates": [ 23.79379, 69.24337 ] } },
+{ "type": "Feature", "properties": { "type": "ny", "navn": null, "veg": "E6", "km_fjernet": 21.4, "km_igjen": 53.3, "rang": 15 }, "geometry": { "type": "Point", "coordinates": [ 12.09937, 64.2315 ] } },
+{ "type": "Feature", "properties": { "type": "ny", "navn": null, "veg": "R9", "km_fjernet": 21.0, "km_igjen": 32.2, "rang": 16 }, "geometry": { "type": "Point", "coordinates": [ 7.77713, 58.54077 ] } },
+{ "type": "Feature", "properties": { "type": "ny", "navn": null, "veg": "R94", "km_fjernet": 10.7, "km_igjen": 21.5, "rang": 17 }, "geometry": { "type": "Point", "coordinates": [ 23.6515, 70.67441 ] } },
+{ "type": "Feature", "properties": { "type": "ny", "navn": null, "veg": "R5", "km_fjernet": 9.6, "km_igjen": 12.0, "rang": 18 }, "geometry": { "type": "Point", "coordinates": [ 5.4342, 61.59651 ] } },
+{ "type": "Feature", "properties": { "type": "ny", "navn": null, "veg": "E6", "km_fjernet": 3.6, "km_igjen": 8.4, "rang": 19 }, "geometry": { "type": "Point", "coordinates": [ 22.97317, 70.13761 ] } },
+{ "type": "Feature", "properties": { "type": "ny", "navn": null, "veg": "E10", "km_fjernet": 1.9, "km_igjen": 6.5, "rang": 20 }, "geometry": { "type": "Point", "coordinates": [ 13.82673, 68.26314 ] } }
+]
+}
