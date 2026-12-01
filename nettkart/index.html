@@ -22,13 +22,15 @@
     <legend>Variant</legend>
     <label><input type="radio" name="variant" value="hoved" checked> Grenseovergang = plass (hovedvariant)</label>
     <label><input type="radio" name="variant" value="ug"> Uten plasser i nabolandet</label>
-    <label><input type="radio" name="variant" value="diff"> Terskel etter tungtrafikk (1,5 / 2,5 / 3 t)</label>
+    <label><input type="radio" name="variant" value="diff"> Terskel etter tungtrafikk (1 / 2,5 / 3,5 t, V136)</label>
   </fieldset>
 
   <fieldset>
     <legend>Kartlag</legend>
     <label><input type="checkbox" id="vis-plasser" checked> Døgnhvileplasser (NVDB)</label>
     <label><input type="checkbox" id="vis-forslag" checked> Foreslåtte plasser</label>
+    <label><input type="checkbox" id="vis-raste"> Hovedrasteplasser (NVDB 39)</label>
+    <label><input type="checkbox" id="vis-tent"> TEN-T-vegnettet (NVDB 826)</label>
     <label><input type="checkbox" id="vis-bakgrunn" checked> Bakgrunnskart (Kartverket)</label>
   </fieldset>
 
@@ -40,6 +42,9 @@
     <li><i class="prikk" style="background:#257de0"></i>Døgnhvileplass</li>
     <li><i class="prikk firkant" style="background:#257de0"></i>Døgnhvileplass med tungbillading</li>
     <li><i class="rute"></i>Foreslått plass (tall = rekkefølge)</li>
+    <li><i class="prikk liten" style="background:#6f6f6f;border-color:#6f6f6f"></i>Hovedrasteplass for tungbil (hul: ikke kandidat)</li>
+    <li><i class="linje bred" style="background:rgba(25,135,84,.45)"></i>TEN-T hovednett (AFIR: lading hver 60 km)</li>
+    <li><i class="linje bred" style="background:rgba(25,135,84,.2)"></i>TEN-T samlet nett (AFIR: lading hver 100 km)</li>
   </ul>
 
   <div id="info" class="info" aria-live="polite"><p class="hint">Klikk på et hull eller en plass for detaljer.</p></div>
@@ -48,7 +53,12 @@
     <summary>Metode og kilder</summary>
     <p>Kjøretid for vogntog = lengde / (faktor × fartsgrense, høyst 80 km/t). Ferjer teller 0 kjøretid.
       Dijkstra fra alle døgnhvileplassene samtidig; et punkt er i hull når det er mer enn 1,25 t til nærmeste plass.
-      Forslag: grådig valg som fjerner mest hull, først blant hovedrasteplasser dimensjonert for tungbil.</p>
+      Forslag: grådig valg som fjerner mest hull, først blant hovedrasteplasser dimensjonert for tungbil.
+      Terskel etter tungtrafikk: 1 t (ÅDT lange ≥ 2 500), 2,5 t, 3,5 t (ÅDT lange &lt; 200); timetallene er fra V136,
+      ÅDT-grensene er egne antakelser.</p>
+    <p>Andre krav med egen enhet: hovedrasteplass ca. 1 t kjøring (V273, strategi), tungbillading på TEN-T
+      60 km (hovednett) / 100 km (samlet nett) per retning innen 2030 (AFIR, bindende). TEN-T fra NVDB 826;
+      hovednett avledet fra Prop. 71 LS (2025–2026).</p>
     <p>Data: NVDB API Les v4 (Statens vegvesen, NLOD 2.0), bakgrunnskart © Kartverket. Vegnettet leses som
       FlatGeobuf med HTTP range requests (bare utsnittet hentes).</p>
     <p>Prototype i IS-930 (UiA), høst 2026. Ikke et offisielt kart fra Statens vegvesen.</p>

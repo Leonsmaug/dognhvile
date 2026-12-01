@@ -11,9 +11,11 @@ og legger til det som manglet etter første kjøring:
     «plass i nabolandet» i hovedvarianten, fordi svenske og finske plasser ikke er med
     i NVDB. Hull klassifiseres som «mellom plasser», «blindveg» eller «ved grensen».
  B. Terskel: fast 2,5 t (hovedvariant) og differensiert etter tungtrafikk
-    (ÅDT lange kjøretøy < 200: 3,0 t, >= 2 500: 1,5 t, ellers 2,5 t). V136 gir ingen
-    tall for «lite» og «stor» trafikk; grensene er våre egne (ca. nedre kvartil og
-    øvre tidel av ÅDT lange på E/R) og må stå som antakelse.
+    (ÅDT lange kjøretøy < 200: 3,5 t, >= 2 500: 1,0 t, ellers 2,5 t). Timetallene er
+    endepunktene i V136 4.1 («3–3,5 t i områder med lite trafikk», «ned mot 1 t ved
+    høy trafikk»). V136 gir ingen ÅDT-grenser; 200 og 2 500 er våre egne (ca. nedre
+    kvartil og øvre tidel av ÅDT lange på E/R) og må stå som antakelse. V136 bruker
+    ÅDT for kjøretøy > 16 m; NVDB har bare andel >= 5,6 m, så det er en tilnærming.
  C. Fylke per hull og andel av hvert fylkes E/R-km i hull.
  D. Lokalisering, to grådige varianter som tetter alle hull (mål: km i hull):
       fri      kandidater er alle noder i eller nær hull (gir minste antall)
@@ -42,7 +44,8 @@ a03 = importlib.util.module_from_spec(spec); spec.loader.exec_module(a03)
 
 GRENSE_M = 3000          # blindende nærmere riksgrensen enn dette = grenseovergang
 TERSKEL_FAST = 2.5
-LITE, STOR = 200, 2500   # ÅDT lange kjøretøy
+LITE, STOR = 200, 2500   # ÅDT lange kjøretøy (egen antakelse)
+T_LITE, T_STOR = 3.5, 1.0   # V136 4.1, endepunktene i intervallene
 FYLKER = {3: "Oslo", 11: "Rogaland", 15: "Møre og Romsdal", 18: "Nordland", 31: "Østfold",
           32: "Akershus", 33: "Buskerud", 34: "Innlandet", 39: "Vestfold", 40: "Telemark",
           42: "Agder", 46: "Vestland", 50: "Trøndelag", 55: "Troms", 56: "Finnmark"}
@@ -56,9 +59,9 @@ def terskel(lange, diff):
     if lange is None:
         return TERSKEL_FAST
     if lange < LITE:
-        return 3.0
+        return T_LITE
     if lange >= STOR:
-        return 1.5
+        return T_STOR
     return 2.5
 
 
@@ -377,7 +380,7 @@ def main():
             "dognhvileplasser": len(dh), "med_lading_tunge": lading,
             "lading_oppstillingsplasser": sum(1 for o in dh if (o["eg"].get("Antall oppstillingspl. med lading, store kjt.") or 0) > 0),
             "lading_ovrig_ja": sum(1 for o in dh if o["eg"].get("Øvrig tungbil-lading") == "Ja"),
-            "antakelser": {"terskel_fast_t": TERSKEL_FAST, "diff_lite_lange_lt": LITE, "diff_stor_lange_ge": STOR,
+            "antakelser": {"terskel_fast_t": TERSKEL_FAST, "diff_lite_lange_lt": LITE, "diff_stor_lange_ge": STOR, "diff_t_lite": T_LITE, "diff_t_stor": T_STOR,
                            "grense_m": GRENSE_M, "vogntog_maks_kmt": a03.TUNG_MAKS, "ferje_kjoretid": 0,
                            "tilkomst_maks_m": a03.TILKOMST_MAKS_M, "rasteplass_tilkomst_maks_m": 1000},
             "varianter": resultater}
