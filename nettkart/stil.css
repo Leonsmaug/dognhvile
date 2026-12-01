@@ -45,3 +45,4 @@ a { color: var(--aksent); }
 @media (max-width: 640px) { .ol-scale-line { left: 8px; bottom: auto; top: 8px; } }
 .prikk.liten { width: 8px; height: 8px; margin: 0 1.5px; box-shadow: none; }
 .linje.bred { height: 8px; }
+.linje.veg { height: 3px; background: #34495e; box-shadow: 0 0 0 1.5px #fff, 0 0 0 2.5px #bbb; }

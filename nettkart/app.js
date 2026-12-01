@@ -12,7 +12,7 @@ const timer = (t) => {
   return `${Math.floor(m / 60)} t ${m % 60} min`;
 };
 
-const FARGE = { mellom: "#f47230", blind: "#8a3ffc", grense: "#f2a600", veg: "#c8c8c8", plass: "#257de0",
+const FARGE = { mellom: "#f47230", blind: "#8a3ffc", grense: "#f2a600", veg: "#34495e", plass: "#257de0",
   hovednett: "rgba(25, 135, 84, 0.45)", samlet: "rgba(25, 135, 84, 0.2)", raste: "#6f6f6f" };
 
 // ---------- projeksjon og bakgrunn ----------
@@ -48,7 +48,11 @@ let variant = "hoved";
 const iVariant = (f) => (variant === "hoved" ? f.get("i_hoved") : variant === "ug" ? f.get("i_ug") : f.get("i_diff")) === 1;
 const klasse = (f) => (variant === "ug" ? f.get("klasse_ug") : f.get("klasse")) || "mellom plasser";
 
-const vegStil = new ol.style.Style({ stroke: new ol.style.Stroke({ color: FARGE.veg, width: 1.4 }) });
+// mørk blågrå veg med hvit kant: synlig både på gråtonekartet og på hvit bakgrunn
+const vegStil = [
+  new ol.style.Style({ stroke: new ol.style.Stroke({ color: "rgba(255,255,255,0.9)", width: 4 }), zIndex: 0 }),
+  new ol.style.Style({ stroke: new ol.style.Stroke({ color: FARGE.veg, width: 2 }), zIndex: 1 }),
+];
 const hullStiler = {
   "mellom plasser": new ol.style.Style({ stroke: new ol.style.Stroke({ color: FARGE.mellom, width: 4 }) }),
   blindveg: new ol.style.Style({ stroke: new ol.style.Stroke({ color: FARGE.blind, width: 4, lineDash: [8, 5] }) }),
