@@ -1,0 +1,16 @@
+fylkesnr,fylke,vogntogkm_dogn,oppstillingsplasser,dognhvileplasser,rate
+03,Oslo,458858.0,0,0,0.0
+33,Buskerud,500838.0,31,2,6.2
+55,Troms,303053.0,22,2,7.3
+50,Trøndelag,726194.0,55,4,7.6
+46,Vestland,871419.0,91,8,10.4
+39,Vestfold,385943.0,40,1,10.4
+56,Finnmark,251315.0,30,3,11.9
+18,Nordland,464811.0,56,6,12.0
+15,Møre og Romsdal,276501.0,46,3,16.6
+11,Rogaland,450309.0,81,4,18.0
+31,Østfold,461385.0,87,2,18.9
+34,Innlandet,1138142.0,236,11,20.7
+42,Agder,554128.0,125,7,22.6
+40,Telemark,304817.0,72,4,23.6
+32,Akershus,1078381.0,264,5,24.5

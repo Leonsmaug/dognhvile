@@ -1,0 +1,172 @@
+// Hull mellom døgnhvileplasser – nettkart i EUREF89 UTM 33 (EPSG:25833) med OpenLayers, proj4 og flatgeobuf
+// fra vendor/ (ingen CDN). Kartet leser bare statiske filer i data/. Vegnett og hull er FlatGeobuf med romlig
+// indeks: flatgeobuf.deserialize(url, bbox) henter bare objektene i utsnittet med HTTP range requests.
+// All tekst fra datafilene escapes med esc() før den settes inn i HTML.
+
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
+  ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const tall = (x, d = 0) => Number(x).toLocaleString("nb-NO", { maximumFractionDigits: d, minimumFractionDigits: d });
+const timer = (t) => {
+  if (t === null || t === undefined || !Number.isFinite(Number(t))) return "ingen plass nåbar";
+  const m = Math.round(Number(t) * 60);
+  return `${Math.floor(m / 60)} t ${m % 60} min`;
+};
+
+const FARGE = { mellom: "#f47230", blind: "#8a3ffc", grense: "#f2a600", veg: "#c8c8c8", plass: "#257de0" };
+
+// ---------- projeksjon og bakgrunn ----------
+const EPSG = "EPSG:25833";
+proj4.defs(EPSG, "+proj=utm +zone=33 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs");
+ol.proj.proj4.register(proj4);
+const UTSTREKNING = [-2500000, 3500000, 3045984, 9045984];
+ol.proj.get(EPSG).setExtent(UTSTREKNING);
+const NORGE = [-90000, 6430000, 1130000, 7970000];
+const KV_RUTENETT = new ol.tilegrid.TileGrid({
+  extent: UTSTREKNING, origin: [-2500000, 9045984], tileSize: 256,
+  resolutions: Array.from({ length: 18 }, (_, z) => 21664 / 2 ** z),
+});
+const bakgrunn = new ol.layer.Tile({
+  opacity: 0.85,
+  source: new ol.source.XYZ({
+    url: "https://cache.kartverket.no/v1/wmts/1.0.0/topograatone/default/utm33n/{z}/{y}/{x}.png",
+    projection: EPSG, crossOrigin: "anonymous", tileGrid: KV_RUTENETT,
+    attributions: '© <a href="https://www.kartverket.no/" target="_blank" rel="noopener">Kartverket</a> · NVDB © Statens vegvesen (NLOD)',
+  }),
+});
+
+// ---------- lag ----------
+const geojson = new ol.format.GeoJSON({ dataProjection: EPSG, featureProjection: EPSG });
+const vegKilde = new ol.source.Vector();
+const hullKilde = new ol.source.Vector();
+const plassKilde = new ol.source.Vector({ url: "data/plasser.geojson", format: geojson });
+const forslagKilde = new ol.source.Vector({ url: "data/forslag.geojson", format: geojson });
+
+let variant = "hoved";
+const iVariant = (f) => (variant === "hoved" ? f.get("i_hoved") : variant === "ug" ? f.get("i_ug") : f.get("i_diff")) === 1;
+const klasse = (f) => (variant === "ug" ? f.get("klasse_ug") : f.get("klasse")) || "mellom plasser";
+
+const vegStil = new ol.style.Style({ stroke: new ol.style.Stroke({ color: FARGE.veg, width: 1.4 }) });
+const hullStiler = {
+  "mellom plasser": new ol.style.Style({ stroke: new ol.style.Stroke({ color: FARGE.mellom, width: 4 }) }),
+  blindveg: new ol.style.Style({ stroke: new ol.style.Stroke({ color: FARGE.blind, width: 4, lineDash: [8, 5] }) }),
+  "ved grensen": new ol.style.Style({ stroke: new ol.style.Stroke({ color: FARGE.grense, width: 4 }) }),
+};
+const plassStil = (f) => {
+  const lading = Number(f.get("lading_store")) > 0 || f.get("lading_ovrig") === "Ja";
+  const fill = new ol.style.Fill({ color: FARGE.plass });
+  const stroke = new ol.style.Stroke({ color: "#ffffff", width: 1.5 });
+  return new ol.style.Style({
+    image: lading ? new ol.style.RegularShape({ points: 4, radius: 7.5, angle: Math.PI / 4, fill, stroke })
+      : new ol.style.Circle({ radius: 5.5, fill, stroke }),
+    zIndex: 5,
+  });
+};
+const forslagStil = (f) => new ol.style.Style({
+  image: new ol.style.RegularShape({ points: 4, radius: 8, angle: 0,
+    fill: new ol.style.Fill({ color: "#ffffff" }), stroke: new ol.style.Stroke({ color: "#000000", width: 2 }) }),
+  text: new ol.style.Text({ text: String(f.get("rang")), offsetX: 13, offsetY: -9, font: "bold 12px system-ui, sans-serif",
+    fill: new ol.style.Fill({ color: "#111" }), stroke: new ol.style.Stroke({ color: "#fff", width: 3 }) }),
+  zIndex: 6,
+});
+
+const vegLag = new ol.layer.Vector({ source: vegKilde, style: vegStil });
+const hullLag = new ol.layer.Vector({ source: hullKilde, style: (f) => (iVariant(f) ? hullStiler[klasse(f)] : null) });
+const plassLag = new ol.layer.Vector({ source: plassKilde, style: plassStil });
+const forslagLag = new ol.layer.Vector({ source: forslagKilde, style: forslagStil });
+
+const mobil = () => window.matchMedia("(max-width: 640px)").matches;
+const kart = new ol.Map({
+  target: "kart",
+  layers: [bakgrunn, vegLag, hullLag, plassLag, forslagLag],
+  view: new ol.View({ projection: EPSG, extent: UTSTREKNING, constrainOnlyCenter: true,
+    center: ol.extent.getCenter(NORGE), resolution: 1500, minResolution: 2, maxResolution: 6000, enableRotation: false }),
+  controls: ol.control.defaults.defaults({ rotate: false, attributionOptions: { collapsible: true } })
+    .extend([new ol.control.ScaleLine({ units: "metric" })]),
+});
+window.kart = kart;
+kart.getView().fit(NORGE, { padding: [20, 20, 20, mobil() ? 20 : 390] });
+
+// ---------- FlatGeobuf: hent bare det som ligger i utsnittet ----------
+async function lesFgb(url, kilde, bbox) {
+  const rect = { minX: bbox[0], minY: bbox[1], maxX: bbox[2], maxY: bbox[3] };
+  const nye = [];
+  for await (const f of flatgeobuf.deserialize(url, rect)) nye.push(geojson.readFeature(f));
+  return nye;
+}
+const hentet = { veg: [], hull: [] };   // utsnitt som allerede er hentet
+const dekket = (liste, bbox) => liste.some((b) => ol.extent.containsExtent(b, bbox));
+async function hentUtsnitt() {
+  const bbox = ol.extent.buffer(kart.getView().calculateExtent(kart.getSize()), 20000);
+  for (const [navn, url, kilde] of [["veg", "data/vegnett.fgb", vegKilde], ["hull", "data/hull.fgb", hullKilde]]) {
+    if (dekket(hentet[navn], bbox)) continue;
+    try {
+      const nye = await lesFgb(url, kilde, bbox);
+      const finnes = new Set(kilde.getFeatures().map((f) => f.get("fgbnokkel")));
+      const leggTil = nye.filter((f) => {
+        const k = `${f.get("veg")}|${f.get("fylke")}|${f.get("hull_id")}|${f.getGeometry().getFirstCoordinate().join(",")}`;
+        f.set("fgbnokkel", k);
+        return !finnes.has(k);
+      });
+      kilde.addFeatures(leggTil);
+      hentet[navn].push(bbox);
+    } catch (e) {
+      console.error("Kunne ikke lese", url, e);
+    }
+  }
+  window.kartKlar = true;
+}
+kart.on("moveend", hentUtsnitt);
+
+// ---------- tall og kontroller ----------
+let meta = null;
+const NOKKEL = { hoved: "fast_2.5_grense", ug: "fast_2.5_uten_grense", diff: "diff_grense" };
+function visTall() {
+  if (!meta) return;
+  const v = meta.varianter[NOKKEL[variant]];
+  document.getElementById("tall").innerHTML = `
+    <div><b>${tall(v.andel_hull * 100, 1)} %</b><span>av ${tall(v.km_er)} km E/R i hull (${tall(v.km_hull)} km)</span></div>
+    <div><b>${tall(v.antall_hull_10km)}</b><span>hull på minst 10 km</span></div>
+    <div><b>${tall(v.vtkm_andel_hull * 100, 1)} %</b><span>av kjøringen med lange kjøretøy går i hull</span></div>
+    <div><b>${tall(meta.med_lading)} av ${tall(meta.dognhvileplasser)}</b><span>plasser har tungbillading</span></div>`;
+}
+fetch("data/meta.json").then((r) => r.json()).then((m) => { meta = m; visTall(); });
+
+document.querySelectorAll('input[name="variant"]').forEach((r) => r.addEventListener("change", () => {
+  variant = r.value;
+  hullLag.changed();
+  forslagLag.setVisible(document.getElementById("vis-forslag").checked && variant === "hoved");
+  visTall();
+}));
+document.getElementById("vis-plasser").addEventListener("change", (e) => plassLag.setVisible(e.target.checked));
+document.getElementById("vis-forslag").addEventListener("change", (e) => forslagLag.setVisible(e.target.checked && variant === "hoved"));
+document.getElementById("vis-bakgrunn").addEventListener("change", (e) => bakgrunn.setVisible(e.target.checked));
+
+// ---------- klikk ----------
+const vegnr = (v) => String(v ?? "").split(" ")[0].replace(/^EV/, "E").replace(/^RV/, "Rv ");
+const rad = (k, v) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`;
+kart.on("singleclick", (ev) => {
+  const f = kart.forEachFeatureAtPixel(ev.pixel, (x, lag) => (lag === hullLag && !iVariant(x) ? undefined : x),
+    { hitTolerance: 6, layerFilter: (l) => l !== vegLag });
+  const info = document.getElementById("info");
+  if (!f) { info.innerHTML = '<p class="hint">Klikk på et hull eller en plass for detaljer.</p>'; return; }
+  if (f.get("rang") !== undefined) {
+    info.innerHTML = `<h2>Forslag nr. ${esc(f.get("rang"))}</h2><table>${
+      rad("Type", f.get("type") === "rasteplass" ? "Eksisterende hovedrasteplass" : "Nytt sted (ingen egnet rasteplass)")
+    }${f.get("navn") ? rad("Navn", f.get("navn")) : ""}${rad("Veg", vegnr(f.get("veg")))}${rad("Fjerner", `${tall(f.get("km_fjernet"))} km hull`)}</table>`;
+  } else if (f.get("plasser_vogntog") !== undefined) {
+    const lading = [Number(f.get("lading_store")) > 0 ? `${f.get("lading_store")} ladeplasser` : null,
+      f.get("lading_ovrig") === "Ja" ? "annen tungbillading" : null].filter(Boolean).join(", ") || "ikke registrert";
+    info.innerHTML = `<h2>${esc(f.get("navn"))}</h2><table>${rad("Veg", f.get("veg"))}${rad("Fylke", f.get("fylke"))}${
+      rad("Oppstillingsplasser vogntog", f.get("plasser_vogntog"))}${rad("Lading tunge", lading)}${
+      rad("Ligger ved", f.get("lokalisert_ved"))}${rad("Eier", f.get("eier"))}${rad("NVDB-id", f.get("nvdb_id"))}</table>`;
+  } else {
+    info.innerHTML = `<h2>Hull på ${esc(f.get("veg"))}</h2><table>${rad("Klasse", klasse(f))}${rad("Fylke", f.get("fylke"))}${
+      rad("Lengst til nærmeste plass", timer(f.get("t_til_plass")))}${
+      rad("ÅDT lange kjøretøy", f.get("adt_lange") === null ? "mangler" : tall(f.get("adt_lange")))}</table>
+      <p class="hint">Tiden gjelder hovedvarianten (grenseovergang = plass).</p>`;
+  }
+});
+kart.on("pointermove", (ev) => {
+  const treff = kart.hasFeatureAtPixel(ev.pixel, { hitTolerance: 6, layerFilter: (l) => l !== vegLag && l !== bakgrunn });
+  kart.getTargetElement().style.cursor = treff ? "pointer" : "";
+});

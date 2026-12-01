@@ -71,7 +71,7 @@ def main():
 
     # ---------------- tidsmessig
     raa = {}
-    rf = ROT.parent / "data" / "dhp_809.jsonl"
+    rf = DATA / "dhp_809.jsonl"
     if rf.exists():
         for l in rf.open():
             o = json.loads(l); raa[o["id"]] = o.get("metadata", {})

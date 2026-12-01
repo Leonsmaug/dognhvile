@@ -1,5 +1,5 @@
 {
- "laget": "2026-12-01T01:17",
+ "laget": "2026-12-01T09:38",
  "kilder": "NVDB API Les v4 (NLOD), Natural Earth 10m riksgrenser",
  "dognhvileplasser": 63,
  "med_lading_tunge": 12,
@@ -716,29 +716,16 @@
     },
     {
      "type": "rasteplass",
-     "navn": null,
-     "veg": "FV837 S1D1 m19-80",
-     "nvdb_id": 89248010,
-     "store_kjt": 1,
-     "xy": [
-      536567.3,
-      7595288.3
-     ],
-     "km_fjernet": 134.7,
-     "km_igjen": 767.5
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Bu",
-     "veg": "RV7 S25D1 m4713 SD1 m107-164",
-     "nvdb_id": 591243320,
+     "navn": "Gimsøystraumen",
+     "veg": "EV10 S12D1 m5705 SD1 m3-144",
+     "nvdb_id": 89342905,
      "store_kjt": 2,
      "xy": [
-      51815.0,
-      6731654.3
+      469860.3,
+      7572060.0
      ],
-     "km_fjernet": 101.3,
-     "km_igjen": 666.2
+     "km_fjernet": 111.0,
+     "km_igjen": 791.3
     },
     {
      "type": "rasteplass",
@@ -751,72 +738,46 @@
       6697921.2
      ],
      "km_fjernet": 98.2,
-     "km_igjen": 568.0
+     "km_igjen": 693.1
     },
     {
      "type": "rasteplass",
-     "navn": "Votteskaret",
-     "veg": "EV75 S2D1 m2088 SD1 m3-107",
-     "nvdb_id": 92841737,
-     "store_kjt": 1,
+     "navn": "Lille Skånland",
+     "veg": "EV10 S27D1 m6062 SD1 m3-107",
+     "nvdb_id": 91602646,
+     "store_kjt": 3,
      "xy": [
-      1095344.1,
-      7882943.4
+      564792.4,
+      7609979.1
      ],
-     "km_fjernet": 67.0,
-     "km_igjen": 501.0
+     "km_fjernet": 66.4,
+     "km_igjen": 626.6
     },
     {
      "type": "rasteplass",
-     "navn": "Erdal",
-     "veg": "RV5 S14D1 m4889 SD1 m4-89",
-     "nvdb_id": 456355880,
+     "navn": "Sarastein",
+     "veg": "EV8 S5D1 m10938 SD1 m9-82",
+     "nvdb_id": 570817135,
      "store_kjt": 4,
      "xy": [
-      11842.4,
-      6851039.3
-     ],
-     "km_fjernet": 64.9,
-     "km_igjen": 436.1
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Torvdalshalsen",
-     "veg": "EV10 S9D1 m7467 SD1 m3-144",
-     "nvdb_id": 197800045,
-     "store_kjt": 2,
-     "xy": [
-      451498.2,
-      7572611.0
-     ],
-     "km_fjernet": 61.3,
-     "km_igjen": 374.8
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Aspenes",
-     "veg": "EV8 S7D1 m10480 SD1 m5-149",
-     "nvdb_id": 91594776,
-     "store_kjt": 2,
-     "xy": [
-      674058.4,
-      7693218.3
+      666077.0,
+      7712701.1
      ],
      "km_fjernet": 53.5,
-     "km_igjen": 321.2
+     "km_igjen": 573.1
     },
     {
      "type": "rasteplass",
-     "navn": "Hauglandsfossen",
-     "veg": "RV41 S6D1 m7525 SD1 m4-140",
-     "nvdb_id": 408018302,
-     "store_kjt": 0,
+     "navn": "Sjodiplane",
+     "veg": "RV41 S11D1 m3192 SD1 m9-120",
+     "nvdb_id": 1021699810,
+     "store_kjt": 2,
      "xy": [
-      117059.7,
-      6514801.3
+      128983.3,
+      6547992.8
      ],
      "km_fjernet": 49.0,
-     "km_igjen": 272.2
+     "km_igjen": 524.1
     },
     {
      "type": "rasteplass",
@@ -829,59 +790,46 @@
       6908189.6
      ],
      "km_fjernet": 45.4,
-     "km_igjen": 226.8
+     "km_igjen": 478.7
     },
     {
      "type": "rasteplass",
-     "navn": "Lovrabakkane I",
-     "veg": "RV13 S13D1 m2846-2895",
-     "nvdb_id": 79696405,
-     "store_kjt": 1,
+     "navn": "Eikefjord",
+     "veg": "RV5 S17D1 m4715 SD1 m3-136",
+     "nvdb_id": 141540477,
+     "store_kjt": 4,
      "xy": [
-      2651.8,
-      6619692.9
+      -4733.1,
+      6865683.1
      ],
-     "km_fjernet": 43.5,
-     "km_igjen": 183.4
+     "km_fjernet": 40.2,
+     "km_igjen": 438.5
     },
     {
      "type": "rasteplass",
-     "navn": "Skjeringsdalen",
-     "veg": "RV15 S14D1 m9254 SD1 m18-186",
-     "nvdb_id": 78911377,
-     "store_kjt": 0,
+     "navn": "Repparfjord sletta",
+     "veg": "RV94 S1D1 m6367 SD1 m4-108",
+     "nvdb_id": 844915630,
+     "store_kjt": 6,
      "xy": [
-      94446.0,
-      6894374.8
-     ],
-     "km_fjernet": 39.7,
-     "km_igjen": 143.6
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Kargeneset",
-     "veg": "RV94 S4D1 m709 SD1 m3-87",
-     "nvdb_id": 363387907,
-     "store_kjt": 5,
-     "xy": [
-      824298.1,
-      7848025.3
+      847880.4,
+      7842612.4
      ],
      "km_fjernet": 29.0,
-     "km_igjen": 114.6
+     "km_igjen": 409.5
     },
     {
      "type": "rasteplass",
-     "navn": "Pikefossen",
-     "veg": "EV45 S7D1 m2052 SD1 m74-92",
-     "nvdb_id": 92725195,
+     "navn": "Kjerringnesdalen",
+     "veg": "RV85 S5D1 m8362 SD1 m3-166",
+     "nvdb_id": 89242092,
      "store_kjt": 2,
      "xy": [
-      837178.5,
-      7711864.1
+      520285.9,
+      7616713.1
      ],
-     "km_fjernet": 22.4,
-     "km_igjen": 92.2
+     "km_fjernet": 25.7,
+     "km_igjen": 383.7
     },
     {
      "type": "rasteplass",
@@ -894,20 +842,20 @@
       7137549.1
      ],
      "km_fjernet": 21.4,
-     "km_igjen": 70.8
+     "km_igjen": 362.3
     },
     {
      "type": "rasteplass",
-     "navn": "Voilan",
-     "veg": "RV9 S7D1 m5881 SD1 m5-47",
-     "nvdb_id": 84545138,
-     "store_kjt": 1,
+     "navn": "Syrtveitfossane",
+     "veg": "RV9 S8D1 m8604 SD1 m4-15",
+     "nvdb_id": 655793445,
+     "store_kjt": 4,
      "xy": [
-      80041.9,
-      6512391.0
+      83215.7,
+      6522471.8
      ],
      "km_fjernet": 21.0,
-     "km_igjen": 49.8
+     "km_igjen": 341.3
     },
     {
      "type": "rasteplass",
@@ -920,33 +868,86 @@
       7906814.6
      ],
      "km_fjernet": 17.7,
-     "km_igjen": 32.0
+     "km_igjen": 323.6
     },
     {
      "type": "rasteplass",
-     "navn": "Bjørnnes rasteplass",
-     "veg": "EV6 S217D1 m8679 SD1 m3-197",
-     "nvdb_id": 92775338,
-     "store_kjt": 10,
+     "navn": "Veidnes",
+     "veg": "EV6 S215D1 m196 SD1 m4-189",
+     "nvdb_id": 92775383,
+     "store_kjt": 4,
      "xy": [
-      875267.0,
-      7808131.6
+      878214.8,
+      7844126.4
      ],
      "km_fjernet": 14.3,
-     "km_igjen": 17.8
+     "km_igjen": 309.3
     },
     {
-     "type": "rasteplass",
-     "navn": "Lille Skånland",
-     "veg": "EV10 S27D1 m6062 SD1 m3-107",
-     "nvdb_id": 91602646,
-     "store_kjt": 3,
+     "type": "ny",
+     "navn": null,
+     "veg": "R7",
      "xy": [
-      564792.4,
-      7609979.1
+      56263.101259192044,
+      6731243.186117042
      ],
-     "km_fjernet": 7.1,
-     "km_igjen": 10.6
+     "km_fjernet": 101.9,
+     "km_igjen": 207.4
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E75",
+     "xy": [
+      1095329.5542062444,
+      7882974.164425865
+     ],
+     "km_fjernet": 67.0,
+     "km_igjen": 140.4
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R13",
+     "xy": [
+      -3145.1404333987157,
+      6599573.658671355
+     ],
+     "km_fjernet": 43.5,
+     "km_igjen": 96.9
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R15",
+     "xy": [
+      94426.38375138666,
+      6894317.802665265
+     ],
+     "km_fjernet": 39.7,
+     "km_igjen": 57.2
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E39",
+     "xy": [
+      -12697.349928904965,
+      6805288.800122957
+     ],
+     "km_fjernet": 24.7,
+     "km_igjen": 32.4
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R92",
+     "xy": [
+      846785.0964425479,
+      7706445.7612604145
+     ],
+     "km_fjernet": 22.4,
+     "km_igjen": 10.0
     },
     {
      "type": "ny",
@@ -957,24 +958,10 @@
       7800994.272090986
      ],
      "km_fjernet": 3.6,
-     "km_igjen": 7.0
+     "km_igjen": 6.4
     }
    ],
    "rangert_etter_vogntogkm": [
-    {
-     "type": "rasteplass",
-     "navn": "Oterberget",
-     "veg": "EV10 S23D1 m9214 SD1 m3-75",
-     "nvdb_id": 89318303,
-     "store_kjt": 2,
-     "xy": [
-      544791.2,
-      7599244.1
-     ],
-     "km_fjernet": 69831.6,
-     "km_igjen": 320353.4,
-     "vtkm_fjernet": 69831.6
-    },
     {
      "type": "rasteplass",
      "navn": "Repparfjord sletta",
@@ -986,22 +973,50 @@
       7842612.4
      ],
      "km_fjernet": 55269.5,
-     "km_igjen": 265083.8,
+     "km_igjen": 334915.4,
      "vtkm_fjernet": 55269.5
     },
     {
      "type": "rasteplass",
-     "navn": "Aspenes",
-     "veg": "EV8 S7D1 m10480 SD1 m5-149",
-     "nvdb_id": 91594776,
-     "store_kjt": 2,
+     "navn": "Lille Skånland",
+     "veg": "EV10 S27D1 m6062 SD1 m3-107",
+     "nvdb_id": 91602646,
+     "store_kjt": 3,
      "xy": [
-      674058.4,
-      7693218.3
+      564792.4,
+      7609979.1
+     ],
+     "km_fjernet": 52948.3,
+     "km_igjen": 281967.1,
+     "vtkm_fjernet": 52948.3
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Sarastein",
+     "veg": "EV8 S5D1 m10938 SD1 m9-82",
+     "nvdb_id": 570817135,
+     "store_kjt": 4,
+     "xy": [
+      666077.0,
+      7712701.1
      ],
      "km_fjernet": 47636.8,
-     "km_igjen": 217447.1,
+     "km_igjen": 234330.3,
      "vtkm_fjernet": 47636.8
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Gimsøystraumen",
+     "veg": "EV10 S12D1 m5705 SD1 m3-144",
+     "nvdb_id": 89342905,
+     "store_kjt": 2,
+     "xy": [
+      469860.3,
+      7572060.0
+     ],
+     "km_fjernet": 43341.7,
+     "km_igjen": 190988.6,
+     "vtkm_fjernet": 43341.7
     },
     {
      "type": "rasteplass",
@@ -1014,50 +1029,8 @@
       6697921.2
      ],
      "km_fjernet": 39278.7,
-     "km_igjen": 178168.4,
+     "km_igjen": 151709.9,
      "vtkm_fjernet": 39278.7
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Torvdalshalsen",
-     "veg": "EV10 S9D1 m7467 SD1 m3-144",
-     "nvdb_id": 197800045,
-     "store_kjt": 2,
-     "xy": [
-      451498.2,
-      7572611.0
-     ],
-     "km_fjernet": 33765.7,
-     "km_igjen": 144402.7,
-     "vtkm_fjernet": 33765.7
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Erdal",
-     "veg": "RV5 S14D1 m4889 SD1 m4-89",
-     "nvdb_id": 456355880,
-     "store_kjt": 4,
-     "xy": [
-      11842.4,
-      6851039.3
-     ],
-     "km_fjernet": 26809.1,
-     "km_igjen": 117593.6,
-     "vtkm_fjernet": 26809.1
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Bu",
-     "veg": "RV7 S25D1 m4713 SD1 m107-164",
-     "nvdb_id": 591243320,
-     "store_kjt": 2,
-     "xy": [
-      51815.0,
-      6731654.3
-     ],
-     "km_fjernet": 24137.8,
-     "km_igjen": 93455.8,
-     "vtkm_fjernet": 24137.8
     },
     {
      "type": "rasteplass",
@@ -1070,8 +1043,22 @@
       6908189.6
      ],
      "km_fjernet": 20488.8,
-     "km_igjen": 72967.0,
+     "km_igjen": 131221.1,
      "vtkm_fjernet": 20488.8
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Eikefjord",
+     "veg": "RV5 S17D1 m4715 SD1 m3-136",
+     "nvdb_id": 141540477,
+     "store_kjt": 4,
+     "xy": [
+      -4733.1,
+      6865683.1
+     ],
+     "km_fjernet": 16786.9,
+     "km_igjen": 114434.2,
+     "vtkm_fjernet": 16786.9
     },
     {
      "type": "rasteplass",
@@ -1084,92 +1071,78 @@
       7137549.1
      ],
      "km_fjernet": 15591.7,
-     "km_igjen": 57375.3,
+     "km_igjen": 98842.6,
      "vtkm_fjernet": 15591.7
     },
     {
      "type": "rasteplass",
-     "navn": "Voilan",
-     "veg": "RV9 S7D1 m5881 SD1 m5-47",
-     "nvdb_id": 84545138,
-     "store_kjt": 1,
+     "navn": "Syrtveitfossane",
+     "veg": "RV9 S8D1 m8604 SD1 m4-15",
+     "nvdb_id": 655793445,
+     "store_kjt": 4,
      "xy": [
-      80041.9,
-      6512391.0
+      83215.7,
+      6522471.8
      ],
      "km_fjernet": 10360.9,
-     "km_igjen": 47014.4,
+     "km_igjen": 88481.6,
      "vtkm_fjernet": 10360.9
     },
     {
      "type": "rasteplass",
-     "navn": "Skjeringsdalen",
-     "veg": "RV15 S14D1 m9254 SD1 m18-186",
-     "nvdb_id": 78911377,
-     "store_kjt": 0,
+     "navn": "Veidnessletta",
+     "veg": "EV69 S4D1 m14137 SD1 m3-218",
+     "nvdb_id": 92848091,
+     "store_kjt": 4,
      "xy": [
-      94446.0,
-      6894374.8
-     ],
-     "km_fjernet": 10125.7,
-     "km_igjen": 36888.7,
-     "vtkm_fjernet": 10125.7
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Utsiken - Turfjordhøyda",
-     "veg": "EV69 S2D1 m4677 SD1 m3-70",
-     "nvdb_id": 92846903,
-     "store_kjt": 6,
-     "xy": [
-      888161.9,
-      7918327.2
+      887989.5,
+      7906814.6
      ],
      "km_fjernet": 8577.0,
-     "km_igjen": 28311.7,
+     "km_igjen": 79904.6,
      "vtkm_fjernet": 8577.0
     },
     {
      "type": "rasteplass",
-     "navn": "Hauglandsfossen",
-     "veg": "RV41 S6D1 m7525 SD1 m4-140",
-     "nvdb_id": 408018302,
-     "store_kjt": 0,
+     "navn": "Sjodiplane",
+     "veg": "RV41 S11D1 m3192 SD1 m9-120",
+     "nvdb_id": 1021699810,
+     "store_kjt": 2,
      "xy": [
-      117059.7,
-      6514801.3
+      128983.3,
+      6547992.8
      ],
      "km_fjernet": 8093.7,
-     "km_igjen": 20218.0,
+     "km_igjen": 71810.9,
      "vtkm_fjernet": 8093.7
     },
     {
      "type": "rasteplass",
-     "navn": "Lovrabakkane I",
-     "veg": "RV13 S13D1 m2846-2895",
-     "nvdb_id": 79696405,
-     "store_kjt": 1,
+     "navn": "Kjerringnesdalen",
+     "veg": "RV85 S5D1 m8362 SD1 m3-166",
+     "nvdb_id": 89242092,
+     "store_kjt": 2,
      "xy": [
-      2651.8,
-      6619692.9
+      520285.9,
+      7616713.1
      ],
-     "km_fjernet": 7228.6,
-     "km_igjen": 12989.3,
-     "vtkm_fjernet": 7228.6
+     "km_fjernet": 7307.3,
+     "km_igjen": 64503.6,
+     "vtkm_fjernet": 7307.3
     },
     {
      "type": "rasteplass",
-     "navn": "Votteskaret",
-     "veg": "EV75 S2D1 m2088 SD1 m3-107",
-     "nvdb_id": 92841737,
-     "store_kjt": 1,
+     "navn": "Veidnes",
+     "veg": "EV6 S215D1 m196 SD1 m4-189",
+     "nvdb_id": 92775383,
+     "store_kjt": 4,
      "xy": [
-      1095344.1,
-      7882943.4
+      878214.8,
+      7844126.4
      ],
-     "km_fjernet": 6686.6,
-     "km_igjen": 6302.7,
-     "vtkm_fjernet": 6686.6
+     "km_fjernet": 3593.2,
+     "km_igjen": 60910.4,
+     "vtkm_fjernet": 3593.2
     }
    ]
   },
@@ -2017,81 +1990,68 @@
    "rasteplass_forst": [
     {
      "type": "rasteplass",
-     "navn": "Ássebákti",
-     "veg": "RV92 S3D1 m11918 SD1 m3-122",
-     "nvdb_id": 787928583,
-     "store_kjt": 5,
-     "xy": [
-      899168.6,
-      7737344.4
-     ],
-     "km_fjernet": 266.4,
-     "km_igjen": 1641.5
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Skarvbergvika",
-     "veg": "EV69 S8D1 m1701 SD2 m5-105",
-     "nvdb_id": 1017152545,
-     "store_kjt": 2,
-     "xy": [
-      880936.8,
-      7868404.0
-     ],
-     "km_fjernet": 253.1,
-     "km_igjen": 1388.4
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Bakkejord",
-     "veg": "EV10 S31D1 m4301 SD1 m5-145",
-     "nvdb_id": 89318783,
+     "navn": "Veidnes",
+     "veg": "EV6 S215D1 m196 SD1 m4-189",
+     "nvdb_id": 92775383,
      "store_kjt": 4,
      "xy": [
-      600040.2,
-      7604020.3
+      878214.8,
+      7844126.4
      ],
-     "km_fjernet": 219.8,
-     "km_igjen": 1168.5
+     "km_fjernet": 263.0,
+     "km_igjen": 1644.8
     },
     {
      "type": "rasteplass",
-     "navn": "Hattneset",
-     "veg": "EV10 S17D1 m8018 SD1 m3-92",
-     "nvdb_id": 89342975,
-     "store_kjt": 0,
-     "xy": [
-      493516.6,
-      7589355.0
-     ],
-     "km_fjernet": 125.8,
-     "km_igjen": 1042.8
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Aspenes",
-     "veg": "EV8 S7D1 m10480 SD1 m5-149",
-     "nvdb_id": 91594776,
+     "navn": "Váljohka",
+     "veg": "EV6 S226D1 m572 SD1 m3-62",
+     "nvdb_id": 92860757,
      "store_kjt": 2,
      "xy": [
-      674058.4,
-      7693218.3
+      921423.3,
+      7769692.5
      ],
-     "km_fjernet": 124.8,
-     "km_igjen": 918.0
+     "km_fjernet": 188.2,
+     "km_igjen": 1456.6
     },
     {
      "type": "rasteplass",
-     "navn": "Bu",
-     "veg": "RV7 S25D1 m4713 SD1 m107-164",
-     "nvdb_id": 591243320,
+     "navn": "Lille Skånland",
+     "veg": "EV10 S27D1 m6062 SD1 m3-107",
+     "nvdb_id": 91602646,
+     "store_kjt": 3,
+     "xy": [
+      564792.4,
+      7609979.1
+     ],
+     "km_fjernet": 184.7,
+     "km_igjen": 1272.0
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Hatteng",
+     "veg": "EV6 S181D1 m3103 SD1 m4-124",
+     "nvdb_id": 91603107,
      "store_kjt": 2,
      "xy": [
-      51815.0,
-      6731654.3
+      694811.9,
+      7692589.9
      ],
-     "km_fjernet": 101.3,
-     "km_igjen": 816.6
+     "km_fjernet": 121.8,
+     "km_igjen": 1150.2
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Gimsøystraumen",
+     "veg": "EV10 S12D1 m5705 SD1 m3-144",
+     "nvdb_id": 89342905,
+     "store_kjt": 2,
+     "xy": [
+      469860.3,
+      7572060.0
+     ],
+     "km_fjernet": 111.0,
+     "km_igjen": 1039.2
     },
     {
      "type": "rasteplass",
@@ -2104,72 +2064,33 @@
       6697921.2
      ],
      "km_fjernet": 98.2,
-     "km_igjen": 718.4
+     "km_igjen": 941.0
     },
     {
      "type": "rasteplass",
-     "navn": "Storskog",
-     "veg": "EV105 S2D1 m4428 SD1 m3-90",
-     "nvdb_id": 92840709,
-     "store_kjt": 5,
-     "xy": [
-      1084468.3,
-      7801222.2
-     ],
-     "km_fjernet": 86.1,
-     "km_igjen": 632.4
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Áidejávri",
-     "veg": "EV45 S12D1 m4303 SD1 m3-144",
-     "nvdb_id": 92724130,
-     "store_kjt": 2,
-     "xy": [
-      835079.5,
-      7648045.0
-     ],
-     "km_fjernet": 76.0,
-     "km_igjen": 556.3
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Votteskaret",
-     "veg": "EV75 S2D1 m2088 SD1 m3-107",
-     "nvdb_id": 92841737,
-     "store_kjt": 1,
-     "xy": [
-      1095344.1,
-      7882943.4
-     ],
-     "km_fjernet": 67.0,
-     "km_igjen": 489.3
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Erdal",
-     "veg": "RV5 S14D1 m4889 SD1 m4-89",
-     "nvdb_id": 456355880,
+     "navn": "Veidnessletta",
+     "veg": "EV69 S4D1 m14137 SD1 m3-218",
+     "nvdb_id": 92848091,
      "store_kjt": 4,
      "xy": [
-      11842.4,
-      6851039.3
+      887989.5,
+      7906814.6
      ],
-     "km_fjernet": 64.9,
-     "km_igjen": 424.4
+     "km_fjernet": 58.2,
+     "km_igjen": 882.7
     },
     {
      "type": "rasteplass",
-     "navn": "Hauglandsfossen",
-     "veg": "RV41 S6D1 m7525 SD1 m4-140",
-     "nvdb_id": 408018302,
-     "store_kjt": 0,
+     "navn": "Sjodiplane",
+     "veg": "RV41 S11D1 m3192 SD1 m9-120",
+     "nvdb_id": 1021699810,
+     "store_kjt": 2,
      "xy": [
-      117059.7,
-      6514801.3
+      128983.3,
+      6547992.8
      ],
      "km_fjernet": 49.0,
-     "km_igjen": 375.4
+     "km_igjen": 833.7
     },
     {
      "type": "rasteplass",
@@ -2182,85 +2103,59 @@
       6908189.6
      ],
      "km_fjernet": 45.4,
-     "km_igjen": 330.0
+     "km_igjen": 788.3
     },
     {
      "type": "rasteplass",
-     "navn": "Lovrabakkane I",
-     "veg": "RV13 S13D1 m2846-2895",
-     "nvdb_id": 79696405,
+     "navn": "Eikefjord",
+     "veg": "RV5 S17D1 m4715 SD1 m3-136",
+     "nvdb_id": 141540477,
+     "store_kjt": 4,
+     "xy": [
+      -4733.1,
+      6865683.1
+     ],
+     "km_fjernet": 40.2,
+     "km_igjen": 748.2
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Sarastein",
+     "veg": "EV8 S5D1 m10938 SD1 m9-82",
+     "nvdb_id": 570817135,
+     "store_kjt": 4,
+     "xy": [
+      666077.0,
+      7712701.1
+     ],
+     "km_fjernet": 29.7,
+     "km_igjen": 718.5
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Osli",
+     "veg": "RV73 S3D1 m16363 SD1 m6-68",
+     "nvdb_id": 262888187,
      "store_kjt": 1,
      "xy": [
-      2651.8,
-      6619692.9
-     ],
-     "km_fjernet": 43.5,
-     "km_igjen": 286.5
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Skjeringsdalen",
-     "veg": "RV15 S14D1 m9254 SD1 m18-186",
-     "nvdb_id": 78911377,
-     "store_kjt": 0,
-     "xy": [
-      94446.0,
-      6894374.8
-     ],
-     "km_fjernet": 39.7,
-     "km_igjen": 246.8
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Kargeneset",
-     "veg": "RV94 S4D1 m709 SD1 m3-87",
-     "nvdb_id": 363387907,
-     "store_kjt": 5,
-     "xy": [
-      824298.1,
-      7848025.3
-     ],
-     "km_fjernet": 29.0,
-     "km_igjen": 217.8
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Krutvatn",
-     "veg": "RV73 S4D1 m11139-11195",
-     "nvdb_id": 89578631,
-     "store_kjt": 1,
-     "xy": [
-      471716.1,
-      7285466.1
+      461855.5,
+      7284112.6
      ],
      "km_fjernet": 28.4,
-     "km_igjen": 189.4
+     "km_igjen": 690.1
     },
     {
      "type": "rasteplass",
-     "navn": "Nallavuopia",
-     "veg": "EV6 S182D1 m8474 SD1 m3-166",
-     "nvdb_id": 91600843,
+     "navn": "Kjerringnesdalen",
+     "veg": "RV85 S5D1 m8362 SD1 m3-166",
+     "nvdb_id": 89242092,
      "store_kjt": 2,
      "xy": [
-      704820.2,
-      7705441.7
+      520285.9,
+      7616713.1
      ],
-     "km_fjernet": 26.7,
-     "km_igjen": 162.7
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Støa rasteplass",
-     "veg": "RV25 S14D1 m8757 SD1 m4-111",
-     "nvdb_id": 88704875,
-     "store_kjt": 2,
-     "xy": [
-      382927.8,
-      6793787.6
-     ],
-     "km_fjernet": 24.6,
-     "km_igjen": 138.1
+     "km_fjernet": 25.7,
+     "km_igjen": 664.3
     },
     {
      "type": "rasteplass",
@@ -2273,7 +2168,7 @@
       7029858.9
      ],
      "km_fjernet": 23.7,
-     "km_igjen": 114.4
+     "km_igjen": 640.6
     },
     {
      "type": "rasteplass",
@@ -2286,85 +2181,143 @@
       7137549.1
      ],
      "km_fjernet": 21.4,
-     "km_igjen": 93.0
+     "km_igjen": 619.2
     },
     {
      "type": "rasteplass",
-     "navn": "Voilan",
-     "veg": "RV9 S7D1 m5881 SD1 m5-47",
-     "nvdb_id": 84545138,
-     "store_kjt": 1,
+     "navn": "Syrtveitfossane",
+     "veg": "RV9 S8D1 m8604 SD1 m4-15",
+     "nvdb_id": 655793445,
+     "store_kjt": 4,
      "xy": [
-      80041.9,
-      6512391.0
+      83215.7,
+      6522471.8
      ],
      "km_fjernet": 21.0,
-     "km_igjen": 71.9
+     "km_igjen": 598.2
     },
     {
      "type": "rasteplass",
-     "navn": "Vidis",
-     "veg": "EV6 S229D1 m2561 SD1 m3-56",
-     "nvdb_id": 92772991,
-     "store_kjt": 2,
-     "xy": [
-      948118.1,
-      7804870.9
-     ],
-     "km_fjernet": 20.0,
-     "km_igjen": 51.9
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Utsiken - Turfjordhøyda",
-     "veg": "EV69 S2D1 m4677 SD1 m3-70",
-     "nvdb_id": 92846903,
+     "navn": "Repparfjord sletta",
+     "veg": "RV94 S1D1 m6367 SD1 m4-108",
+     "nvdb_id": 844915630,
      "store_kjt": 6,
      "xy": [
-      888161.9,
-      7918327.2
+      847880.4,
+      7842612.4
      ],
-     "km_fjernet": 17.7,
-     "km_igjen": 34.2
+     "km_fjernet": 16.9,
+     "km_igjen": 581.3
     },
     {
-     "type": "rasteplass",
-     "navn": "Skreda",
-     "veg": "EV10 S7D1 m609 SD1 m127-141",
-     "nvdb_id": 89342870,
-     "store_kjt": 2,
+     "type": "ny",
+     "navn": null,
+     "veg": "R92",
      "xy": [
-      437982.4,
-      7560275.9
+      843867.3153852705,
+      7701867.353884674
      ],
-     "km_fjernet": 10.9,
-     "km_igjen": 23.3
+     "km_fjernet": 140.3,
+     "km_igjen": 441.0
     },
     {
-     "type": "rasteplass",
-     "navn": "Bjørnnes rasteplass",
-     "veg": "EV6 S217D1 m8679 SD1 m3-197",
-     "nvdb_id": 92775338,
-     "store_kjt": 10,
+     "type": "ny",
+     "navn": null,
+     "veg": "R7",
      "xy": [
-      875267.0,
-      7808131.6
+      56139.20708135422,
+      6731247.2515527215
      ],
-     "km_fjernet": 8.2,
-     "km_igjen": 15.1
+     "km_fjernet": 101.9,
+     "km_igjen": 339.1
     },
     {
-     "type": "rasteplass",
-     "navn": "Lille Skånland",
-     "veg": "EV10 S27D1 m6062 SD1 m3-107",
-     "nvdb_id": 91602646,
-     "store_kjt": 3,
+     "type": "ny",
+     "navn": null,
+     "veg": "E105",
      "xy": [
-      564792.4,
-      7609979.1
+      1084498.701979057,
+      7801187.441544641
      ],
-     "km_fjernet": 3.6,
-     "km_igjen": 11.5
+     "km_fjernet": 86.1,
+     "km_igjen": 253.0
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E75",
+     "xy": [
+      1095329.5542062444,
+      7882974.164425865
+     ],
+     "km_fjernet": 67.0,
+     "km_igjen": 186.0
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R13",
+     "xy": [
+      -3086.7491922852932,
+      6602853.123323403
+     ],
+     "km_fjernet": 43.5,
+     "km_igjen": 142.6
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R15",
+     "xy": [
+      94459.82042808499,
+      6894389.113721432
+     ],
+     "km_fjernet": 39.7,
+     "km_igjen": 102.8
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E6",
+     "xy": [
+      599534.3057276789,
+      7590681.452533108
+     ],
+     "km_fjernet": 38.8,
+     "km_igjen": 64.0
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E39",
+     "xy": [
+      -12694.55689863814,
+      6805292.908031454
+     ],
+     "km_fjernet": 24.7,
+     "km_igjen": 39.3
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R25",
+     "xy": [
+      368330.20564318344,
+      6793219.471793109
+     ],
+     "km_fjernet": 24.6,
+     "km_igjen": 14.7
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E6",
+     "xy": [
+      886322.9837437823,
+      7779842.150506499
+     ],
+     "km_fjernet": 3.8,
+     "km_igjen": 10.9
     },
     {
      "type": "ny",
@@ -2375,37 +2328,23 @@
       7800994.272090986
      ],
      "km_fjernet": 3.6,
-     "km_igjen": 7.9
+     "km_igjen": 7.3
     }
    ],
    "rangert_etter_vogntogkm": [
     {
      "type": "rasteplass",
-     "navn": "Bakkejord",
-     "veg": "EV10 S31D1 m4301 SD1 m5-145",
-     "nvdb_id": 89318783,
-     "store_kjt": 4,
+     "navn": "Lille Skånland",
+     "veg": "EV10 S27D1 m6062 SD1 m3-107",
+     "nvdb_id": 91602646,
+     "store_kjt": 3,
      "xy": [
-      600040.2,
-      7604020.3
+      564792.4,
+      7609979.1
      ],
-     "km_fjernet": 120739.3,
-     "km_igjen": 426058.4,
-     "vtkm_fjernet": 120739.3
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Aspenes",
-     "veg": "EV8 S7D1 m10480 SD1 m5-149",
-     "nvdb_id": 91594776,
-     "store_kjt": 2,
-     "xy": [
-      674058.4,
-      7693218.3
-     ],
-     "km_fjernet": 63631.4,
-     "km_igjen": 362427.0,
-     "vtkm_fjernet": 63631.4
+     "km_fjernet": 113175.0,
+     "km_igjen": 433622.7,
+     "vtkm_fjernet": 113175.0
     },
     {
      "type": "rasteplass",
@@ -2418,22 +2357,36 @@
       7844126.4
      ],
      "km_fjernet": 55582.3,
-     "km_igjen": 306844.7,
+     "km_igjen": 378040.4,
      "vtkm_fjernet": 55582.3
     },
     {
      "type": "rasteplass",
-     "navn": "Hattneset",
-     "veg": "EV10 S17D1 m8018 SD1 m3-92",
-     "nvdb_id": 89342975,
-     "store_kjt": 0,
+     "navn": "Smalak",
+     "veg": "EV8 S6D1 m2709 SD1 m6-130",
+     "nvdb_id": 570817136,
+     "store_kjt": 4,
      "xy": [
-      493516.6,
-      7589355.0
+      666839.5,
+      7708658.6
      ],
-     "km_fjernet": 46492.4,
-     "km_igjen": 260352.3,
-     "vtkm_fjernet": 46492.4
+     "km_fjernet": 53812.0,
+     "km_igjen": 324228.4,
+     "vtkm_fjernet": 53812.0
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Gimsøystraumen",
+     "veg": "EV10 S12D1 m5705 SD1 m3-144",
+     "nvdb_id": 89342905,
+     "store_kjt": 2,
+     "xy": [
+      469860.3,
+      7572060.0
+     ],
+     "km_fjernet": 43341.7,
+     "km_igjen": 280886.7,
+     "vtkm_fjernet": 43341.7
     },
     {
      "type": "rasteplass",
@@ -2446,50 +2399,8 @@
       6697921.2
      ],
      "km_fjernet": 39278.7,
-     "km_igjen": 221073.6,
+     "km_igjen": 241608.0,
      "vtkm_fjernet": 39278.7
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Lahppujavri",
-     "veg": "RV92 S7D1 m11937 SD1 m3-24",
-     "nvdb_id": 92761721,
-     "store_kjt": 3,
-     "xy": [
-      846767.3,
-      7706447.4
-     ],
-     "km_fjernet": 26919.9,
-     "km_igjen": 194153.7,
-     "vtkm_fjernet": 26919.9
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Erdal",
-     "veg": "RV5 S14D1 m4889 SD1 m4-89",
-     "nvdb_id": 456355880,
-     "store_kjt": 4,
-     "xy": [
-      11842.4,
-      6851039.3
-     ],
-     "km_fjernet": 26809.1,
-     "km_igjen": 167344.6,
-     "vtkm_fjernet": 26809.1
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Bu",
-     "veg": "RV7 S25D1 m4713 SD1 m107-164",
-     "nvdb_id": 591243320,
-     "store_kjt": 2,
-     "xy": [
-      51815.0,
-      6731654.3
-     ],
-     "km_fjernet": 24137.8,
-     "km_igjen": 143206.9,
-     "vtkm_fjernet": 24137.8
     },
     {
      "type": "rasteplass",
@@ -2502,22 +2413,22 @@
       6908189.6
      ],
      "km_fjernet": 20488.8,
-     "km_igjen": 122718.1,
+     "km_igjen": 221119.1,
      "vtkm_fjernet": 20488.8
     },
     {
      "type": "rasteplass",
-     "navn": "Storskog",
-     "veg": "EV105 S2D1 m4428 SD1 m3-90",
-     "nvdb_id": 92840709,
-     "store_kjt": 5,
+     "navn": "Eikefjord",
+     "veg": "RV5 S17D1 m4715 SD1 m3-136",
+     "nvdb_id": 141540477,
+     "store_kjt": 4,
      "xy": [
-      1084468.3,
-      7801222.2
+      -4733.1,
+      6865683.1
      ],
-     "km_fjernet": 18416.0,
-     "km_igjen": 104302.0,
-     "vtkm_fjernet": 18416.0
+     "km_fjernet": 16786.9,
+     "km_igjen": 204332.3,
+     "vtkm_fjernet": 16786.9
     },
     {
      "type": "rasteplass",
@@ -2530,36 +2441,8 @@
       7137549.1
      ],
      "km_fjernet": 15591.7,
-     "km_igjen": 88710.4,
+     "km_igjen": 188740.6,
      "vtkm_fjernet": 15591.7
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Voilan",
-     "veg": "RV9 S7D1 m5881 SD1 m5-47",
-     "nvdb_id": 84545138,
-     "store_kjt": 1,
-     "xy": [
-      80041.9,
-      6512391.0
-     ],
-     "km_fjernet": 10360.9,
-     "km_igjen": 78349.4,
-     "vtkm_fjernet": 10360.9
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Skjeringsdalen",
-     "veg": "RV15 S14D1 m9254 SD1 m18-186",
-     "nvdb_id": 78911377,
-     "store_kjt": 0,
-     "xy": [
-      94446.0,
-      6894374.8
-     ],
-     "km_fjernet": 10125.7,
-     "km_igjen": 68223.7,
-     "vtkm_fjernet": 10125.7
     },
     {
      "type": "rasteplass",
@@ -2571,23 +2454,93 @@
       921423.3,
       7769692.5
      ],
-     "km_fjernet": 8922.0,
-     "km_igjen": 59301.8,
-     "vtkm_fjernet": 8922.0
+     "km_fjernet": 14486.3,
+     "km_igjen": 174254.3,
+     "vtkm_fjernet": 14486.3
     },
     {
      "type": "rasteplass",
-     "navn": "Hauglandsfossen",
-     "veg": "RV41 S6D1 m7525 SD1 m4-140",
-     "nvdb_id": 408018302,
-     "store_kjt": 0,
+     "navn": "Hatteng",
+     "veg": "EV6 S181D1 m3103 SD1 m4-124",
+     "nvdb_id": 91603107,
+     "store_kjt": 2,
      "xy": [
-      117059.7,
-      6514801.3
+      694811.9,
+      7692589.9
+     ],
+     "km_fjernet": 13727.2,
+     "km_igjen": 160527.2,
+     "vtkm_fjernet": 13727.2
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Syrtveitfossane",
+     "veg": "RV9 S8D1 m8604 SD1 m4-15",
+     "nvdb_id": 655793445,
+     "store_kjt": 4,
+     "xy": [
+      83215.7,
+      6522471.8
+     ],
+     "km_fjernet": 10360.9,
+     "km_igjen": 150166.2,
+     "vtkm_fjernet": 10360.9
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Sjodiplane",
+     "veg": "RV41 S11D1 m3192 SD1 m9-120",
+     "nvdb_id": 1021699810,
+     "store_kjt": 2,
+     "xy": [
+      128983.3,
+      6547992.8
      ],
      "km_fjernet": 8093.7,
-     "km_igjen": 51208.0,
+     "km_igjen": 142072.5,
      "vtkm_fjernet": 8093.7
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Repparfjord sletta",
+     "veg": "RV94 S1D1 m6367 SD1 m4-108",
+     "nvdb_id": 844915630,
+     "store_kjt": 6,
+     "xy": [
+      847880.4,
+      7842612.4
+     ],
+     "km_fjernet": 7853.0,
+     "km_igjen": 134219.5,
+     "vtkm_fjernet": 7853.0
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Veidnessletta",
+     "veg": "EV69 S4D1 m14137 SD1 m3-218",
+     "nvdb_id": 92848091,
+     "store_kjt": 4,
+     "xy": [
+      887989.5,
+      7906814.6
+     ],
+     "km_fjernet": 7389.0,
+     "km_igjen": 126830.5,
+     "vtkm_fjernet": 7389.0
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Kjerringnesdalen",
+     "veg": "RV85 S5D1 m8362 SD1 m3-166",
+     "nvdb_id": 89242092,
+     "store_kjt": 2,
+     "xy": [
+      520285.9,
+      7616713.1
+     ],
+     "km_fjernet": 7307.3,
+     "km_igjen": 119523.3,
+     "vtkm_fjernet": 7307.3
     }
    ]
   },
@@ -3296,16 +3249,16 @@
     },
     {
      "type": "rasteplass",
-     "navn": null,
-     "veg": "FV837 S1D1 m19-80",
-     "nvdb_id": 89248010,
-     "store_kjt": 1,
+     "navn": "Gimsøystraumen",
+     "veg": "EV10 S12D1 m5705 SD1 m3-144",
+     "nvdb_id": 89342905,
+     "store_kjt": 2,
      "xy": [
-      536567.3,
-      7595288.3
+      469860.3,
+      7572060.0
      ],
-     "km_fjernet": 123.6,
-     "km_igjen": 633.9
+     "km_fjernet": 108.0,
+     "km_igjen": 649.5
     },
     {
      "type": "rasteplass",
@@ -3318,72 +3271,33 @@
       6697921.2
      ],
      "km_fjernet": 97.3,
-     "km_igjen": 536.6
+     "km_igjen": 552.2
     },
     {
      "type": "rasteplass",
-     "navn": "Bu",
-     "veg": "RV7 S25D1 m4713 SD1 m107-164",
-     "nvdb_id": 591243320,
-     "store_kjt": 2,
+     "navn": "Lille Skånland",
+     "veg": "EV10 S27D1 m6062 SD1 m3-107",
+     "nvdb_id": 91602646,
+     "store_kjt": 3,
      "xy": [
-      51815.0,
-      6731654.3
+      564792.4,
+      7609979.1
      ],
-     "km_fjernet": 85.9,
-     "km_igjen": 450.7
+     "km_fjernet": 66.4,
+     "km_igjen": 485.7
     },
     {
      "type": "rasteplass",
-     "navn": "Erdal",
-     "veg": "RV5 S14D1 m4889 SD1 m4-89",
-     "nvdb_id": 456355880,
+     "navn": "Sarastein",
+     "veg": "EV8 S5D1 m10938 SD1 m9-82",
+     "nvdb_id": 570817135,
      "store_kjt": 4,
      "xy": [
-      11842.4,
-      6851039.3
-     ],
-     "km_fjernet": 64.6,
-     "km_igjen": 386.1
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Gimsøystraumen",
-     "veg": "EV10 S12D1 m5705 SD1 m3-144",
-     "nvdb_id": 89342905,
-     "store_kjt": 2,
-     "xy": [
-      469860.3,
-      7572060.0
-     ],
-     "km_fjernet": 61.3,
-     "km_igjen": 324.7
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Aspenes",
-     "veg": "EV8 S7D1 m10480 SD1 m5-149",
-     "nvdb_id": 91594776,
-     "store_kjt": 2,
-     "xy": [
-      674058.4,
-      7693218.3
+      666077.0,
+      7712701.1
      ],
      "km_fjernet": 53.5,
-     "km_igjen": 271.2
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Votteskaret",
-     "veg": "EV75 S2D1 m2088 SD1 m3-107",
-     "nvdb_id": 92841737,
-     "store_kjt": 1,
-     "xy": [
-      1095344.1,
-      7882943.4
-     ],
-     "km_fjernet": 52.0,
-     "km_igjen": 219.2
+     "km_igjen": 432.2
     },
     {
      "type": "rasteplass",
@@ -3396,33 +3310,33 @@
       6908189.6
      ],
      "km_fjernet": 45.4,
-     "km_igjen": 173.8
+     "km_igjen": 386.8
     },
     {
      "type": "rasteplass",
-     "navn": "Skjeringsdalen",
-     "veg": "RV15 S14D1 m9254 SD1 m18-186",
-     "nvdb_id": 78911377,
-     "store_kjt": 0,
+     "navn": "Eikefjord",
+     "veg": "RV5 S17D1 m4715 SD1 m3-136",
+     "nvdb_id": 141540477,
+     "store_kjt": 4,
      "xy": [
-      94446.0,
-      6894374.8
+      -4733.1,
+      6865683.1
      ],
-     "km_fjernet": 39.7,
-     "km_igjen": 134.1
+     "km_fjernet": 40.2,
+     "km_igjen": 346.6
     },
     {
      "type": "rasteplass",
-     "navn": "Kargeneset",
-     "veg": "RV94 S4D1 m709 SD1 m3-87",
-     "nvdb_id": 363387907,
-     "store_kjt": 5,
+     "navn": "Repparfjord sletta",
+     "veg": "RV94 S1D1 m6367 SD1 m4-108",
+     "nvdb_id": 844915630,
+     "store_kjt": 6,
      "xy": [
-      824298.1,
-      7848025.3
+      847880.4,
+      7842612.4
      ],
      "km_fjernet": 29.0,
-     "km_igjen": 105.1
+     "km_igjen": 317.6
     },
     {
      "type": "rasteplass",
@@ -3435,71 +3349,113 @@
       7137549.1
      ],
      "km_fjernet": 21.4,
-     "km_igjen": 83.7
+     "km_igjen": 296.2
     },
     {
      "type": "rasteplass",
-     "navn": "Voilan",
-     "veg": "RV9 S7D1 m5881 SD1 m5-47",
-     "nvdb_id": 84545138,
-     "store_kjt": 1,
+     "navn": "Syrtveitfossane",
+     "veg": "RV9 S8D1 m8604 SD1 m4-15",
+     "nvdb_id": 655793445,
+     "store_kjt": 4,
      "xy": [
-      80041.9,
-      6512391.0
+      83215.7,
+      6522471.8
      ],
      "km_fjernet": 21.0,
-     "km_igjen": 62.6
+     "km_igjen": 275.2
     },
     {
      "type": "rasteplass",
-     "navn": "Lovrabakkane I",
-     "veg": "RV13 S13D1 m2846-2895",
-     "nvdb_id": 79696405,
-     "store_kjt": 1,
-     "xy": [
-      2651.8,
-      6619692.9
-     ],
-     "km_fjernet": 19.5,
-     "km_igjen": 43.1
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Hauglandsfossen",
-     "veg": "RV41 S6D1 m7525 SD1 m4-140",
-     "nvdb_id": 408018302,
-     "store_kjt": 0,
-     "xy": [
-      117059.7,
-      6514801.3
-     ],
-     "km_fjernet": 17.1,
-     "km_igjen": 26.0
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Bjørnnes rasteplass",
-     "veg": "EV6 S217D1 m8679 SD1 m3-197",
-     "nvdb_id": 92775338,
-     "store_kjt": 10,
-     "xy": [
-      875267.0,
-      7808131.6
-     ],
-     "km_fjernet": 8.5,
-     "km_igjen": 17.4
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Oterberget",
-     "veg": "EV10 S23D1 m9214 SD1 m3-75",
-     "nvdb_id": 89318303,
+     "navn": "Kjerringnesdalen",
+     "veg": "RV85 S5D1 m8362 SD1 m3-166",
+     "nvdb_id": 89242092,
      "store_kjt": 2,
      "xy": [
-      544791.2,
-      7599244.1
+      520285.9,
+      7616713.1
      ],
-     "km_fjernet": 6.8,
+     "km_fjernet": 17.2,
+     "km_igjen": 257.9
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Sjodiplane",
+     "veg": "RV41 S11D1 m3192 SD1 m9-120",
+     "nvdb_id": 1021699810,
+     "store_kjt": 2,
+     "xy": [
+      128983.3,
+      6547992.8
+     ],
+     "km_fjernet": 17.1,
+     "km_igjen": 240.8
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Veidnes",
+     "veg": "EV6 S215D1 m196 SD1 m4-189",
+     "nvdb_id": 92775383,
+     "store_kjt": 4,
+     "xy": [
+      878214.8,
+      7844126.4
+     ],
+     "km_fjernet": 8.5,
+     "km_igjen": 232.3
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R7",
+     "xy": [
+      80127.0885404151,
+      6720750.89688822
+     ],
+     "km_fjernet": 85.9,
+     "km_igjen": 146.4
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E75",
+     "xy": [
+      1095330.133301659,
+      7882977.801800118
+     ],
+     "km_fjernet": 52.0,
+     "km_igjen": 94.4
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R15",
+     "xy": [
+      94428.46001117694,
+      6894313.056275758
+     ],
+     "km_fjernet": 39.7,
+     "km_igjen": 54.6
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "E39",
+     "xy": [
+      -12683.38919513137,
+      6805260.77610946
+     ],
+     "km_fjernet": 24.4,
+     "km_igjen": 30.2
+    },
+    {
+     "type": "ny",
+     "navn": null,
+     "veg": "R13",
+     "xy": [
+      4878.206529902469,
+      6605186.607738075
+     ],
+     "km_fjernet": 19.5,
      "km_igjen": 10.7
     },
     {
@@ -3517,20 +3473,6 @@
    "rangert_etter_vogntogkm": [
     {
      "type": "rasteplass",
-     "navn": "Oterberget",
-     "veg": "EV10 S23D1 m9214 SD1 m3-75",
-     "nvdb_id": 89318303,
-     "store_kjt": 2,
-     "xy": [
-      544791.2,
-      7599244.1
-     ],
-     "km_fjernet": 67725.3,
-     "km_igjen": 303507.6,
-     "vtkm_fjernet": 67725.3
-    },
-    {
-     "type": "rasteplass",
      "navn": "Repparfjord sletta",
      "veg": "RV94 S1D1 m6367 SD1 m4-108",
      "nvdb_id": 844915630,
@@ -3540,22 +3482,50 @@
       7842612.4
      ],
      "km_fjernet": 56982.1,
-     "km_igjen": 246525.4,
+     "km_igjen": 314250.7,
      "vtkm_fjernet": 56982.1
     },
     {
      "type": "rasteplass",
-     "navn": "Aspenes",
-     "veg": "EV8 S7D1 m10480 SD1 m5-149",
-     "nvdb_id": 91594776,
-     "store_kjt": 2,
+     "navn": "Lille Skånland",
+     "veg": "EV10 S27D1 m6062 SD1 m3-107",
+     "nvdb_id": 91602646,
+     "store_kjt": 3,
      "xy": [
-      674058.4,
-      7693218.3
+      564792.4,
+      7609979.1
+     ],
+     "km_fjernet": 52948.3,
+     "km_igjen": 261302.4,
+     "vtkm_fjernet": 52948.3
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Sarastein",
+     "veg": "EV8 S5D1 m10938 SD1 m9-82",
+     "nvdb_id": 570817135,
+     "store_kjt": 4,
+     "xy": [
+      666077.0,
+      7712701.1
      ],
      "km_fjernet": 47636.8,
-     "km_igjen": 198888.7,
+     "km_igjen": 213665.6,
      "vtkm_fjernet": 47636.8
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Gimsøystraumen",
+     "veg": "EV10 S12D1 m5705 SD1 m3-144",
+     "nvdb_id": 89342905,
+     "store_kjt": 2,
+     "xy": [
+      469860.3,
+      7572060.0
+     ],
+     "km_fjernet": 42796.6,
+     "km_igjen": 170869.0,
+     "vtkm_fjernet": 42796.6
     },
     {
      "type": "rasteplass",
@@ -3568,50 +3538,8 @@
       6697921.2
      ],
      "km_fjernet": 39248.7,
-     "km_igjen": 159640.0,
+     "km_igjen": 131620.3,
      "vtkm_fjernet": 39248.7
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Torvdalshalsen",
-     "veg": "EV10 S9D1 m7467 SD1 m3-144",
-     "nvdb_id": 197800045,
-     "store_kjt": 2,
-     "xy": [
-      451498.2,
-      7572611.0
-     ],
-     "km_fjernet": 33765.7,
-     "km_igjen": 125874.3,
-     "vtkm_fjernet": 33765.7
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Erdal",
-     "veg": "RV5 S14D1 m4889 SD1 m4-89",
-     "nvdb_id": 456355880,
-     "store_kjt": 4,
-     "xy": [
-      11842.4,
-      6851039.3
-     ],
-     "km_fjernet": 26807.3,
-     "km_igjen": 99067.0,
-     "vtkm_fjernet": 26807.3
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Bu",
-     "veg": "RV7 S25D1 m4713 SD1 m107-164",
-     "nvdb_id": 591243320,
-     "store_kjt": 2,
-     "xy": [
-      51815.0,
-      6731654.3
-     ],
-     "km_fjernet": 21387.2,
-     "km_igjen": 77679.8,
-     "vtkm_fjernet": 21387.2
     },
     {
      "type": "rasteplass",
@@ -3624,8 +3552,22 @@
       6908189.6
      ],
      "km_fjernet": 20488.8,
-     "km_igjen": 57191.0,
+     "km_igjen": 111131.5,
      "vtkm_fjernet": 20488.8
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Eikefjord",
+     "veg": "RV5 S17D1 m4715 SD1 m3-136",
+     "nvdb_id": 141540477,
+     "store_kjt": 4,
+     "xy": [
+      -4733.1,
+      6865683.1
+     ],
+     "km_fjernet": 16786.9,
+     "km_igjen": 94344.7,
+     "vtkm_fjernet": 16786.9
     },
     {
      "type": "rasteplass",
@@ -3638,92 +3580,78 @@
       7137549.1
      ],
      "km_fjernet": 15591.7,
-     "km_igjen": 41599.3,
+     "km_igjen": 78753.0,
      "vtkm_fjernet": 15591.7
     },
     {
      "type": "rasteplass",
-     "navn": "Voilan",
-     "veg": "RV9 S7D1 m5881 SD1 m5-47",
-     "nvdb_id": 84545138,
-     "store_kjt": 1,
+     "navn": "Syrtveitfossane",
+     "veg": "RV9 S8D1 m8604 SD1 m4-15",
+     "nvdb_id": 655793445,
+     "store_kjt": 4,
      "xy": [
-      80041.9,
-      6512391.0
+      83215.7,
+      6522471.8
      ],
      "km_fjernet": 10360.9,
-     "km_igjen": 31238.4,
+     "km_igjen": 68392.0,
      "vtkm_fjernet": 10360.9
     },
     {
      "type": "rasteplass",
-     "navn": "Skjeringsdalen",
-     "veg": "RV15 S14D1 m9254 SD1 m18-186",
-     "nvdb_id": 78911377,
-     "store_kjt": 0,
+     "navn": "Veidnessletta",
+     "veg": "EV69 S4D1 m14137 SD1 m3-218",
+     "nvdb_id": 92848091,
+     "store_kjt": 4,
      "xy": [
-      94446.0,
-      6894374.8
-     ],
-     "km_fjernet": 10125.7,
-     "km_igjen": 21112.7,
-     "vtkm_fjernet": 10125.7
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Ytre sortvik",
-     "veg": "EV69 S7D1 m13420 SD1 m3-128",
-     "nvdb_id": 92849157,
-     "store_kjt": 3,
-     "xy": [
-      882175.7,
-      7873176.4
+      887989.5,
+      7906814.6
      ],
      "km_fjernet": 7234.1,
-     "km_igjen": 13878.6,
+     "km_igjen": 61158.0,
      "vtkm_fjernet": 7234.1
     },
     {
      "type": "rasteplass",
-     "navn": "Votteskaret",
-     "veg": "EV75 S2D1 m2088 SD1 m3-107",
-     "nvdb_id": 92841737,
-     "store_kjt": 1,
+     "navn": "Kjerringnesdalen",
+     "veg": "RV85 S5D1 m8362 SD1 m3-166",
+     "nvdb_id": 89242092,
+     "store_kjt": 2,
      "xy": [
-      1095344.1,
-      7882943.4
+      520285.9,
+      7616713.1
      ],
-     "km_fjernet": 5318.5,
-     "km_igjen": 8560.1,
-     "vtkm_fjernet": 5318.5
+     "km_fjernet": 5746.1,
+     "km_igjen": 55411.9,
+     "vtkm_fjernet": 5746.1
     },
     {
      "type": "rasteplass",
-     "navn": "Lovrabakkane I",
-     "veg": "RV13 S13D1 m2846-2895",
-     "nvdb_id": 79696405,
-     "store_kjt": 1,
+     "navn": "Sjodiplane",
+     "veg": "RV41 S11D1 m3192 SD1 m9-120",
+     "nvdb_id": 1021699810,
+     "store_kjt": 2,
      "xy": [
-      2651.8,
-      6619692.9
-     ],
-     "km_fjernet": 3429.9,
-     "km_igjen": 5130.2,
-     "vtkm_fjernet": 3429.9
-    },
-    {
-     "type": "rasteplass",
-     "navn": "Hauglandsfossen",
-     "veg": "RV41 S6D1 m7525 SD1 m4-140",
-     "nvdb_id": 408018302,
-     "store_kjt": 0,
-     "xy": [
-      117059.7,
-      6514801.3
+      128983.3,
+      6547992.8
      ],
      "km_fjernet": 2897.5,
-     "km_igjen": 2232.8,
+     "km_igjen": 52514.5,
      "vtkm_fjernet": 2897.5
+    },
+    {
+     "type": "rasteplass",
+     "navn": "Veidnes",
+     "veg": "EV6 S215D1 m196 SD1 m4-189",
+     "nvdb_id": 92775383,
+     "store_kjt": 4,
+     "xy": [
+      878214.8,
+      7844126.4
+     ],
+     "km_fjernet": 2157.5,
+     "km_igjen": 50357.0,
+     "vtkm_fjernet": 2157.5
     }
    ]
   }
