@@ -12,6 +12,7 @@
 <div id="kart" role="application" aria-label="Kart over hull mellom døgnhvileplasser"></div>
 
 <aside id="panel">
+  <button id="lukk" type="button" aria-label="Skjul panelet" title="Skjul panelet">×</button>
   <h1>Hull mellom døgnhvileplasser</h1>
   <p class="ingress">Hvor på E- og riksvegnettet er det mer enn <b>2,5 timers kjøretid</b> for vogntog mellom to
     døgnhvileplasser (Statens vegvesen, håndbok V136), og hvor kan nye plasser ligge?</p>
@@ -47,7 +48,7 @@
     <li><i class="linje bred" style="background:rgba(25,135,84,.2)"></i>TEN-T samlet nett (AFIR: lading hver 100 km)</li>
   </ul>
 
-  <div id="info" class="info" aria-live="polite"><p class="hint">Klikk på et hull eller en plass for detaljer.</p></div>
+  <div id="info" class="info" aria-live="polite"><p class="hint">Klikk på et hull eller en plass for detaljer, eller hvor som helst i kartet for koordinater, adresse og eiendom.</p></div>
 
   <details>
     <summary>Metode og kilder</summary>
@@ -64,6 +65,7 @@
     <p>Prototype i IS-930 (UiA), høst 2026. Ikke et offisielt kart fra Statens vegvesen.</p>
   </details>
 </aside>
+<button id="vis" type="button" aria-label="Vis panelet" hidden>☰ Døgnhvileplasser</button>
 
 <script src="vendor/proj4/proj4.js"></script>
 <script src="vendor/ol/ol.js"></script>

@@ -42,7 +42,23 @@ a { color: var(--aksent); }
   #panel { top: auto; left: 8px; right: 8px; bottom: 8px; width: auto; max-height: 48vh; }
 }
 .ol-scale-line { left: 388px; }
+body.skjult .ol-scale-line { left: 8px; }
 @media (max-width: 640px) { .ol-scale-line { left: 8px; bottom: auto; top: 8px; } }
 .prikk.liten { width: 8px; height: 8px; margin: 0 1.5px; box-shadow: none; }
 .linje.bred { height: 8px; }
 .linje.veg { height: 3px; background: #34495e; box-shadow: 0 0 0 1.5px #fff, 0 0 0 2.5px #bbb; }
+
+/* zoomknappene øverst til høyre, så panelet aldri dekker dem */
+.ol-zoom { left: auto; right: .5em; }
+#lukk { position: sticky; top: 0; float: right; margin: -6px -8px 0 8px; width: 30px; height: 30px; border: 1px solid var(--kant);
+  border-radius: 6px; background: var(--flate); color: var(--tekst); font-size: 18px; line-height: 1; cursor: pointer; }
+#vis { position: absolute; top: 12px; left: 12px; padding: 8px 12px; border: 1px solid var(--kant); border-radius: 8px;
+  background: var(--bg); color: var(--tekst); font: inherit; font-weight: 600; cursor: pointer; box-shadow: 0 2px 12px rgba(0,0,0,.12); }
+body.skjult #panel { display: none; }
+.info th { text-align: left; font-weight: normal; color: var(--dempet); padding: 1px 8px 1px 0; vertical-align: top; white-space: nowrap; }
+.info h3 { font-size: 12px; margin: 8px 0 2px; color: var(--dempet); font-weight: 600; }
+.svak { color: var(--dempet); font-size: 12px; }
+.kopier { font-size: 11px; padding: 0 5px; margin-left: 4px; border: 1px solid var(--kant); border-radius: 4px;
+  background: var(--bg); color: var(--tekst); cursor: pointer; }
+.lenker { margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 13px; }
+@media (max-width: 640px) { #vis { top: auto; bottom: 12px; } }
