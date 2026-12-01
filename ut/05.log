@@ -1,0 +1,58 @@
+warning: The `UV_NATIVE_TLS` environment variable is deprecated and will be removed in a future release. Use `UV_SYSTEM_CERTS` instead.
+Graf: 72371 noder, 75607 kanter, 11571 km, 655 lapper, 28 komponenter, største har 99.8% av nodene
+Trafikk: 394 km E/R uten ÅDT
+Blindender: 34 ved riksgrensen, 1245 andre
+Døgnhvileplasser: {'stedfesting': 62, 'naermeste': 1}
+Rasteplasser: {'ikke_koblet': 348, 'naermeste': 104, 'stedfesting': 342}
+382 rasteplasser innen 1 km fra E/R
+
+== fast_2.5_grense: 1155 av 10911 km i hull (10.6%), vogntog-km 4.7%; 22 hull >1 km, 20 >=10 km (Counter({'mellom plasser': 16, 'blindveg': 4}))
+     1    314 km spenn 7.54 t ['E69', 'E6', 'R94'] Finnmark [blindveg] lange 215
+     2    120 km spenn 4.39 t ['E10'] Nordland [mellom plasser] lange 374
+     3     86 km spenn 3.72 t ['E16'] Innlandet [mellom plasser] lange 370
+     4     80 km spenn 3.69 t ['R7'] Vestland [mellom plasser] lange 232
+     5     67 km spenn 4.55 t ['E75'] Finnmark [blindveg] lange 100
+     6     66 km spenn 4.03 t ['E10', 'R83'] Troms [mellom plasser] lange 797
+     7     53 km spenn 4.04 t ['E8'] Troms [blindveg] lange 892
+     8     49 km spenn 3.21 t ['R41'] Agder [mellom plasser] lange 165
+     9     45 km spenn 3.13 t ['E136'] Møre og Romsdal [mellom plasser] lange 456
+    10     40 km spenn 3.08 t ['R15'] Innlandet [mellom plasser] lange 255
+   fylker: [('Finnmark', np.float64(0.314)), ('Troms', np.float64(0.187)), ('Buskerud', np.float64(0.132)), ('Nordland', np.float64(0.113)), ('Vestland', np.float64(0.105)), ('Agder', np.float64(0.097))]
+   kandidater: 1925 noder, 118 rasteplasser
+   fri plassering: 20 nye plasser tetter hullene (rest 6 km)
+   rasteplass først: 19 rasteplasser + 1 nye steder (rest 7 km)
+
+== fast_2.5_uten_grense: 1908 av 10911 km i hull (17.5%), vogntog-km 6.6%; 26 hull >1 km, 24 >=10 km (Counter({'mellom plasser': 14, 'ved grensen': 6, 'blindveg': 4}))
+     1    670 km spenn 7.54 t ['E6', 'E69', 'R92'] Finnmark [blindveg] lange 161
+     2    223 km spenn 4.23 t ['E10', 'E6', 'R83'] Nordland [ved grensen] lange 553
+     3    120 km spenn 4.39 t ['E10'] Nordland [mellom plasser] lange 374
+     4     98 km spenn 3.96 t ['E6', 'E8'] Troms [ved grensen] lange 203
+     5     86 km spenn 4.4 t ['E6', 'E105', 'R92'] Finnmark [ved grensen] lange 215
+     6     86 km spenn 3.72 t ['E16'] Innlandet [mellom plasser] lange 370
+     7     80 km spenn 3.69 t ['R7'] Vestland [mellom plasser] lange 232
+     8     67 km spenn 4.55 t ['E75'] Finnmark [blindveg] lange 100
+     9     53 km spenn 4.04 t ['E8'] Troms [blindveg] lange 892
+    10     49 km spenn 3.21 t ['R41'] Agder [mellom plasser] lange 165
+   fylker: [('Finnmark', np.float64(0.638)), ('Troms', np.float64(0.352)), ('Nordland', np.float64(0.259)), ('Buskerud', np.float64(0.132)), ('Vestland', np.float64(0.105)), ('Agder', np.float64(0.097))]
+   kandidater: 2158 noder, 153 rasteplasser
+   fri plassering: 28 nye plasser tetter hullene (rest 7 km)
+   rasteplass først: 27 rasteplasser + 1 nye steder (rest 8 km)
+
+== diff_grense: 1026 av 10911 km i hull (9.4%), vogntog-km 4.5%; 23 hull >1 km, 19 >=10 km (Counter({'mellom plasser': 15, 'blindveg': 4}))
+     1    298 km spenn 7.54 t ['E69', 'E6', 'R94'] Finnmark [blindveg] lange 216
+     2    108 km spenn 4.39 t ['E10'] Nordland [mellom plasser] lange 396
+     3     86 km spenn 3.72 t ['E16'] Innlandet [mellom plasser] lange 370
+     4     66 km spenn 4.03 t ['E10', 'R83'] Troms [mellom plasser] lange 797
+     5     65 km spenn 3.69 t ['R7'] Vestland [mellom plasser] lange 243
+     6     53 km spenn 4.04 t ['E8'] Troms [blindveg] lange 892
+     7     52 km spenn 4.55 t ['E75'] Finnmark [blindveg] lange 102
+     8     45 km spenn 3.13 t ['E136'] Møre og Romsdal [mellom plasser] lange 456
+     9     40 km spenn 3.08 t ['R15'] Innlandet [mellom plasser] lange 255
+    10     25 km spenn 3.09 t ['E39'] Vestland [mellom plasser] lange 447
+   fylker: [('Finnmark', np.float64(0.28)), ('Troms', np.float64(0.187)), ('Vestland', np.float64(0.105)), ('Buskerud', np.float64(0.104)), ('Nordland', np.float64(0.104)), ('Møre og Romsdal', np.float64(0.086))]
+   kandidater: 1729 noder, 125 rasteplasser
+   fri plassering: 19 nye plasser tetter hullene (rest 7 km)
+   rasteplass først: 17 rasteplasser + 1 nye steder (rest 7 km)
+
+Lading: 12 av 63 plasser
+Skrev /home/user/dognhvile/v2/ut
