@@ -37,6 +37,8 @@ for navn, spm in zip(deler[::2], deler[1::2]):
 r = json.loads((ROT / "ut" / "resultat_v2.json").read_text())["varianter"]["fast_2.5_grense"]
 km_sql = svar["km_i_hull_totalt"][0][1]
 avvik = abs(km_sql - r["km_hull"])
+ut += ["Tolkning av dobbeltregistrering: E39 Sokn er registrert to ganger (0 m). E18 Lillesand YX og Circle K",
+       "(473 m) er to ulike plasser på hver sin side av vegen (kontrollert i Vegkart 1.12.2026), ikke en feil.", ""]
 ut += ["## Kontroll mot 05_hullanalyse.py", "",
        f"Km i hull: DuckDB {km_sql}, Python {r['km_hull']}, avvik {avvik} km.", ""]
 print(f"\nKm i hull: DuckDB {km_sql} mot Python {r['km_hull']} (avvik {avvik} km)")

@@ -67,6 +67,9 @@ Laget av `skript/12_kvalitet_duckdb.py` fra `sql/kvalitet.sql`.
 |---|---|---|
 | 10912 | 1155 | 10.6 |
 
+Tolkning av dobbeltregistrering: E39 Sokn er registrert to ganger (0 m). E18 Lillesand YX og Circle K
+(473 m) er to ulike plasser på hver sin side av vegen (kontrollert i Vegkart 1.12.2026), ikke en feil.
+
 ## Kontroll mot 05_hullanalyse.py
 
 Km i hull: DuckDB 1155, Python 1155, avvik 0 km.

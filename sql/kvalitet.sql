@@ -27,7 +27,8 @@ FROM 'ut/dognhvileplasser.parquet';
 SELECT nvdb_id, count(*) AS n FROM 'ut/dognhvileplasser.parquet' GROUP BY nvdb_id HAVING count(*) > 1;
 
 -- name: dobbeltregistrering_innen_500_m
--- Samme sted registrert to ganger (fanget E39 Sokn i 06_kvalitet.py)
+-- Samme sted registrert to ganger. Funn 1.12.2026: E39 Sokn er en ekte dobbeltregistrering (0 m).
+-- E18 Lillesand YX / Circle K (473 m) er to ulike plasser på hver sin side av vegen (sjekket av Ole i Vegkart).
 SELECT a.navn AS navn_a, b.navn AS navn_b, a.nvdb_id AS id_a, b.nvdb_id AS id_b,
        round(ST_Distance(a.geometry, b.geometry))::INT AS avstand_m
 FROM 'ut/dognhvileplasser.parquet' a
