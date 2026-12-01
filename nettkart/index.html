@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hull mellom døgnhvileplasser</title>
+<meta name="description" content="Hvor på E- og riksvegnettet er det mer enn 2,5 timers kjøring mellom døgnhvileplasser for tungtransporten? Prototype for IS-930 (UiA).">
+<link rel="stylesheet" href="vendor/ol/ol.css">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<div id="kart" role="application" aria-label="Kart over hull mellom døgnhvileplasser"></div>
+
+<aside id="panel">
+  <h1>Hull mellom døgnhvileplasser</h1>
+  <p class="ingress">Hvor på E- og riksvegnettet er det mer enn <b>2,5 timers kjøretid</b> for vogntog mellom to
+    døgnhvileplasser (Statens vegvesen, håndbok V136), og hvor kan nye plasser ligge?</p>
+
+  <div id="tall" class="tall" aria-live="polite"></div>
+
+  <fieldset>
+    <legend>Variant</legend>
+    <label><input type="radio" name="variant" value="hoved" checked> Grenseovergang = plass (hovedvariant)</label>
+    <label><input type="radio" name="variant" value="ug"> Uten plasser i nabolandet</label>
+    <label><input type="radio" name="variant" value="diff"> Terskel etter tungtrafikk (1,5 / 2,5 / 3 t)</label>
+  </fieldset>
+
+  <fieldset>
+    <legend>Kartlag</legend>
+    <label><input type="checkbox" id="vis-plasser" checked> Døgnhvileplasser (NVDB)</label>
+    <label><input type="checkbox" id="vis-forslag" checked> Foreslåtte plasser</label>
+    <label><input type="checkbox" id="vis-bakgrunn" checked> Bakgrunnskart (Kartverket)</label>
+  </fieldset>
+
+  <ul class="tegn">
+    <li><i class="linje" style="background:#c8c8c8"></i>E- og riksveg</li>
+    <li><i class="linje" style="background:#f47230"></i>Hull mellom plasser</li>
+    <li><i class="linje stiplet" style="color:#8a3ffc"></i>Hull i blindveg (2,5 t tur-retur)</li>
+    <li><i class="linje" style="background:#f2a600"></i>Hull mot riksgrensen</li>
+    <li><i class="prikk" style="background:#257de0"></i>Døgnhvileplass</li>
+    <li><i class="prikk firkant" style="background:#257de0"></i>Døgnhvileplass med tungbillading</li>
+    <li><i class="rute"></i>Foreslått plass (tall = rekkefølge)</li>
+  </ul>
+
+  <div id="info" class="info" aria-live="polite"><p class="hint">Klikk på et hull eller en plass for detaljer.</p></div>
+
+  <details>
+    <summary>Metode og kilder</summary>
+    <p>Kjøretid for vogntog = lengde / (faktor × fartsgrense, høyst 80 km/t). Ferjer teller 0 kjøretid.
+      Dijkstra fra alle døgnhvileplassene samtidig; et punkt er i hull når det er mer enn 1,25 t til nærmeste plass.
+      Forslag: grådig valg som fjerner mest hull, først blant hovedrasteplasser dimensjonert for tungbil.</p>
+    <p>Data: NVDB API Les v4 (Statens vegvesen, NLOD 2.0), bakgrunnskart © Kartverket. Vegnettet leses som
+      FlatGeobuf med HTTP range requests (bare utsnittet hentes).</p>
+    <p>Prototype i IS-930 (UiA), høst 2026. Ikke et offisielt kart fra Statens vegvesen.</p>
+  </details>
+</aside>
+
+<script src="vendor/proj4/proj4.js"></script>
+<script src="vendor/ol/ol.js"></script>
+<script src="vendor/flatgeobuf/flatgeobuf-geojson.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

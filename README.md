@@ -17,6 +17,10 @@ avstanden bør ikke være over 2½ times kjøretid (opp mot 3–3,5 t ved lite t
 | 5 | `skript/05_hullanalyse.py` | Hovedanalysen: tre varianter, hull per fylke, grådig lokalisering → `ut/` |
 | 6 | `skript/06_kvalitet.py` | ISO 19157: konsistens, stedfesting, egenskaper, tid, fullstendighet mot Overture |
 | 7 | `skript/07_figurer.py` | Figurer (`ut/fig_*.png`) |
+| 8 | `skript/08_avstandsmaal.py` | Tre avstandsmål: luftlinje, veg-km og kjøretid → `ut/avstandsmaal.json`, `fig_avstandsmaal.png` |
+| 9 | `skript/09_tilbud_etterspoersel.py` | Oppstillingsplasser mot kjøring med lange kjøretøy per fylke (fylker fra Geonorge) |
+| 10 | `skript/10_skisser.py` | Utkast til konsept-, arkitektur- og flytskisse (`ut/skisse_*.png`) |
+| 11 | `skript/11_nettkart_data.py` | Data til nettkartet: FlatGeobuf med romlig indeks, GeoJSON og `meta.json` → `nettkart/data/` |
 
 `uv run skript/05_hullanalyse.py` osv. `data/vls_fylke.json` er laget fra rådataene i steg 0.
 
@@ -25,10 +29,27 @@ avstanden bør ikke være over 2½ times kjøretid (opp mot 3–3,5 t ved lite t
 - `dognhvileplasser.*`, `kandidater_*.*`, `overture_kontroll.*`
 - `resultat_v2.json` (alle tall og varianter), `kvalitet.json`
 
+## Nettkart (Cloudflare)
+`nettkart/` er et statisk OpenLayers-kart i EUREF89 UTM 33 med Kartverkets gråtonekart. Vegnett og hull
+leses som FlatGeobuf med HTTP range requests, så bare utsnittet hentes. Ingen server og ingen database.
+
+Publisering: Cloudflare → Workers & Pages → *Create* → *Import a repository* → velg `dognhvile`.
+`wrangler.jsonc` sier at filene i `nettkart/` skal serveres. Ingen byggekommando trengs.
+
+Reserve hvis lenken ikke virker: `ut/nettkart_reserve.pdf` og skjermbildene i `ut/nettkart_reserve/`.
+
+## Dokumenter (`docs/`)
+- `ANSLAG.md`: anslagene før resultatene
+- `kontroll_kjoretid.md`: seks strekninger å sjekke mot Google Maps / OpenRouteService
+- `ki_test.md`: tre spørsmål til en KI-modell, med fasit fra NVDB
+- `datakilder.md`: faktatabell per datasett (lisens, oppdatering, kvalitet)
+
 ## Metode i korte trekk
 Kjøretid for vogntog = lengde / (faktor × min(fartsgrense, 80)); ferjer gir 0 kjøretid.
 Multi-kilde Dijkstra fra alle plassene; et punkt er i hull når det er mer enn 1,25 t til nærmeste plass.
-Blindender ved riksgrensen regnes som plass i nabolandet (hovedvariant). Se docstring i `05_hullanalyse.py`.
+Blindender ved riksgrensen regnes som plass i nabolandet (hovedvariant).
+Kandidater til nye plasser: hovedrasteplasser dimensjonert for vogntog eller lastebil som ikke er helt
+vinterstengt (148 stk.), ellers fritt plassert på vegnettet. Se docstring i `05_hullanalyse.py`.
 
 ## Kilder og lisens
 NVDB API Les v4, Statens vegvesen (NLOD) · Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0 / ODbL) ·

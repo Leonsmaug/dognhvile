@@ -1,0 +1,30 @@
+{
+ "laget": "2026-12-01T09:38",
+ "dognhvileplasser": 63,
+ "med_lading": 12,
+ "varianter": {
+  "fast_2.5_grense": {
+   "km_er": 10911,
+   "km_hull": 1155,
+   "andel_hull": 0.1059,
+   "vtkm_andel_hull": 0.0474,
+   "antall_hull_10km": 20
+  },
+  "fast_2.5_uten_grense": {
+   "km_er": 10911,
+   "km_hull": 1908,
+   "andel_hull": 0.1749,
+   "vtkm_andel_hull": 0.0665,
+   "antall_hull_10km": 24
+  },
+  "diff_grense": {
+   "km_er": 10911,
+   "km_hull": 1026,
+   "andel_hull": 0.094,
+   "vtkm_andel_hull": 0.0451,
+   "antall_hull_10km": 19
+  }
+ },
+ "forslag": 21,
+ "forslag_rasteplass": 14
+}

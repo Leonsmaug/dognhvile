@@ -241,7 +241,13 @@ def main():
     k_dh = a03.plasser_paa_graf(dh, kanter, "Døgnhvileplasser")
 
     # rasteplasser på (eller ved) E/R, ikke helt vinterstengt
-    ras_alle = [r for r in obj["rasteplass"] if r["eg"].get("Vinterstengning") != "Helt vinterstengt"]
+    # Kandidater (Oles valg i grill-me 1.12.): hovedrasteplasser dimensjonert for tungbil
+    # (vogntog eller lastebil), ikke helt vinterstengt.
+    ras_alle = [r for r in obj["rasteplass"]
+                if r["eg"].get("Type") == "Hovedrasteplass"
+                and r["eg"].get("Kjøretøytype, dimensjonerende") in ("Vogntog", "Lastebil")
+                and r["eg"].get("Vinterstengning") != "Helt vinterstengt"]
+    print(f"{len(ras_alle)} hovedrasteplasser dimensjonert for tungbil")
     k_ras = [c for c in a03.plasser_paa_graf(ras_alle, kanter, "Rasteplasser") if c[3] <= 1 / 30]  # maks 1 km tilkomst
     print(f"{len(k_ras)} rasteplasser innen 1 km fra E/R")
 
@@ -249,6 +255,7 @@ def main():
     varianter = [("fast_2.5_grense", False, True), ("fast_2.5_uten_grense", False, False),
                  ("diff_grense", True, True)]
     km_tot = None
+    andeler, hullklasse, hull_ider = {}, {}, {}
     for navn, diff, gsp in varianter:
         N, d = kjor(diff, gsp, nxy, kanter, k_dh, gnoder)
         km_tot = float(N.L[N.vei].sum()); vt_tot = float((N.L * N.lange)[N.vei].sum())
@@ -310,6 +317,12 @@ def main():
         }
         if navn == "fast_2.5_grense":
             hoved = (N, d, a, hull)
+        andeler[navn] = a
+        hullklasse[navn] = {h["id"]: h["klasse"] for h in hull}
+        hull_id_v = np.zeros(len(kanter), int)
+        for h in hull:
+            hull_id_v[h["kanter"]] = h["id"]
+        hull_ider[navn] = hull_id_v
 
     # ---- lagre kart- og analysedata (hovedvariant)
     N, d, a, hull = hoved
@@ -327,6 +340,10 @@ def main():
                      "t_til_plass": None if not np.isfinite((d[k["i"]] + d[k["j"]] + k["t"]) / 2)
                      else round(float((d[k["i"]] + d[k["j"]] + k["t"]) / 2), 3),
                      "hull_andel": round(float(a[e]), 3), "hull_id": int(hull_id[e]),
+                     "hull_klasse": hullklasse["fast_2.5_grense"].get(int(hull_id[e])),
+                     "hull_andel_uten_grense": round(float(andeler["fast_2.5_uten_grense"][e]), 3),
+                     "hull_klasse_uten_grense": hullklasse["fast_2.5_uten_grense"].get(int(hull_ider["fast_2.5_uten_grense"][e])),
+                     "hull_andel_diff": round(float(andeler["diff_grense"][e]), 3),
                      "geometry": shapely.LineString(k["xy"])})
     gv = gpd.GeoDataFrame(rows, crs=25833)
     gv.to_parquet(UT / "vegnett_hull.parquet")

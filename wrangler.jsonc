@@ -1,0 +1,11 @@
+// Oppsett for Cloudflare («Import a repository»). Nettkartet er bare statiske filer i nettkart/,
+// så Workeren trenger ingen egen kode: Cloudflare serverer filene direkte (også range requests).
+{
+  "name": "dognhvile",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": "./nettkart"
+  },
+  // Kreves av «wrangler preview» for forhåndsvisning av pull requests, selv om den er tom.
+  "previews": {}
+}

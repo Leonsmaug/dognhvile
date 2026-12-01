@@ -1,0 +1,29 @@
+{
+"type": "FeatureCollection",
+"name": "forslag",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::25833" } },
+"xy_coordinate_resolution": 1,
+"features": [
+{ "type": "Feature", "properties": { "rang": 1, "type": "rasteplass", "navn": "Skarvbergvika", "veg": "EV69 S8D1 m1701 SD2 m5-105", "km_fjernet": 253.1 }, "geometry": { "type": "Point", "coordinates": [ 880937, 7868404 ] } },
+{ "type": "Feature", "properties": { "rang": 2, "type": "rasteplass", "navn": "Gimsøystraumen", "veg": "EV10 S12D1 m5705 SD1 m3-144", "km_fjernet": 111.0 }, "geometry": { "type": "Point", "coordinates": [ 469860, 7572060 ] } },
+{ "type": "Feature", "properties": { "rang": 3, "type": "rasteplass", "navn": "Bergsund", "veg": "EV16 S45D1 m10840-10963", "km_fjernet": 98.2 }, "geometry": { "type": "Point", "coordinates": [ 231145, 6697921 ] } },
+{ "type": "Feature", "properties": { "rang": 4, "type": "rasteplass", "navn": "Lille Skånland", "veg": "EV10 S27D1 m6062 SD1 m3-107", "km_fjernet": 66.4 }, "geometry": { "type": "Point", "coordinates": [ 564792, 7609979 ] } },
+{ "type": "Feature", "properties": { "rang": 5, "type": "rasteplass", "navn": "Sarastein", "veg": "EV8 S5D1 m10938 SD1 m9-82", "km_fjernet": 53.5 }, "geometry": { "type": "Point", "coordinates": [ 666077, 7712701 ] } },
+{ "type": "Feature", "properties": { "rang": 6, "type": "rasteplass", "navn": "Sjodiplane", "veg": "RV41 S11D1 m3192 SD1 m9-120", "km_fjernet": 49.0 }, "geometry": { "type": "Point", "coordinates": [ 128983, 6547993 ] } },
+{ "type": "Feature", "properties": { "rang": 7, "type": "rasteplass", "navn": "Lora", "veg": "EV136 S15D1 m8038 SD1 m3-161", "km_fjernet": 45.4 }, "geometry": { "type": "Point", "coordinates": [ 170319, 6908190 ] } },
+{ "type": "Feature", "properties": { "rang": 8, "type": "rasteplass", "navn": "Eikefjord", "veg": "RV5 S17D1 m4715 SD1 m3-136", "km_fjernet": 40.2 }, "geometry": { "type": "Point", "coordinates": [ -4733, 6865683 ] } },
+{ "type": "Feature", "properties": { "rang": 9, "type": "rasteplass", "navn": "Repparfjord sletta", "veg": "RV94 S1D1 m6367 SD1 m4-108", "km_fjernet": 29.0 }, "geometry": { "type": "Point", "coordinates": [ 847880, 7842612 ] } },
+{ "type": "Feature", "properties": { "rang": 10, "type": "rasteplass", "navn": "Kjerringnesdalen", "veg": "RV85 S5D1 m8362 SD1 m3-166", "km_fjernet": 25.7 }, "geometry": { "type": "Point", "coordinates": [ 520286, 7616713 ] } },
+{ "type": "Feature", "properties": { "rang": 11, "type": "rasteplass", "navn": "Koltjønna", "veg": "EV6 S96D1 m1484 SD1 m3-168", "km_fjernet": 21.4 }, "geometry": { "type": "Point", "coordinates": [ 371264, 7137549 ] } },
+{ "type": "Feature", "properties": { "rang": 12, "type": "rasteplass", "navn": "Syrtveitfossane", "veg": "RV9 S8D1 m8604 SD1 m4-15", "km_fjernet": 21.0 }, "geometry": { "type": "Point", "coordinates": [ 83216, 6522472 ] } },
+{ "type": "Feature", "properties": { "rang": 13, "type": "rasteplass", "navn": "Veidnessletta", "veg": "EV69 S4D1 m14137 SD1 m3-218", "km_fjernet": 17.7 }, "geometry": { "type": "Point", "coordinates": [ 887990, 7906815 ] } },
+{ "type": "Feature", "properties": { "rang": 14, "type": "rasteplass", "navn": "Veidnes", "veg": "EV6 S215D1 m196 SD1 m4-189", "km_fjernet": 14.3 }, "geometry": { "type": "Point", "coordinates": [ 878215, 7844126 ] } },
+{ "type": "Feature", "properties": { "rang": 15, "type": "ny", "navn": null, "veg": "R7", "km_fjernet": 101.9 }, "geometry": { "type": "Point", "coordinates": [ 56263, 6731243 ] } },
+{ "type": "Feature", "properties": { "rang": 16, "type": "ny", "navn": null, "veg": "E75", "km_fjernet": 67.0 }, "geometry": { "type": "Point", "coordinates": [ 1095330, 7882974 ] } },
+{ "type": "Feature", "properties": { "rang": 17, "type": "ny", "navn": null, "veg": "R13", "km_fjernet": 43.5 }, "geometry": { "type": "Point", "coordinates": [ -3145, 6599574 ] } },
+{ "type": "Feature", "properties": { "rang": 18, "type": "ny", "navn": null, "veg": "R15", "km_fjernet": 39.7 }, "geometry": { "type": "Point", "coordinates": [ 94426, 6894318 ] } },
+{ "type": "Feature", "properties": { "rang": 19, "type": "ny", "navn": null, "veg": "E39", "km_fjernet": 24.7 }, "geometry": { "type": "Point", "coordinates": [ -12697, 6805289 ] } },
+{ "type": "Feature", "properties": { "rang": 20, "type": "ny", "navn": null, "veg": "R92", "km_fjernet": 22.4 }, "geometry": { "type": "Point", "coordinates": [ 846785, 7706446 ] } },
+{ "type": "Feature", "properties": { "rang": 21, "type": "ny", "navn": null, "veg": "E6", "km_fjernet": 3.6 }, "geometry": { "type": "Point", "coordinates": [ 801587, 7800994 ] } }
+]
+}
