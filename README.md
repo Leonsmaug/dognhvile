@@ -21,6 +21,7 @@ avstanden bør ikke være over 2½ times kjøretid (opp mot 3–3,5 t ved lite t
 | 9 | `skript/09_tilbud_etterspoersel.py` | Oppstillingsplasser mot kjøring med lange kjøretøy per fylke (fylker fra Geonorge) |
 | 10 | `skript/10_skisser.py` | Utkast til konsept-, arkitektur- og flytskisse (`ut/skisse_*.png`) |
 | 11 | `skript/11_nettkart_data.py` | Data til nettkartet: FlatGeobuf med romlig indeks, GeoJSON og `meta.json` → `nettkart/data/` |
+| 12 | `skript/12_kvalitet_duckdb.py` | Tekniske kvalitetskontroller med spatial SQL (`sql/kvalitet.sql`) mot GeoParquet → `ut/kvalitet_duckdb.md` |
 
 `uv run skript/05_hullanalyse.py` osv. `data/vls_fylke.json` er laget fra rådataene i steg 0.
 
@@ -42,7 +43,9 @@ Reserve hvis lenken ikke virker: `ut/nettkart_reserve.pdf` og skjermbildene i `u
 - `ANSLAG.md`: anslagene før resultatene
 - `kontroll_kjoretid.md`: seks strekninger å sjekke mot Google Maps / OpenRouteService
 - `ki_test.md`: tre spørsmål til en KI-modell, med fasit fra NVDB
-- `datakilder.md`: faktatabell per datasett (lisens, oppdatering, kvalitet)
+- `datakilder.md`: faktatabell per datasett (lisens, oppdatering, kvalitet) og avstandskravene
+- `valg_som_styrer_svaret.md`: hvor mye avstandsmål, terskel, randeffekt og mer flytter hovedtallet (pensum 3.2)
+- `anslag_mot_resultat.md`: anslag mot resultat, pre-mortem og andres ståsted (pensum 3.3)
 
 ## Metode i korte trekk
 Kjøretid for vogntog = lengde / (faktor × min(fartsgrense, 80)); ferjer gir 0 kjøretid.
