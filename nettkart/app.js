@@ -165,11 +165,81 @@ document.getElementById("vis-bakgrunn").addEventListener("change", (e) => bakgru
 // ---------- klikk ----------
 const vegnr = (v) => String(v ?? "").split(" ")[0].replace(/^EV/, "E").replace(/^RV/, "Rv ");
 const rad = (k, v) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`;
+// ---------- sted: lenker til Street View, Vegkart og Norgeskart, og punktinfo fra Geonorge ----------
+const markorKilde = new ol.source.Vector();
+kart.addLayer(new ol.layer.Vector({ source: markorKilde, zIndex: 10, style: new ol.style.Style({
+  image: new ol.style.Circle({ radius: 6, fill: new ol.style.Fill({ color: "rgba(0,0,0,0)" }),
+    stroke: new ol.style.Stroke({ color: "#111", width: 2.5 }) }) }) }));
+const tilLonLat = (xy) => ol.proj.transform(xy, EPSG, "EPSG:4326");
+function seStedet(xy) {
+  const [x, y] = xy.map(Math.round);
+  const [lon, lat] = tilLonLat(xy);
+  const lenke = (url, tekst) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(tekst)}</a>`;
+  return `<p class="lenker">Se stedet: ${
+    lenke(`https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${lat.toFixed(6)},${lon.toFixed(6)}`, "Google Street View")}${
+    lenke(`https://vegkart.atlas.vegvesen.no/#kartlag:geodata/@${x},${y},15`, "NVDB Vegkart")}${
+    lenke(`https://norgeskart.no/#!?project=norgeskart&layers=1002&zoom=14&lat=${y}&lon=${x}&markerLat=${y}&markerLon=${x}`, "Norgeskart")}</p>`;
+}
+const radK = (k, v, kopier) => `<tr><th>${esc(k)}</th><td>${v}${kopier
+  ? ` <button class="kopier" type="button" data-kopier="${esc(kopier)}" title="Kopier">Kopier</button>` : ""}</td></tr>`;
+const avstand = (m) => (m < 1000 ? `${tall(m)} m` : `${tall(m / 1000, 1)} km`);
+async function geonorge(sti) {
+  const r = await fetch(`https://ws.geonorge.no${sti}`);
+  if (!r.ok) throw new Error(String(r.status));
+  return r.json();
+}
+let sisteKlikk = 0;
+async function punktinfo(xy, info) {
+  const nr = ++sisteKlikk;
+  const [x, y] = xy.map(Math.round);
+  const [lon, lat] = tilLonLat(xy);
+  info.innerHTML = `<h2>Punktinfo</h2><table>
+    ${radK("UTM 33 (25833)", `Ø ${tall(x)}<br>N ${tall(y)}`, `${x} ${y}`)}
+    ${radK("WGS 84 (4326)", `${lat.toFixed(5)}, ${lon.toFixed(5)}`, `${lat.toFixed(6)}, ${lon.toFixed(6)}`)}
+    </table><div class="oppslag"><p class="svak">Henter kommune, eiendom og adresse fra Kartverket …</p></div>${seStedet(xy)}`;
+  const q = `nord=${y}&ost=${x}&koordsys=25833`;
+  const svar = await Promise.allSettled([
+    geonorge(`/kommuneinfo/v1/punkt?${q}`),
+    geonorge(`/eiendom/v1/punkt?${q}&radius=1&treffPerSide=1`),
+    geonorge(`/adresser/v1/punktsok?lat=${lat}&lon=${lon}&radius=2000&treffPerSide=10&utkoordsys=25833`),
+  ]);
+  const boks = info.querySelector(".oppslag");
+  if (nr !== sisteKlikk || !boks) return;   // nytt klikk i mellomtiden
+  const [kommune, eiendom, adresse] = svar.map((r) => (r.status === "fulfilled" ? r.value : null));
+  const rader = [];
+  if (kommune?.kommunenavn) rader.push(radK("Kommune", `${esc(kommune.kommunenavn)} (${esc(kommune.kommunenummer)})`));
+  const e = eiendom?.eiendom?.[0];
+  if (e) {
+    const tekst = e.matrikkelnummertekst || `${e.gardsnummer}/${e.bruksnummer}`;
+    rader.push(radK("Eiendom", `${esc(e.kommunenummer)}-${esc(tekst)}<br><span class="svak">gnr ${esc(e.gardsnummer)}, bnr ${
+      esc(e.bruksnummer)}${Number(e.festenummer) ? `, fnr ${esc(e.festenummer)}` : ""}</span>`, `${e.kommunenummer}-${tekst}`));
+  } else if (eiendom) rader.push(radK("Eiendom", '<span class="svak">ingen teig i punktet</span>'));
+  // med utkoordsys=25833 er representasjonspunktet {lon: øst, lat: nord} i meter
+  const adr = (adresse?.adresser ?? []).map((a) => ({ ...a, d: Number.isFinite(Number(a.meterDistanseTilPunkt))
+    ? Number(a.meterDistanseTilPunkt) : Math.hypot((a.representasjonspunkt?.lon ?? NaN) - x, (a.representasjonspunkt?.lat ?? NaN) - y) }))
+    .filter((a) => Number.isFinite(a.d)).sort((p, q2) => p.d - q2.d)[0];
+  if (adresse) rader.push(radK("Nærmeste adresse", adr ? `${esc(adr.adressetekst)}<br>${esc(adr.postnummer)} ${esc(adr.poststed)} <span class="svak">(${
+    avstand(adr.d)})</span>` : '<span class="svak">ingen innen 2 km</span>'));
+  const feil = svar.filter((r) => r.status === "rejected").length;
+  boks.innerHTML = `<table>${rader.join("")}</table>${feil ? `<p class="svak">${feil} av 3 oppslag mot Kartverket svarte ikke.</p>` : ""}`;
+}
+document.getElementById("info").addEventListener("click", (e) => {
+  const k = e.target.closest("[data-kopier]");
+  if (k) navigator.clipboard?.writeText(k.dataset.kopier).then(() => { k.textContent = "Kopiert"; });
+});
+
 kart.on("singleclick", (ev) => {
   const f = kart.forEachFeatureAtPixel(ev.pixel, (x, lag) => (lag === hullLag && !iVariant(x) ? undefined : x),
     { hitTolerance: 6, layerFilter: (l) => l !== vegLag });
   const info = document.getElementById("info");
-  if (!f) { info.innerHTML = '<p class="hint">Klikk på et hull eller en plass for detaljer.</p>'; return; }
+  const g = f?.getGeometry();
+  const xy = g && g.getType() === "Point" ? g.getCoordinates() : ev.coordinate;
+  markorKilde.clear();
+  markorKilde.addFeature(new ol.Feature(new ol.geom.Point(xy)));
+  if (document.body.classList.contains("skjult")) visPanel(true);   // svaret står i panelet
+  requestAnimationFrame(() => info.scrollIntoView({ block: "nearest", behavior: "smooth" }));
+  if (!f) { punktinfo(xy, info); return; }
+  sisteKlikk += 1;
   if (f.get("rang") !== undefined) {
     info.innerHTML = `<h2>Forslag nr. ${esc(f.get("rang"))}</h2><table>${
       rad("Type", f.get("type") === "rasteplass" ? "Eksisterende hovedrasteplass" : "Nytt sted (ingen egnet rasteplass)")
@@ -198,7 +268,17 @@ kart.on("singleclick", (ev) => {
       rad("ÅDT lange kjøretøy", f.get("adt_lange") === null ? "mangler" : tall(f.get("adt_lange")))}</table>
       <p class="hint">Tiden gjelder hovedvarianten (grenseovergang = plass).</p>`;
   }
+  info.insertAdjacentHTML("beforeend", seStedet(xy));
 });
+
+// ---------- sidepanelet kan skjules, så kartet og knappene blir fri ----------
+function visPanel(vis) {
+  document.body.classList.toggle("skjult", !vis);
+  document.getElementById("vis").hidden = vis;
+  kart.updateSize();
+}
+document.getElementById("lukk").addEventListener("click", () => visPanel(false));
+document.getElementById("vis").addEventListener("click", () => visPanel(true));
 kart.on("pointermove", (ev) => {
   const treff = kart.hasFeatureAtPixel(ev.pixel, { hitTolerance: 6, layerFilter: (l) => l !== vegLag && l !== bakgrunn && l !== tentLag });
   kart.getTargetElement().style.cursor = treff ? "pointer" : "";
