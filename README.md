@@ -49,7 +49,9 @@ Kjøretid for vogntog = lengde / (faktor × min(fartsgrense, 80)); ferjer gir 0 
 Multi-kilde Dijkstra fra alle plassene; et punkt er i hull når det er mer enn 1,25 t til nærmeste plass.
 Blindender ved riksgrensen regnes som plass i nabolandet (hovedvariant).
 Kandidater til nye plasser: hovedrasteplasser dimensjonert for vogntog eller lastebil som ikke er helt
-vinterstengt (148 stk.), ellers fritt plassert på vegnettet. Se docstring i `05_hullanalyse.py`.
+vinterstengt (148 i NVDB, 119 av dem ved E/R), ellers fritt plassert på vegnettet.
+Følsomhetsvariant for terskelen: 1 t ved ÅDT lange ≥ 2 500, 3,5 t ved < 200, ellers 2,5 t (timetall fra V136, ÅDT-grenser egne).
+Hovedrasteplasser (NVDB 39) og TEN-T (NVDB 826) er bare kartlag; avstandskravene for dem står i `docs/datakilder.md`. Se docstring i `05_hullanalyse.py`.
 
 ## Kilder og lisens
 NVDB API Les v4, Statens vegvesen (NLOD) · Overture Maps places 2026-11-18.0 (CDLA-Permissive-2.0 / ODbL) ·

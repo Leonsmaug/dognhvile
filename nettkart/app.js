@@ -12,7 +12,8 @@ const timer = (t) => {
   return `${Math.floor(m / 60)} t ${m % 60} min`;
 };
 
-const FARGE = { mellom: "#f47230", blind: "#8a3ffc", grense: "#f2a600", veg: "#c8c8c8", plass: "#257de0" };
+const FARGE = { mellom: "#f47230", blind: "#8a3ffc", grense: "#f2a600", veg: "#c8c8c8", plass: "#257de0",
+  hovednett: "rgba(25, 135, 84, 0.45)", samlet: "rgba(25, 135, 84, 0.2)", raste: "#6f6f6f" };
 
 // ---------- projeksjon og bakgrunn ----------
 const EPSG = "EPSG:25833";
@@ -40,6 +41,8 @@ const vegKilde = new ol.source.Vector();
 const hullKilde = new ol.source.Vector();
 const plassKilde = new ol.source.Vector({ url: "data/plasser.geojson", format: geojson });
 const forslagKilde = new ol.source.Vector({ url: "data/forslag.geojson", format: geojson });
+const rasteKilde = new ol.source.Vector({ url: "data/rasteplasser.geojson", format: geojson });
+const tentKilde = new ol.source.Vector({ url: "data/ten_t.geojson", format: geojson });
 
 let variant = "hoved";
 const iVariant = (f) => (variant === "hoved" ? f.get("i_hoved") : variant === "ug" ? f.get("i_ug") : f.get("i_diff")) === 1;
@@ -69,6 +72,18 @@ const forslagStil = (f) => new ol.style.Style({
   zIndex: 6,
 });
 
+const tentStiler = {
+  hovednett: new ol.style.Style({ stroke: new ol.style.Stroke({ color: FARGE.hovednett, width: 12 }) }),
+  "samlet nett": new ol.style.Style({ stroke: new ol.style.Stroke({ color: FARGE.samlet, width: 9 }) }),
+};
+const rasteStil = (f) => new ol.style.Style({
+  image: new ol.style.Circle({ radius: 3.5,
+    fill: f.get("kandidat") === 1 ? new ol.style.Fill({ color: FARGE.raste }) : new ol.style.Fill({ color: "#ffffff" }),
+    stroke: new ol.style.Stroke({ color: FARGE.raste, width: 1.2 }) }),
+  zIndex: 4,
+});
+const tentLag = new ol.layer.Vector({ source: tentKilde, style: (f) => tentStiler[f.get("nett")], visible: false });
+const rasteLag = new ol.layer.Vector({ source: rasteKilde, style: rasteStil, visible: false });
 const vegLag = new ol.layer.Vector({ source: vegKilde, style: vegStil });
 const hullLag = new ol.layer.Vector({ source: hullKilde, style: (f) => (iVariant(f) ? hullStiler[klasse(f)] : null) });
 const plassLag = new ol.layer.Vector({ source: plassKilde, style: plassStil });
@@ -77,7 +92,7 @@ const forslagLag = new ol.layer.Vector({ source: forslagKilde, style: forslagSti
 const mobil = () => window.matchMedia("(max-width: 640px)").matches;
 const kart = new ol.Map({
   target: "kart",
-  layers: [bakgrunn, vegLag, hullLag, plassLag, forslagLag],
+  layers: [bakgrunn, tentLag, vegLag, hullLag, rasteLag, plassLag, forslagLag],
   view: new ol.View({ projection: EPSG, extent: UTSTREKNING, constrainOnlyCenter: true,
     center: ol.extent.getCenter(NORGE), resolution: 1500, minResolution: 2, maxResolution: 6000, enableRotation: false }),
   controls: ol.control.defaults.defaults({ rotate: false, attributionOptions: { collapsible: true } })
@@ -139,6 +154,8 @@ document.querySelectorAll('input[name="variant"]').forEach((r) => r.addEventList
 }));
 document.getElementById("vis-plasser").addEventListener("change", (e) => plassLag.setVisible(e.target.checked));
 document.getElementById("vis-forslag").addEventListener("change", (e) => forslagLag.setVisible(e.target.checked && variant === "hoved"));
+document.getElementById("vis-raste").addEventListener("change", (e) => rasteLag.setVisible(e.target.checked));
+document.getElementById("vis-tent").addEventListener("change", (e) => tentLag.setVisible(e.target.checked));
 document.getElementById("vis-bakgrunn").addEventListener("change", (e) => bakgrunn.setVisible(e.target.checked));
 
 // ---------- klikk ----------
@@ -153,6 +170,18 @@ kart.on("singleclick", (ev) => {
     info.innerHTML = `<h2>Forslag nr. ${esc(f.get("rang"))}</h2><table>${
       rad("Type", f.get("type") === "rasteplass" ? "Eksisterende hovedrasteplass" : "Nytt sted (ingen egnet rasteplass)")
     }${f.get("navn") ? rad("Navn", f.get("navn")) : ""}${rad("Veg", vegnr(f.get("veg")))}${rad("Fjerner", `${tall(f.get("km_fjernet"))} km hull`)}</table>`;
+  } else if (f.get("nett") !== undefined) {
+    const hoved = f.get("nett") === "hovednett";
+    info.innerHTML = `<h2>TEN-T ${esc(f.get("nett"))}: ${esc(f.get("veg"))}</h2><table>${
+      rad("AFIR tungbillading", hoved ? "ladepark maks 60 km per retning (100 km ved ÅDT tunge < 800)" : "ladepark maks 100 km per retning")}${
+      rad("Frist", "31.12.2030 (bindende, AFIR art. 4)")}</table>
+      <p class="hint">Hovednett/samlet nett er avledet fra Prop. 71 LS; NVDB 826 skiller ikke de to.</p>`;
+  } else if (f.get("dimensjonerende") !== undefined) {
+    info.innerHTML = `<h2>${esc(f.get("navn"))}</h2><table>${rad("Type", "Hovedrasteplass (NVDB 39)")}${rad("Veg", vegnr(f.get("veg")))}${
+      rad("Dimensjonerende kjøretøy", f.get("dimensjonerende") ?? "ikke registrert")}${
+      rad("Oppstillingsplasser store kjt.", f.get("plasser_store") ?? "ikke registrert")}${
+      rad("Lading store kjt.", f.get("lading_store") ?? "ikke registrert")}${rad("Vinterstengning", f.get("vinterstengning") ?? "ikke registrert")}${
+      rad("Kandidat for døgnhvile", f.get("kandidat") === 1 ? "ja" : "nei")}${rad("NVDB-id", f.get("nvdb_id"))}</table>`;
   } else if (f.get("plasser_vogntog") !== undefined) {
     const lading = [Number(f.get("lading_store")) > 0 ? `${f.get("lading_store")} ladeplasser` : null,
       f.get("lading_ovrig") === "Ja" ? "annen tungbillading" : null].filter(Boolean).join(", ") || "ikke registrert";
@@ -167,6 +196,6 @@ kart.on("singleclick", (ev) => {
   }
 });
 kart.on("pointermove", (ev) => {
-  const treff = kart.hasFeatureAtPixel(ev.pixel, { hitTolerance: 6, layerFilter: (l) => l !== vegLag && l !== bakgrunn });
+  const treff = kart.hasFeatureAtPixel(ev.pixel, { hitTolerance: 6, layerFilter: (l) => l !== vegLag && l !== bakgrunn && l !== tentLag });
   kart.getTargetElement().style.cursor = treff ? "pointer" : "";
 });

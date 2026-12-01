@@ -1,5 +1,5 @@
 {
- "laget": "2026-12-01T09:38",
+ "laget": "2026-12-01T10:46",
  "dognhvileplasser": 63,
  "med_lading": 12,
  "varianter": {
@@ -19,11 +19,17 @@
   },
   "diff_grense": {
    "km_er": 10911,
-   "km_hull": 1026,
-   "andel_hull": 0.094,
-   "vtkm_andel_hull": 0.0451,
+   "km_hull": 989,
+   "andel_hull": 0.0907,
+   "vtkm_andel_hull": 0.0644,
    "antall_hull_10km": 19
   }
+ },
+ "hovedrasteplasser": 130,
+ "hovedrasteplasser_kandidat": 119,
+ "ten_t_km": {
+  "hovednett": 272.0,
+  "samlet nett": 4613.0
  },
  "forslag": 21,
  "forslag_rasteplass": 14

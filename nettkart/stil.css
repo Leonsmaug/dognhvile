@@ -43,3 +43,5 @@ a { color: var(--aksent); }
 }
 .ol-scale-line { left: 388px; }
 @media (max-width: 640px) { .ol-scale-line { left: 8px; bottom: auto; top: 8px; } }
+.prikk.liten { width: 8px; height: 8px; margin: 0 1.5px; box-shadow: none; }
+.linje.bred { height: 8px; }
