@@ -1,64 +1,64 @@
 nvdb_id,navn,veg,fylke,nvdb_lading_store,nvdb_lading_ovrig,nobil_stasjoner,nobil_maks_kw,nobil_hurtig_punkter,nobil_tung_punkter,naermeste_nobil,avstand_m,status
-315952124,E6 Mosjøen St1,EV6 S116D1 m6499,Nordland,0.0,,5,800.0,34,0,IONITY GmbH IONITY Mosjøen,106.0,bare NOBIL
-481375450,E6 Brekkvasselv Best,EV6 S103D1 m10752,Trøndelag,0.0,,2,300.0,24,0,LAD OPP - Brekkvasselv,64.0,bare NOBIL
+315952124,E6 Mosjøen St1,EV6 S116D1 m6499,Nordland,0.0,,5,800.0,34,0,IONITY GmbH IONITY Mosjøen,106.0,ingen
+481375450,E6 Brekkvasselv Best,EV6 S103D1 m10752,Trøndelag,0.0,,2,300.0,24,0,LAD OPP - Brekkvasselv,64.0,ingen
 481375452,E6 Gråmyra YX,EV6 S84D1 m8964,Trøndelag,0.0,,2,400.0,18,10,YX Gråmyra,119.0,bare NOBIL
-484897323,E6 Innhavet,EV6 S151D1 m7909,Nordland,0.0,,1,250.0,16,0,"Innhavet, Norway",61.0,bare NOBIL
-486837982,Rv. 3 Koppang St1,RV3 S13D1 m2049,Innlandet,,,2,1000.0,10,4,St1 Lading Koppang,100.0,"NVDB mangler felt, NOBIL har hurtig/tung"
+484897323,E6 Innhavet,EV6 S151D1 m7909,Nordland,0.0,,1,250.0,16,0,"Innhavet, Norway",61.0,ingen
+486837982,Rv. 3 Koppang St1,RV3 S13D1 m2049,Innlandet,,,2,1000.0,10,4,St1 Lading Koppang,100.0,"NVDB mangler felt, NOBIL har tungbil-lading"
 587761444,E6 Fauske,EV6 S141D1 m5491,Nordland,0.0,,1,50.0,0,0,Fauske Handelspark,467.0,ingen
 628548197,E18 Lillesand Vertikalen,EV18 S8D1 m290,Agder,4.0,,3,400.0,28,8,Kople Vertikalen Lillesand E18,42.0,begge
 628556737,E18 Lillesand YX,EV18 S6D1 m550,Agder,4.0,,8,400.0,96,4,Uno-X Truck Lillesand EL,71.0,begge
-639814747,E6 Buktamoen,EV6 S175D1 m9475,Troms,0.0,,1,400.0,11,0,Circle K E6 Buktamo,45.0,bare NOBIL
+639814747,E6 Buktamoen,EV6 S175D1 m9475,Troms,0.0,,1,400.0,11,0,Circle K E6 Buktamo,45.0,ingen
 729258973,Rv. 80 Bodø havn,RV80 S6D10 m2620,Nordland,0.0,,2,250.0,3,3,Klinkerveien 10,481.0,bare NOBIL
 729541027,E134 Kyrping Best,EV134 S6D1 m5491,Vestland,,,0,,0,0,,,"NVDB mangler felt, ingen i NOBIL"
-729541028,E39 Skei Circle K,EV39 S53D1 m9478,Vestland,,,4,400.0,22,6,Circle K Skei Trucks,27.0,"NVDB mangler felt, NOBIL har hurtig/tung"
-729541030,E39 Bergen travpark,EV39 S75D1 m7104,Vestland,,,4,400.0,12,10,Tungbillading Breistein,101.0,"NVDB mangler felt, NOBIL har hurtig/tung"
-729541031,E39 Heiane,EV39 S86D1 m372,Vestland,,,4,400.0,15,3,Stord,35.0,"NVDB mangler felt, NOBIL har hurtig/tung"
+729541028,E39 Skei Circle K,EV39 S53D1 m9478,Vestland,,,4,400.0,22,6,Circle K Skei Trucks,27.0,"NVDB mangler felt, NOBIL har tungbil-lading"
+729541030,E39 Bergen travpark,EV39 S75D1 m7104,Vestland,,,4,400.0,12,10,Tungbillading Breistein,101.0,"NVDB mangler felt, NOBIL har tungbil-lading"
+729541031,E39 Heiane,EV39 S86D1 m372,Vestland,,,4,400.0,15,3,Stord,35.0,"NVDB mangler felt, NOBIL har tungbil-lading"
 729541032,E39 Søylandskiosken,EV39 S104D1 m1290,Rogaland,0.0,,0,,0,0,,,ingen
-729541033,E39 Vikeså Esso,EV39 S105D1 m1275,Rogaland,0.0,,3,250.0,20,0,Recharge Esso Vikeså,96.0,bare NOBIL
+729541033,E39 Vikeså Esso,EV39 S105D1 m1275,Rogaland,0.0,,3,250.0,20,0,Recharge Esso Vikeså,96.0,ingen
 729541034,E16 Steinklepp,EV16 S24D1 m2250,Vestland,,,1,50.0,0,0,Recharge Borgund Servicesenter,47.0,"NVDB mangler felt, NOBIL har annen lading"
-729541037,E16 Dale St1,EV16 S6D1 m9020,Vestland,,Ja,2,350.0,20,0,Dalegarden,51.0,begge
-729542492,E6 Biri travpark,EV6 S34D1 m3401,Innlandet,,,2,300.0,12,0,Kople Biri senter,226.0,"NVDB mangler felt, NOBIL har hurtig/tung"
+729541037,E16 Dale St1,EV16 S6D1 m9020,Vestland,,Ja,2,350.0,20,0,Dalegarden,51.0,bare NVDB
+729542492,E6 Biri travpark,EV6 S34D1 m3401,Innlandet,,,2,300.0,12,0,Kople Biri senter,226.0,"NVDB mangler felt, NOBIL har annen lading"
 731580940,Rv. 70 Håsøran (Ottem transport),RV70 S9D1 m116,Møre og Romsdal,,,2,22.0,0,0,"Sunndal Energi, Celerit",213.0,"NVDB mangler felt, NOBIL har annen lading"
 731581276,E39 Digerneset,EV39 S30D1 m4500,Møre og Romsdal,,Ja,6,350.0,4,5,Digerneset næringsområde  23,30.0,begge
-734087337,E6 Vinstra vegpark,EV6 S47D1 m16500,Innlandet,,,6,1000.0,72,10,Circle K E6 Vinstra Trucks,111.0,"NVDB mangler felt, NOBIL har hurtig/tung"
+734087337,E6 Vinstra vegpark,EV6 S47D1 m16500,Innlandet,,,6,1000.0,72,10,Circle K E6 Vinstra Trucks,111.0,"NVDB mangler felt, NOBIL har tungbil-lading"
 739045430,E6/E75 Tana Bru,EV6 S234D1 m200,Finnmark,0.0,,2,400.0,5,4,Ishavsveien - Tana Bru,76.0,bare NOBIL
 741429134,E18 Lillesand Circle K,EV18 S6D1 m176,Agder,0.0,,7,400.0,92,4,Circle K E18 Lillesand,63.0,bare NOBIL
-749384631,E6 Talvik St1,EV6 S201D1 m12572,Finnmark,0.0,,1,250.0,5,0,Ishavsveien - Shell Talvik,26.0,bare NOBIL
-766106352,E18 Kjellstad sørgående,EV18 S47D1 m2405,Buskerud,0.0,,3,400.0,28,0,"Lier North, Norway",58.0,bare NOBIL
+749384631,E6 Talvik St1,EV6 S201D1 m12572,Finnmark,0.0,,1,250.0,5,0,Ishavsveien - Shell Talvik,26.0,ingen
+766106352,E18 Kjellstad sørgående,EV18 S47D1 m2405,Buskerud,0.0,,3,400.0,28,0,"Lier North, Norway",58.0,ingen
 775503935,E18 Furulund Kro & Motel,EV18 S35D1 m6680,Vestfold,7.0,,3,400.0,14,7,Fastcharge Furulund Kro,32.0,begge
 775875378,E6 Storslett Circle K,EV6 S191D1 m302,Troms,0.0,,0,,0,0,,,ingen
 787896653,E6 Fugleåsen,EV6 S14D1 m4907,Akershus,0.0,,0,,0,0,,,ingen
-787896654,E6 Ormlia,EV6 S25D1 m181,Akershus,,,2,800.0,10,2,St1 Lading Truck Nebbenes Vest,215.0,"NVDB mangler felt, NOBIL har hurtig/tung"
-787896655,E6 Minnesund Circle K,EV6 S25D1 m11502,Akershus,,,1,300.0,12,0,Circle K E6 Minnesund,49.0,"NVDB mangler felt, NOBIL har hurtig/tung"
+787896654,E6 Ormlia,EV6 S25D1 m181,Akershus,,,2,800.0,10,2,St1 Lading Truck Nebbenes Vest,215.0,"NVDB mangler felt, NOBIL har tungbil-lading"
+787896655,E6 Minnesund Circle K,EV6 S25D1 m11502,Akershus,,,1,300.0,12,0,Circle K E6 Minnesund,49.0,"NVDB mangler felt, NOBIL har annen lading"
 846438950,E6 Oppdalsporten,EV6 S64D1 m518,Trøndelag,0.0,Ja,4,400.0,26,4,Circle K Oppdalsporten Trucks,28.0,begge
 908382792,E18 Ørje,EV18 S68D1 m3020,Østfold,0.0,,0,,0,0,,,ingen
-910986275,E39 Livold Circle K,EV39 S120D1 m5091,Agder,0.0,,1,400.0,7,0,Circle K Livold,106.0,bare NOBIL
+910986275,E39 Livold Circle K,EV39 S120D1 m5091,Agder,0.0,,1,400.0,7,0,Circle K Livold,106.0,ingen
 912092079,Rv. 70 Kristiansund,RV70 S17D1 m6230,Møre og Romsdal,,,0,,0,0,,,"NVDB mangler felt, ingen i NOBIL"
 912853396,Rv. 7 Gol sambruksstasjon,RV7 S11D1 m8233,Buskerud,5.0,,7,400.0,59,5,Fastcharge Gol,30.0,begge
 914748603,E6/E39 Klett Circle K,EV6 S73D1 m150,Trøndelag,0.0,Ja,5,500.0,39,4,Circle K E6 Klett Trucks,29.0,begge
-915657804,E6 Svinesundparken,EV6 S1D1 m4400,Østfold,0.0,,6,300.0,18,0,Redo Biosolutions Svinesundparken,164.0,bare NOBIL
+915657804,E6 Svinesundparken,EV6 S1D1 m4400,Østfold,0.0,,6,300.0,18,0,Redo Biosolutions Svinesundparken,164.0,ingen
 1008889622,E6 Bekkemoen,EV6 S52D1 m4020,Innlandet,,,0,,0,0,,,"NVDB mangler felt, ingen i NOBIL"
-1009047160,E16 Mjøsvang,EV16 S30D1 m140,Innlandet,,,1,300.0,4,0,Uno-X Vang i Valdres EL,372.0,"NVDB mangler felt, NOBIL har hurtig/tung"
+1009047160,E16 Mjøsvang,EV16 S30D1 m140,Innlandet,,,1,300.0,4,0,Uno-X Vang i Valdres EL,372.0,"NVDB mangler felt, NOBIL har annen lading"
 1010899012,E134 Liamyrane Best Røldal,EA134 S13D1000 m677,Vestland,,,0,,0,0,,,"NVDB mangler felt, ingen i NOBIL"
-1010904447,E12 Mo i Rana Esso Grubhei,EV12 S1D1 m4365,Nordland,0.0,,1,225.0,4,0,Recharge Esso Grubhei,84.0,bare NOBIL
-1012940454,E134 Høydalsmo,EV134 S28D1 m703,Telemark,0.0,,2,350.0,10,0,IONITY GmbH IONITY Høydalsmo,69.0,bare NOBIL
+1010904447,E12 Mo i Rana Esso Grubhei,EV12 S1D1 m4365,Nordland,0.0,,1,225.0,4,0,Recharge Esso Grubhei,84.0,ingen
+1012940454,E134 Høydalsmo,EV134 S28D1 m703,Telemark,0.0,,2,350.0,10,0,IONITY GmbH IONITY Høydalsmo,69.0,ingen
 1012940455,E134 Edland,EV134 S20D1 m3010,Telemark,0.0,,0,,0,0,,,ingen
-1013143343,E6 Storjord,EV6 S135D1 m15690,Nordland,0.0,,2,150.0,8,0,Recharge Saltdal Turistsenter,61.0,bare NOBIL
+1013143343,E6 Storjord,EV6 S135D1 m15690,Nordland,0.0,,2,150.0,8,0,Recharge Saltdal Turistsenter,61.0,ingen
 1013283122,Rv. 2 Kongsvinger (Roverud),RV2 S6D1 m80,Innlandet,,,0,,0,0,,,"NVDB mangler felt, ingen i NOBIL"
-1014871884,E39/Rv. 15 Nordfjordeid Uno X,EV39 S47D1 m3360,Vestland,0.0,,1,400.0,2,0,"Rema 1000 Stokkenes, Nordfjordeid",166.0,bare NOBIL
-1016386398,E18 Grenstøl St1,EV18 S18D1 m709,Agder,,,2,1000.0,23,5,St1 Lading Tvedestrand,60.0,"NVDB mangler felt, NOBIL har hurtig/tung"
-1016391245,E18 Langrønningen Circle K,EV18 S25D1 m369,Telemark,,,3,400.0,50,0,Circle K E18 Bamble,87.0,"NVDB mangler felt, NOBIL har hurtig/tung"
-1016572045,E6 Rudshøgda,EV6 S32D1 m6420,Innlandet,,,8,600.0,67,6,Rudshøgda Døgnhvileplass,103.0,"NVDB mangler felt, NOBIL har hurtig/tung"
-1017921189,E39  Lonelier St1,EV39 S124D1 m5706,Agder,,,2,800.0,18,2,Eikestølveien 29,82.0,"NVDB mangler felt, NOBIL har hurtig/tung"
-1018063982,Rv. 3 Myklegard,RV3 S3D1 m644,Innlandet,,,2,200.0,8,0,Recharge Esso Myklegard,82.0,"NVDB mangler felt, NOBIL har hurtig/tung"
+1014871884,E39/Rv. 15 Nordfjordeid Uno X,EV39 S47D1 m3360,Vestland,0.0,,1,400.0,2,0,"Rema 1000 Stokkenes, Nordfjordeid",166.0,ingen
+1016386398,E18 Grenstøl St1,EV18 S18D1 m709,Agder,,,2,1000.0,23,5,St1 Lading Tvedestrand,60.0,"NVDB mangler felt, NOBIL har tungbil-lading"
+1016391245,E18 Langrønningen Circle K,EV18 S25D1 m369,Telemark,,,3,400.0,50,0,Circle K E18 Bamble,87.0,"NVDB mangler felt, NOBIL har annen lading"
+1016572045,E6 Rudshøgda,EV6 S32D1 m6420,Innlandet,,,8,600.0,67,6,Rudshøgda Døgnhvileplass,103.0,"NVDB mangler felt, NOBIL har tungbil-lading"
+1017921189,E39  Lonelier St1,EV39 S124D1 m5706,Agder,,,2,800.0,18,2,Eikestølveien 29,82.0,"NVDB mangler felt, NOBIL har tungbil-lading"
+1018063982,Rv. 3 Myklegard,RV3 S3D1 m644,Innlandet,,,2,200.0,8,0,Recharge Esso Myklegard,82.0,"NVDB mangler felt, NOBIL har annen lading"
 1022416802,Rv. 9 Valle,RV9 S17D1 m8692,Agder,0.0,,0,,0,0,,,ingen
 1026010951,E39/E134 Aksdal,EV39 S92D1 m1230,Rogaland,10.0,Ja,1,400.0,10,10,Uno-X Truck Aksdal EL,4.0,begge
-1026121087,E6 Jessheim,EV6 S23D1 m1770,Akershus,7.0,Nei,10,400.0,23,0,Recharge Esso Jessheim,49.0,begge
+1026121087,E6 Jessheim,EV6 S23D1 m1770,Akershus,7.0,Nei,10,400.0,23,0,Recharge Esso Jessheim,49.0,bare NVDB
 1026202275,E6 Andelva,EV6 S24D1 m6257,Akershus,0.0,Nei,0,,0,0,,,ingen
-1026202477,Rv. 15 Vågå,RV15 S3D1 m943,Innlandet,0.0,Nei,2,250.0,12,0,Smedsmo Camping,65.0,bare NOBIL
-1026202509,Rv. 3 Alvdal,RV3 S19D1 m9629,Innlandet,0.0,Nei,5,1000.0,103,0,Uno-X Truck Alvdal EL,29.0,bare NOBIL
-1027067242,E45 Skillemoen,EV45 S1D1 m5994,Finnmark,0.0,Ja,1,800.0,7,0,Ishavsveien - Skillemo,3.0,begge
-1027311000,Seljord,EV134 S32D1 m4447,Telemark,,,2,400.0,8,0,Uno-X Truck Seljord EL,52.0,"NVDB mangler felt, NOBIL har hurtig/tung"
+1026202477,Rv. 15 Vågå,RV15 S3D1 m943,Innlandet,0.0,Nei,2,250.0,12,0,Smedsmo Camping,65.0,ingen
+1026202509,Rv. 3 Alvdal,RV3 S19D1 m9629,Innlandet,0.0,Nei,5,1000.0,103,1,Uno-X Truck Alvdal EL,29.0,bare NOBIL
+1027067242,E45 Skillemoen,EV45 S1D1 m5994,Finnmark,0.0,Ja,1,800.0,7,0,Ishavsveien - Skillemo,3.0,bare NVDB
+1027311000,Seljord,EV134 S32D1 m4447,Telemark,,,2,400.0,8,0,Uno-X Truck Seljord EL,52.0,"NVDB mangler felt, NOBIL har annen lading"
 1027710246,E39 Sokn,EV39 S98D50 m103 SD2 m74,Rogaland,0.0,Nei,0,,0,0,,,ingen
 1027723892,Hovdmoen døgnhvileplass,RV3 S7D1 m4724,Innlandet,12.0,Nei,2,1000.0,10,4,Uno-X Truck Hovdmoen EL +,25.0,begge
 1027840766,E39 Sokn,EV39 S98D50 m103 SD2 m224,Rogaland,0.0,Nei,0,,0,0,,,ingen

@@ -122,7 +122,8 @@ def les():
                 maks = max(maks or 0, effekt)
                 n_hurtig += effekt >= HURTIG_KW
             kjt = " ".join(str(v) for k, v in ca.items() if "vehicle" in k.lower() or "kjøretøy" in k.lower())
-            n_tung += any(o in kjt.lower() for o in TUNG_ORD)
+            kontakt_tekst = str(ca.get("Connector") or "")
+            n_tung += any(o in kjt.lower() for o in TUNG_ORD) or kontakt_tekst == "MCS"
             kontakt = next((v for k, v in ca.items() if k.lower() in ("connector", "kontakt")), None)
             if kontakt:
                 kontakter[str(kontakt)] += 1
@@ -165,9 +166,11 @@ def main():
         nobil = len(innen) > 0
         nvdb_mangler = pd.isna(p["lading_store"]) and pd.isna(p["lading_ovrig"])
         nvdb = (p["lading_store"] or 0) > 0 or p["lading_ovrig"] == "Ja"
-        tung_nobil = nobil and (innen["hurtig_punkter"].sum() > 0 or innen["tung_punkter"].sum() > 0)
+        # bare punkter merket for lastebil/buss (Vehicle type) eller MCS teller som tungbil-lading;
+        # hurtiglading for personbil (>= HURTIG_KW) står som egen kolonne
+        tung_nobil = nobil and innen["tung_punkter"].sum() > 0
         if nvdb_mangler:
-            status = "NVDB mangler felt, NOBIL har hurtig/tung" if tung_nobil else (
+            status = "NVDB mangler felt, NOBIL har tungbil-lading" if tung_nobil else (
                 "NVDB mangler felt, NOBIL har annen lading" if nobil else "NVDB mangler felt, ingen i NOBIL")
         elif nvdb and tung_nobil:
             status = "begge"
