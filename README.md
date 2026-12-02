@@ -44,8 +44,8 @@ Reserve hvis lenken ikke virker: `ut/nettkart_reserve.pdf` og skjermbildene i `u
 - `kontroll_kjoretid.md`: seks strekninger å sjekke mot Google Maps / OpenRouteService
 - `ki_test.md`: tre spørsmål til en KI-modell, med fasit fra NVDB
 - `datakilder.md`: faktatabell per datasett (lisens, oppdatering, kvalitet) og avstandskravene
-- `valg_som_styrer_svaret.md`: hvor mye avstandsmål, terskel, randeffekt og mer flytter hovedtallet (pensum 3.2)
-- `anslag_mot_resultat.md`: anslag mot resultat, pre-mortem og andres ståsted (pensum 3.3)
+- `valg_som_styrer_svaret.md`: hvor mye avstandsmål, terskel, randeffekt og mer flytter hovedtallet (kompendiet 12.4)
+- `anslag_mot_resultat.md`: anslag mot resultat, pre-mortem og andres ståsted (kompendiet 18.2)
 
 ## Metode i korte trekk
 Kjøretid for vogntog = lengde / (faktor × min(fartsgrense, 80)); ferjer gir 0 kjøretid.

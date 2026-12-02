@@ -33,7 +33,7 @@ def skriv(gdf, navn, toleranse=0):
     g = g[~g.geometry.is_empty]
     if navn.endswith(".fgb"):
         # FlatGeobuf med romlig indeks: nettleseren henter bare objektene i kartutsnittet
-        # med HTTP range requests (cloud native, pensum 2.4)
+        # med HTTP range requests (cloud native, kompendiet 7.3 og 8.4)
         g.to_file(KART / navn, driver="FlatGeobuf", SPATIAL_INDEX="YES")
     else:
         g.to_file(KART / navn, driver="GeoJSON", COORDINATE_PRECISION=0)

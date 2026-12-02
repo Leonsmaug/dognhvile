@@ -1,4 +1,4 @@
-# Anslag mot resultat, pre-mortem og andres ståsted (pensum 3.3)
+# Anslag mot resultat, pre-mortem og andres ståsted (kompendiet 18.2)
 
 Pensum 3.3, de tre vanene: (1) gjør deg opp en mening før du ser svaret, (2) spør hvordan det kunne vært feil,
 (3) se det fra en annens ståsted. Anslagene står i `docs/ANSLAG.md` (skrevet 1.12.2026 kl. 01:05, før resultatene).

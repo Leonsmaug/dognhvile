@@ -1,6 +1,6 @@
 # KI-test: kjenner språkmodellen døgnhvileplassene? (grill-me Q9/Q14)
 
-Mønster fra øving 7 i modul 3 og pensum 3.3 (gjør deg opp en mening først, spør hvordan det kunne vært feil).
+Mønster fra øving 3 og 7 i modul 3 og kompendiet 17.3 og 18.2 (gjør deg opp en mening først, spør hvordan det kunne vært feil).
 Du kjører testen selv. Svarene limer du inn nederst, og så sammenligner vi dem med fasiten fra NVDB.
 
 ## Oppsett

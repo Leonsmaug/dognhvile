@@ -3,7 +3,7 @@
 # dependencies = ["duckdb>=1.4"]
 # ///
 """
-Tekniske kvalitetskontroller med spatial SQL i DuckDB (pensum 2.4 og 2.7), mot GeoParquet-filene i ut/.
+Tekniske kvalitetskontroller med spatial SQL i DuckDB (kompendiet 6.4 og 8), mot GeoParquet-filene i ut/.
 Spørringene står i sql/kvalitet.sql. Kjør fra rotmappa: uv run skript/12_kvalitet_duckdb.py
 Skriver ut/kvalitet_duckdb.md (tabellene) og kontrollerer at km i hull er lik tallet fra 05_hullanalyse.py.
 """

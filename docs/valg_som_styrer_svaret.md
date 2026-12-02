@@ -1,4 +1,4 @@
-# Valgene som styrer svaret (pensum 3.2)
+# Valgene som styrer svaret (kompendiet 12.4)
 
 Pensum 3.2: «Nærhet, tetthet og dekning er enkle i prinsippet, men svaret avhenger av avstandsmål,
 aggregeringsenhet og terskler.» Tabellen viser hvor mye hvert valg flytter hovedtallet
@@ -21,4 +21,4 @@ aggregeringsenhet og terskler.» Tabellen viser hvor mye hvert valg flytter hove
 - Det største spranget kommer av *randeffekten* og *avstandsmålet*, ikke av terskelen.
 - Luftlinje og kjøretid er uenige om 922 km veg: det er nettopp fjord- og ferjestrekningene.
 - Km-andel og vogntog-km-andel forteller ulike historier: 10,6 % av vegen, men bare 4,7 % av kjøringen.
-- «Metoden og parameterne må følge med kartet» (pensum 3.2): nettkartet viser tre varianter av samme spørsmål.
+- «Metoden og parameterne må følge med kartet» (kompendiet 12, kort sagt): nettkartet viser tre varianter av samme spørsmål.
