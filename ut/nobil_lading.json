@@ -1,0 +1,22 @@
+{
+ "kilde": "NOBIL av Enova, CC BY 4.0 (nobil.no)",
+ "hentet": "2026-12-02",
+ "stasjoner_norge": 4656,
+ "stasjoner_ved_er": 2213,
+ "stasjoner_ved_er_med_hurtig": 1091,
+ "stasjoner_ved_er_merket_tung": 111,
+ "parametre": {
+  "RADIUS_M": 500,
+  "VED_ER_M": 500,
+  "HURTIG_KW": 150
+ },
+ "dognhvileplasser": 63,
+ "status": {
+  "bare NOBIL": 19,
+  "NVDB mangler felt, NOBIL har hurtig/tung": 15,
+  "begge": 12,
+  "ingen": 10,
+  "NVDB mangler felt, ingen i NOBIL": 5,
+  "NVDB mangler felt, NOBIL har annen lading": 2
+ }
+}
