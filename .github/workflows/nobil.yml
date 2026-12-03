@@ -1,0 +1,29 @@
+# Henter ladestasjoner fra NOBIL og kobler dem mot døgnhvileplassene (skript/13_nobil_lading.py).
+# Startes manuelt: Actions → «NOBIL lading» → Run workflow.
+# Krever repo-hemmeligheten NOBIL_APIKEY (Settings → Secrets and variables → Actions).
+name: NOBIL lading
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  nobil:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Hent NOBIL og koble mot døgnhvileplasser
+        env:
+          NOBIL_APIKEY: ${{ secrets.NOBIL_APIKEY }}
+        run: |
+          if [ -z "$NOBIL_APIKEY" ]; then echo "::error::Mangler hemmeligheten NOBIL_APIKEY"; exit 1; fi
+          uv run skript/13_nobil_lading.py
+      - name: Commit resultat
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/nobil_NOR.json.gz ut/nobil_ladestasjoner.parquet ut/nobil_attributter.json ut/nobil_lading.json ut/lading_ved_plasser.csv
+          git diff --cached --quiet && { echo "Ingen endringer"; exit 0; }
+          git commit -m "NOBIL: ladestasjoner hentet $(date +%F) og koblet mot døgnhvileplasser"
+          for i in 1 2 3 4; do git push && exit 0; sleep $((i*10)); git pull --rebase; done
+          exit 1

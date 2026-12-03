@@ -22,6 +22,7 @@ avstanden bør ikke være over 2½ times kjøretid (opp mot 3–3,5 t ved lite t
 | 10 | `skript/10_skisser.py` | Utkast til konsept-, arkitektur- og flytskisse (`ut/skisse_*.png`) |
 | 11 | `skript/11_nettkart_data.py` | Data til nettkartet: FlatGeobuf med romlig indeks, GeoJSON og `meta.json` → `nettkart/data/` |
 | 12 | `skript/12_kvalitet_duckdb.py` | Tekniske kvalitetskontroller med spatial SQL (`sql/kvalitet.sql`) mot GeoParquet → `ut/kvalitet_duckdb.md` |
+| 13 | `skript/13_nobil_lading.py` | Ladestasjoner fra NOBIL (Enova) koblet mot døgnhvileplassene og E/R → `ut/lading_ved_plasser.csv`, `ut/nobil_*`. Henting krever `NOBIL_APIKEY` og kjøres i Actions (`.github/workflows/nobil.yml`) |
 
 `uv run skript/05_hullanalyse.py` osv. `data/vls_fylke.json` er laget fra rådataene i steg 0.
 

@@ -1,0 +1,152 @@
+{
+ "conn: Accessibility": {
+  "Payment": 32648,
+  "Open": 1072,
+  "Other": 495,
+  "RFID": 352,
+  "Cellular phone": 200,
+  "Standard key": 57
+ },
+ "conn: Amperage (A)": {
+  "Amperage (A)": 28270
+ },
+ "conn: Charge mode": {
+  "Mode 3": 17967,
+  "Mode 4": 14609,
+  "Mode 2": 149,
+  "Mode 1": 43
+ },
+ "conn: Charging capacity": {
+  "22 kW - 400V 3-phase max 32A": 9036,
+  "7,4 kW - 230V 1-phase max 32A": 5597,
+  "150 kW DC": 2416,
+  "250 kW DC": 2412,
+  "400 kW DC": 2106,
+  "3,6 kW - 230V 1-phase max 16A": 2013,
+  "50 kW - 500VDC max 100A": 1929,
+  "11 kW - 400V 3-phase max 16A": 1860,
+  "62,5 kW DC": 1665,
+  "200 kW DC": 1503,
+  "300 kW DC": 1488,
+  "350 kW DC": 775,
+  "180 kW DC": 429,
+  "75 kW DC": 259,
+  "100 kW - 500VDC max 200A": 215,
+  "135 kW - 480VDC max 270A": 211,
+  "225 kW DC": 203,
+  "320 KW DC": 140,
+  "500 kW DC": 116,
+  "20 kW - 500VDC max 50A": 93,
+  "600 kW DC": 80,
+  "43 kW - 400V 3-phase max 63A": 79,
+  "800 kW DC": 44,
+  "175 kW DC": 38,
+  "30 kW DC": 38
+ },
+ "conn: Connector": {
+  "Type 2": 18465,
+  "CCS/Combo": 12923,
+  "CHAdeMO": 2789,
+  "Tesla Connector Model": 523,
+  "Biogas": 68,
+  "Type 1": 35,
+  "MCS": 21
+ },
+ "conn: Connector Error status": {
+  "In service": 141,
+  "Error - out of service": 12
+ },
+ "conn: Connector ID": {
+  "Connector ID": 28084
+ },
+ "conn: Connector sensor status": {
+  "Vacant": 153
+ },
+ "conn: Connector status": {
+  "Vacant": 77,
+  "Busy (charging)": 76
+ },
+ "conn: EVSE ID": {
+  "EVSE ID": 28124
+ },
+ "conn: EVSE UID": {
+  "EVSE UID": 28101
+ },
+ "conn: Energy carrier": {
+  "Electricity": 34756,
+  "Biogas": 68
+ },
+ "conn: Fixed cable": {
+  "No": 19426,
+  "Yes": 14103
+ },
+ "conn: Manufacturer": {
+  "Manufacturer": 1742
+ },
+ "conn: Payment method": {
+  "Cellular phone and Charging card": 30327,
+  "Cellular phone": 1247,
+  "Miscellaneous": 531,
+  "Bank card, charging card and cellular phone": 373,
+  "Bank card": 137,
+  "Bank card and charging card": 67
+ },
+ "conn: Power consumption": {
+  "Power consumption": 153
+ },
+ "conn: Reservable": {
+  "No": 3756,
+  "Yes": 94
+ },
+ "conn: Vehicle type": {
+  "Rechargeable cars and vans": 32963,
+  "All rechargeable vehicles": 844,
+  "Rechargeable Medium or heavy truck": 481,
+  "Rechargeable buses and trucks": 397,
+  "Biogas vehicle": 68,
+  "Rechargeable van": 38,
+  "Rechargeable boats": 19,
+  "Rechargeable buses": 14
+ },
+ "conn: Voltage (V)": {
+  "Voltage (V)": 28473
+ },
+ "conn: timestamp": {
+  "timestamp": 153
+ },
+ "st: Availability": {
+  "Public": 4242,
+  "By appointment": 164,
+  "Visitors": 148,
+  "Employees": 78,
+  "Residents": 24
+ },
+ "st: Location": {
+  "Street": 3726,
+  "Car park": 310,
+  "Shopping center": 308,
+  "Hotel &amp; restaurants": 241,
+  "Transport hub": 34,
+  "Gas station": 29,
+  "Airport": 8
+ },
+ "st: Open 24h": {
+  "Yes": 4458,
+  "No": 198
+ },
+ "st: Parking fee": {
+  "No": 4392,
+  "Yes": 264
+ },
+ "st: Public funding": {
+  "None": 4468,
+  "Other": 120,
+  "Transnova": 51,
+  "Oslo kommune": 14,
+  "Climate step": 3
+ },
+ "st: Time limit": {
+  "No": 4579,
+  "Yes": 77
+ }
+}
