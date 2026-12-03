@@ -3,7 +3,7 @@
 # dependencies = ["geopandas>=1.0", "pyarrow>=17", "matplotlib>=3.8", "shapely>=2", "requests>=2.31"]
 # ///
 """
-Tilbud mot etterspørsel per fylke (pensum 3.2: normaliser, aldri bare antall; 1.3: choropleth for rater).
+Tilbud mot etterspørsel per fylke (kompendiet 12, kort sagt: normaliser, aldri bare antall; 3.1: koropletkart for rater).
 
   tilbud      = oppstillingsplasser for vogntog på døgnhvileplassene (NVDB 809, egenskap
                 «Antall oppstillingsplasser vogntog»), E39 Sokn telles én gang

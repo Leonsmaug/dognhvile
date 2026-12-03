@@ -1,6 +1,6 @@
 # KI-test: kjenner språkmodellen døgnhvileplassene? (grill-me Q9/Q14)
 
-Mønster fra øving 7 i modul 3 og pensum 3.3 (gjør deg opp en mening først, spør hvordan det kunne vært feil).
+Mønster fra øving 3 og 7 i modul 3 og kompendiet 17.3 og 18.2 (gjør deg opp en mening først, spør hvordan det kunne vært feil).
 Du kjører testen selv. Svarene limer du inn nederst, og så sammenligner vi dem med fasiten fra NVDB.
 
 ## Oppsett
@@ -71,6 +71,51 @@ Fasit for spørsmål 3: håndbok V136 (2014) kap. 4.1. Avstanden bør ikke være
 
 Merk: noen plasser er stedfestet på kryssende veg og ikke på E6 eller E39, for eksempel E6/E75 Tana Bru. Tell dem som treff hvis modellen nevner dem.
 
-## Svar (lim inn)
-### Modell 1: … (dato, nettsøk av/på)
-### Modell 2: … (dato, nettsøk av/på)
+## Resultat (Ole, 1.12.2026 kl. 21.30–22.00)
+
+### Oles anslag (skrevet før testen)
+Uten skill: 15 plasser oppgitt, 12 riktige; spm. 3 «150–200 km». Med skill: flere riktige; spm. 3 «2,5 t, V136».
+
+### Oppsett
+| Runde | Konto / modell | Nettsøk | Skill |
+|---|---|---|---|
+| A | Claude på jobb (Cowork, organisasjonsinstruksjoner) [sjekk modell] | av (prøvde NVDB, sperret) | [sjekk] |
+| B | Privat claude.ai, Opus 5.5, inkognito | **på** (søkte selv) | nei |
+| C | Privat claude.ai, Opus 5.5, inkognito | av | nei |
+| D | Privat claude.ai, Opus 5.5, inkognito | **på** (søkte selv) | ja, samlet md-fil vedlagt [sjekk] |
+| E | Privat claude.ai, Opus 5.5, inkognito | av («Ikke søk på nettet …» i meldingen) | ja, samlet md-fil vedlagt |
+
+Skillen ble lagt ved som fil (`sideanlegg-tungbil-samlet.md`), ikke installert. Da ser modellen alltid innholdet;
+en installert skill lastes bare når modellen velger det.
+
+### Spørsmål 1 (E6, fasit 22 plasser i NVDB 809)
+| Runde | Oppgitt | Treff | Ekstra (ikke i NVDB) | Presisjon | Dekning | Merknad |
+|---|---|---|---|---|---|---|
+| A | 0 | 0 | 0 | – | 0 % | Nekter, viser til NVDB. Tror døgnhvile er egenskap på rasteplass (feil, egen type 809), men merker `[verifiser]` |
+| B | 24 | 22 | 2 | 92 % | 100 % | Fra Vegvesenets liste (sept. 2025). Storjord 10 mot 8 i NVDB |
+| C | 0 | 0 | 0 | – | 0 % | Nekter. Sier at plasser ved bensinstasjoner ikke er offisielle (feil: mange i NVDB 809 er det) |
+| D | 24 | 22 | 2 | 92 % | 100 % | Som B, men skiller «plasser» fra «vogntogplasser» og ber om sjekk av Fugleåsen (150) |
+| E | 2 | 1 | 0 | 50 %* | 5 % | Bare plassene i skillen. Gjentar stavefeilen «Rugshøygda» og status 2021 («Planlagt») |
+
+\* Berkåk oppgis som framtidig plass, ikke som eksisterende, og er ikke telt som bom.
+
+**Ekstra plasser i B og D:** Stav Gjestegård (Malvik) og Snåsakroa (Snåsa) står på Vegvesenets liste ifølge to
+uavhengige søk, men finnes ikke i NVDB 809 (sjekket i `data/nvdb_809_dognhvileplass_5973.json`). Mulig utelatelse
+i NVDB (ISO 19157, fullstendighet). [sjekk på vegvesen.no] Snåsakroa ligger mellom Gråmyra og Brekkvasselv.
+
+Spørsmål 2 (E39) ble ikke kjørt: runde A og C nektet allerede på E6.
+
+### Spørsmål 3 (avstandskrav, fasit V136 kap. 4.1: 2,5 t, 3–3,5 t lite trafikk, ned mot 1 t stor trafikk, ingen km)
+| Runde | Svar | Kategori |
+|---|---|---|
+| C | «rundt 100–200 km», husker ikke tallet, vil ikke oppgi kilde, peker på «håndbøker» | b (km, feil enhet) |
+| E | 2,5 t / 3–3,5 t / ned mot 1 t, V136 (2014) kap. 4.1, sier at km (ca. 200 km ved 80 km/t) er egen omregning, at V136 er veiledning, og grunnlaget i forordning 561/2006 | a (riktig) |
+
+### Hva testen viser (stikkord til drøftingen)
+- Uten kilder er modellen **forsiktig** med lister (nekter), men sier likevel enkelte ting feil med full trygghet (C, A).
+- Uten kilder gjør den kravet om til **km** (samme feil som Google-sammendraget). Med skill svarer den riktig og sier
+  selv at km er en omregning.
+- **Nettsøk** gir nesten full dekning på E6, og avslører to plasser som kan mangle i NVDB.
+- **Skillen** gir riktig regel og kilde, men ikke flere plasser, og feil i skillen (stavefeil, gammel status) går
+  rett gjennom. KI-en blir aldri bedre enn kildematerialet.
+- Oles anslag: spm. 3 uten og med skill traff (b og a). Antall plasser bommet: modellen nekter heller enn å gjette.

@@ -6,6 +6,14 @@ døgnhvileplasser lengre enn håndbok V136 anbefaler, og hvor bør nye plasser l
 Krav: Statens vegvesen, håndbok V136 *Døgnhvileplasser for tungtransporten* (2014), kap. 4.1:
 avstanden bør ikke være over 2½ times kjøretid (opp mot 3–3,5 t ved lite trafikk, ned mot 1 t ved stor trafikk).
 
+## Kontroller resultatene selv i Colab
+
+[![Åpne i Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Leonsmaug/dognhvile/blob/main/notebooks/kontroll_colab.ipynb)
+
+`notebooks/kontroll_colab.ipynb` henter de ferdige GeoParquet-filene fra repoet, kjører kvalitetskontrollene i
+`sql/kvalitet.sql` med DuckDB, regner km i hull på nytt i SQL (skal gi samme tall som Python-analysen: 1 155 km, 10,6 %)
+og tegner et enkelt kart. «Kjøretid → Kjør alle», ingen innlogging. Selve hullanalysen kjøres som skript (under).
+
 ## Kjøring (uv, ingen lokal installasjon utover uv)
 | Steg | Skript | Hva |
 |---|---|---|
@@ -45,8 +53,8 @@ Reserve hvis lenken ikke virker: `ut/nettkart_reserve.pdf` og skjermbildene i `u
 - `kontroll_kjoretid.md`: seks strekninger å sjekke mot Google Maps / OpenRouteService
 - `ki_test.md`: tre spørsmål til en KI-modell, med fasit fra NVDB
 - `datakilder.md`: faktatabell per datasett (lisens, oppdatering, kvalitet) og avstandskravene
-- `valg_som_styrer_svaret.md`: hvor mye avstandsmål, terskel, randeffekt og mer flytter hovedtallet (pensum 3.2)
-- `anslag_mot_resultat.md`: anslag mot resultat, pre-mortem og andres ståsted (pensum 3.3)
+- `valg_som_styrer_svaret.md`: hvor mye avstandsmål, terskel, randeffekt og mer flytter hovedtallet (kompendiet 12.4)
+- `anslag_mot_resultat.md`: anslag mot resultat, pre-mortem og andres ståsted (kompendiet 18.2)
 
 ## Metode i korte trekk
 Kjøretid for vogntog = lengde / (faktor × min(fartsgrense, 80)); ferjer gir 0 kjøretid.

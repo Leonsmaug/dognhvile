@@ -4,7 +4,7 @@
 #                 "geopandas>=1.0", "pyarrow>=17", "matplotlib>=3.8"]
 # ///
 """
-Tre avstandsmål for samme spørsmål (pensum 3.2: luftlinje ≠ veglengde ≠ reisetid).
+Tre avstandsmål for samme spørsmål (kompendiet 12.4: luftlinje ≠ veglengde ≠ reisetid).
 
 Hvor ligger E/R-vegnettet «langt» fra nærmeste døgnhvileplass, målt som
   1. luftlinje (km)            – som en enkel buffer rundt plassene
