@@ -41,45 +41,50 @@ bokser = [
     ("Behov", "Sjåfører må ta 11 t\ndøgnhvile; V136: maks\n2,5 t mellom plassene"),
     ("Åpne data", "NVDB: vegnett, fart,\ntrafikk, døgnhvile- og\nrasteplasser; Overture"),
     ("Analyse", "Kjøretid langs vegen,\nhull > 2,5 t, tungtrafikk,\ngrådig lokalisering"),
-    ("Kvalitet", "ISO 19157: fullstendighet,\nkonsistens, stedfesting,\ntid; Overture-kontroll"),
-    ("Beslutning", "Planlegger i SVV:\nhvor bør nye plasser\nligge? (NTP og\nhandlingsprogram)"),
+    ("Kvalitet", "ISO 19157 i Python og\nDuckDB, kjøretid mot\nGoogle, Overture"),
+    ("Beslutning", "Planlegger i SVV/NV\n(NTP): hvor bør\nnye plasser ligge?\nNeste: areal og kraft"),
 ]
 for i, (t, s) in enumerate(bokser):
     boks(ax, 0.2 + i * 2.35, 0.3, 2.0, 1.9, t, s, aksent=(t == "Analyse"))
     if i:
         pil(ax, 0.2 + i * 2.35 - 0.33, 1.25, 0.2 + i * 2.35 - 0.02, 1.25)
-ax.text(0.2, 2.8, "Konseptskisse: fra behov til beslutning", fontsize=11, color=TEKST, va="top")
+TITLER = False  # Tittel og kilde står som figurtekst i rapporten, ikke i bildet.
+if TITLER: ax.text(0.2, 2.8, "Konseptskisse: fra behov til beslutning", fontsize=11, color=TEKST, va="top")
 fig.savefig(UT / "skisse_konsept.png", dpi=200, bbox_inches="tight"); plt.close(fig)
 
 # 2 Arkitektur: kilder -> prosessering -> filer -> statisk kart (mønster 1b)
-fig, ax = lerret(12, 5.2)
-boks(ax, 0.2, 2.9, 2.6, 1.7, "NVDB API Les v4", "REST/JSON, paginering\nvegnett, 105, 540,\n809, 39")
-boks(ax, 0.2, 0.9, 2.6, 1.7, "Overture på S3", "GeoParquet, les bare\nradgrupper i Norge-bbox\n(places 2026-11-18.0)")
-boks(ax, 3.5, 1.6, 2.8, 2.4, "Python med uv", "skript 00–10 (GitHub)\ngraf + Dijkstra (scipy)\nISO 19157-kontroller\nkjøres lokalt eller i Actions", aksent=True)
-boks(ax, 7.0, 1.6, 2.2, 2.4, "Statiske filer", "GeoParquet\nFlatGeobuf / PMTiles\nGeoJSON, PNG, JSON")
-boks(ax, 9.8, 2.9, 2.0, 1.7, "Cloudflare", "statisk vert (CDN)\nHTTP range requests")
-boks(ax, 9.8, 0.9, 2.0, 1.7, "Nettleser", "kart (OpenLayers/\nMapLibre), ingen\nserver eller database")
+fig, ax = lerret(12, 5.4)
+boks(ax, 0.2, 2.9, 2.6, 1.7, "NVDB API Les v4", "REST/JSON, paginering\nvegnett, 105, 540,\n809, 39, 826 (TEN-T)")
+boks(ax, 0.2, 0.9, 2.6, 1.7, "Andre åpne kilder", "Overture places (S3)\nNatural Earth (grensen)\nNOBIL (Actions, nøkkel)")
+boks(ax, 3.5, 1.6, 2.8, 2.4, "Python med uv", "skript 00–13 (GitHub)\ngraf + Dijkstra (scipy)\nISO 19157-kontroller\nkjøres lokalt eller i Actions", aksent=True)
+boks(ax, 7.0, 2.3, 2.2, 2.0, "Statiske filer", "GeoParquet (analyse)\nFlatGeobuf (kart)\nGeoJSON, PNG, JSON")
+boks(ax, 7.0, 0.55, 2.2, 1.3, "Kontroll i Colab", "DuckDB-SQL mot\nGeoParquet fra GitHub")
+pil(ax, 8.1, 2.25, 8.1, 1.9)
+boks(ax, 9.8, 2.9, 2.0, 1.7, "Cloudflare", "Workers static assets\n(CDN, ingen egen kode)\nHTTP range requests")
+boks(ax, 9.8, 0.9, 2.0, 1.7, "Nettleser", "OpenLayers + flatgeobuf;\nbakgrunnskart og klikk-\ninfo fra Kartverket/\nGeonorge (åpne API)")
 pil(ax, 2.85, 3.7, 3.45, 3.2); pil(ax, 2.85, 1.8, 3.45, 2.4)
-pil(ax, 6.35, 2.8, 6.95, 2.8, "skriver"); pil(ax, 9.25, 3.3, 9.75, 3.6)
+pil(ax, 6.35, 3.0, 6.95, 3.2, "skriver"); pil(ax, 9.25, 3.3, 9.75, 3.6)
 ax.text(9.5, 3.05, "publiseres", ha="center", fontsize=7.5, color="#555")
 pil(ax, 10.8, 2.85, 10.8, 2.65, "")
-ax.text(0.2, 5.1, "Arkitektur: mønster 1b (frontend-only med egne statiske skyfiler)", fontsize=11, color=TEKST, va="top")
-ax.text(0.2, 0.35, "Ingen hemmeligheter, ingen skriving fra brukeren, åpne data. PDF og skjermbilder ligger ved som reserve hvis lenken ikke virker.",
+if TITLER: ax.text(0.2, 5.3, "Arkitektur: mønster 1b (frontend-only med egne statiske skyfiler)", fontsize=11, color=TEKST, va="top")
+if TITLER: ax.text(0.2, 0.1, "Ingen hemmeligheter i nettleseren (NOBIL-nøkkelen bare i GitHub Actions), ingen skriving fra brukeren, åpne data. PDF ligger ved som reserve.",
         fontsize=8, color="#555")
 fig.savefig(UT / "skisse_arkitektur.png", dpi=200, bbox_inches="tight"); plt.close(fig)
 
 # 3 Flyt: skriptene
-fig, ax = lerret(12, 3.4)
-steg = [("00–02", "Hent NVDB"), ("03 + 05", "Graf, kjøretid,\nhull, lokalisering"), ("04 + 06", "Overture og\nISO 19157"),
-        ("08", "Tre avstandsmål"), ("09", "Tilbud mot\netterspørsel"), ("07 + 10", "Figurer og\nskisser")]
+fig, ax = lerret(13.2, 3.6)
+steg = [("00–02", "Hent NVDB"), ("03 + 05", "Graf, kjøretid,\nhull, plassering"), ("04 + 06", "Overture og\nISO 19157"),
+        ("08 + 09", "Avstandsmål og\ntilbud/behov"), ("13", "Lading\n(NOBIL)"), ("11", "Nettkartdata\n(FlatGeobuf)"),
+        ("12", "DuckDB-kontroll\n+ Colab"), ("07 + 10", "Figurer og\nskisser")]
 for i, (nr, t) in enumerate(steg):
-    x = 0.2 + i * 1.95
-    boks(ax, x, 1.3, 1.65, 1.3, nr, t, aksent=(nr == "03 + 05"))
+    x = 0.2 + i * 1.63
+    boks(ax, x, 1.3, 1.38, 1.3, nr, t, aksent=(nr == "03 + 05"))
     if i:
         pil(ax, x - 0.28, 1.95, x - 0.02, 1.95)
-ax.text(0.2, 3.3, "Flyt: fra rådata til resultat (uv run skript/…)", fontsize=11, color=TEKST, va="top")
-ax.text(0.2, 0.9, "Kontrollpunkter underveis: antall objekter og km etter henting · andel av nettet som henger sammen (99,8 %) · "
-        "plasser koblet til vegnettet (63/63)\n· kjøretider mot Google/ORS (docs/kontroll_kjoretid.md) · retning på resultatet mot anslagene (docs/ANSLAG.md)",
+if TITLER: ax.text(0.2, 3.5, "Flyt: fra rådata til resultat (uv run skript/…)", fontsize=11, color=TEKST, va="top")
+if TITLER: ax.text(0.2, 0.9, "Kontrollpunkter underveis: antall objekter og km etter henting · andel av nettet som henger sammen (99,8 %) · "
+        "plasser koblet til vegnettet (63/63)\n· km i hull lik i Python og DuckDB (1 155 km, også i Colab) · kjøretider mot Google (+8 %, docs/kontroll_kjoretid.md)"
+        " · resultatet mot anslagene (docs/ANSLAG.md)",
         fontsize=8, color="#555", va="top")
 fig.savefig(UT / "skisse_flyt.png", dpi=200, bbox_inches="tight"); plt.close(fig)
 print("ok")

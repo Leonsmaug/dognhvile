@@ -39,10 +39,11 @@ ax.legend(handles=[
     Line2D([], [], marker="o", ls="", color=BLAA, markeredgecolor="white", ms=7, label=f"Døgnhvileplass (NVDB 809, {len(dhp)})"),
     Line2D([], [], marker="D", ls="", color="white", markeredgecolor="black", ms=6, label="Foreslått plass, nummer = rekkefølge"),
 ], loc="lower right", frameon=False, fontsize=8)
-ax.set_title(f"Hull mellom døgnhvileplasser: {v['km_hull']:,} av {v['km_er']:,} km E/R ({v["andel_hull"]*100:.1f} %)".replace(",", " ").replace(".", ","),
-             loc="left", fontsize=11, color=TEKST)
-fig.text(0.01, 0.01, "Kilde: NVDB API Les v4 (Statens vegvesen, NLOD). Kjøretid for vogntog fra fartsgrense (maks 80 km/t). "
-         "Grenseoverganger regnet som plass.\nKrav: håndbok V136 (2014) kap. 4.1. EUREF89 UTM 33.", fontsize=6.5, color="#555")
+# ax.set_title(f"Hull mellom døgnhvileplasser: {v['km_hull']:,} av {v['km_er']:,} km E/R ({v["andel_hull"]*100:.1f} %)".replace(",", " ").replace(".", ","),
+#             loc="left", fontsize=11, color=TEKST)
+# Tittel og kilde står som figurtekst i rapporten, ikke i bildet.
+# fig.text(0.01, 0.01, "Kilde: NVDB API Les v4 (Statens vegvesen, NLOD). Kjøretid for vogntog fra fartsgrense (maks 80 km/t). "
+#         "Grenseoverganger regnet som plass.\nKrav: håndbok V136 (2014) kap. 4.1. EUREF89 UTM 33.", fontsize=6.5, color="#555")
 fig.savefig(UT / "fig_hullkart.png", dpi=200, bbox_inches="tight"); plt.close(fig)
 
 pf = [x for x in v["per_fylke"] if x["fylke"] not in ("None",)]
@@ -54,6 +55,6 @@ for i, x in enumerate(pf):
         ax.text(x["andel"] * 100 + 0.4, i, f"{x['andel']:.0%} ({x['km_hull']} km)".replace(".", ","), va="center", fontsize=7.5, color=TEKST)
 ax.set_xlabel("Andel av fylkets E/R-km i hull (%)"); ax.spines[["top", "right"]].set_visible(False)
 ax.grid(axis="x", color="#eee"); ax.set_axisbelow(True)
-ax.set_title("Andel av E- og riksvegnettet i hull, per fylke", loc="left", fontsize=10)
+# ax.set_title("Andel av E- og riksvegnettet i hull, per fylke", loc="left", fontsize=10)
 fig.savefig(UT / "fig_fylker.png", dpi=200, bbox_inches="tight"); plt.close(fig)
 print("ok")

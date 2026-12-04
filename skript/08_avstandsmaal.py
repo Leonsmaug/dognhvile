@@ -151,7 +151,8 @@ def main():
                         Line2D([], [], marker="o", ls="", color=BLAA, ms=5, label="Døgnhvileplass")],
                loc="lower center", bbox_to_anchor=(0.5, 0.035), ncol=3, frameon=False, fontsize=9)
     fig.subplots_adjust(left=0.01, right=0.99, top=0.92, bottom=0.08, wspace=0.0)
-    fig.text(0.01, 0.01, f"Terskel 1,25 t til nærmeste plass (2,5 t mellom to). Km-terskelen = 1,25 t × {fart:.0f} km/t "
+    # Tittel og kilde står som figurtekst i rapporten, ikke i bildet.
+    if False: fig.text(0.01, 0.01, f"Terskel 1,25 t til nærmeste plass (2,5 t mellom to). Km-terskelen = 1,25 t × {fart:.0f} km/t "
              "(snittfart vogntog i modellen). Grenseoverganger regnet som plass. Kilde: NVDB (NLOD).".replace(".0f", ""),
              fontsize=7, color="#555")
     fig.savefig(UT / "fig_avstandsmaal.png", dpi=200, bbox_inches="tight")
