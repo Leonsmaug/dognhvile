@@ -42,7 +42,7 @@ bokser = [
     ("Åpne data", "NVDB: vegnett, fart,\ntrafikk, døgnhvile- og\nrasteplasser; Overture"),
     ("Analyse", "Kjøretid langs vegen,\nhull > 2,5 t, tungtrafikk,\ngrådig lokalisering"),
     ("Kvalitet", "ISO 19157 i Python og\nDuckDB, kjøretid mot\nGoogle, Overture"),
-    ("Beslutning", "Byggherre (Nye Veier,\nSVV) i NTP: hvor bør\nnye plasser ligge?\nNeste: areal og kraft"),
+    ("Beslutning", "Planlegger i SVV/NV\n(NTP): hvor bør\nnye plasser ligge?\nNeste: areal og kraft"),
 ]
 for i, (t, s) in enumerate(bokser):
     boks(ax, 0.2 + i * 2.35, 0.3, 2.0, 1.9, t, s, aksent=(t == "Analyse"))
