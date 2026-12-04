@@ -30,7 +30,7 @@ def skriv(gdf, navn, toleranse=0):
     if toleranse:
         g["geometry"] = g.geometry.simplify(toleranse)
     g["geometry"] = shapely.set_precision(g.geometry.values, 1)
-    g = g[~g.geometry.is_empty]
+    g = g[~g.geometry.is_empty & g.geometry.notna()]
     if navn.endswith(".fgb"):
         # FlatGeobuf med romlig indeks: nettleseren henter bare objektene i kartutsnittet
         # med HTTP range requests (cloud native, kompendiet 7.3 og 8.4)
@@ -45,7 +45,7 @@ v = v[~v["ferje"]]
 nett = v.dissolve(by=["veg", "fylke"], as_index=False)[["veg", "fylke", "geometry"]]
 nett["geometry"] = shapely.line_merge(nett.geometry.values)   # slå sammen småbiter før forenkling
 nett = nett.explode(index_parts=False)
-skriv(nett, "vegnett.fgb", 300)
+skriv(nett, "vegnett.fgb", 25)   # 25 m: følger vegen i bykart (300 m ga rette streker), +0,3 MB
 
 h = v[(v.hull_andel > 0) | (v.hull_andel_uten_grense > 0) | (v.hull_andel_diff > 0)].copy()
 h["klasse"] = h["hull_klasse"].fillna("")
@@ -56,7 +56,7 @@ h["i_diff"] = (h.hull_andel_diff > 0).astype(int)
 h = h.dissolve(by=["veg", "hull_id", "klasse", "klasse_ug", "i_hoved", "i_ug", "i_diff"], as_index=False,
                aggfunc={"t_til_plass": "max", "adt_lange": "max", "fylke": "first"})
 skriv(h[["veg", "fylke", "hull_id", "klasse", "klasse_ug", "i_hoved", "i_ug", "i_diff", "t_til_plass", "adt_lange", "geometry"]],
-      "hull.fgb", 60)
+      "hull.fgb", 25)
 
 p = gpd.read_parquet(UT / "dognhvileplasser.parquet")
 skriv(p[["nvdb_id", "navn", "veg", "fylke", "plasser_vogntog", "lading_store", "lading_ovrig", "eier", "lokalisert_ved", "geometry"]],
