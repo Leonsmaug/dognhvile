@@ -88,8 +88,9 @@ def main():
     ax.legend(handles=[Patch(color=farger[i], label=f"{grenser[i]:.0f}–{grenser[i + 1]:.0f}")
                        for i in range(len(grenser) - 1)], title="Oppstillingsplasser per 100 000 km\nmed lange kjøretøy per døgn",
               loc="lower right", frameon=False, fontsize=8, title_fontsize=8)
-    ax.set_title("Tilbud mot etterspørsel: oppstillingsplasser for vogntog\nper 100 000 km kjørt av lange kjøretøy per døgn på E/R", loc="left", fontsize=10)
-    fig.text(0.01, 0.01, "Kilder: NVDB 809 og 540 (Statens vegvesen, NLOD), Kartverket kommuner (NLOD). Klasser: kvintiler. "
+    # Tittel og kilde står som figurtekst i rapporten, ikke i bildet.
+    if False: ax.set_title("Tilbud mot etterspørsel: oppstillingsplasser for vogntog\nper 100 000 km kjørt av lange kjøretøy per døgn på E/R", loc="left", fontsize=10)
+    if False: fig.text(0.01, 0.01, "Kilder: NVDB 809 og 540 (Statens vegvesen, NLOD), Kartverket kommuner (NLOD). Klasser: kvintiler. "
              "E39 Sokn telt én gang. Lange kjøretøy = over 5,6 m (ikke bare vogntog).", fontsize=6.5, color="#555")
     fig.savefig(UT / "fig_tilbud_etterspoersel.png", dpi=200, bbox_inches="tight")
 

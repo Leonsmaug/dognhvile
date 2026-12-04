@@ -48,7 +48,8 @@ for i, (t, s) in enumerate(bokser):
     boks(ax, 0.2 + i * 2.35, 0.3, 2.0, 1.9, t, s, aksent=(t == "Analyse"))
     if i:
         pil(ax, 0.2 + i * 2.35 - 0.33, 1.25, 0.2 + i * 2.35 - 0.02, 1.25)
-ax.text(0.2, 2.8, "Konseptskisse: fra behov til beslutning", fontsize=11, color=TEKST, va="top")
+TITLER = False  # Tittel og kilde står som figurtekst i rapporten, ikke i bildet.
+if TITLER: ax.text(0.2, 2.8, "Konseptskisse: fra behov til beslutning", fontsize=11, color=TEKST, va="top")
 fig.savefig(UT / "skisse_konsept.png", dpi=200, bbox_inches="tight"); plt.close(fig)
 
 # 2 Arkitektur: kilder -> prosessering -> filer -> statisk kart (mønster 1b)
@@ -65,8 +66,8 @@ pil(ax, 2.85, 3.7, 3.45, 3.2); pil(ax, 2.85, 1.8, 3.45, 2.4)
 pil(ax, 6.35, 3.0, 6.95, 3.2, "skriver"); pil(ax, 9.25, 3.3, 9.75, 3.6)
 ax.text(9.5, 3.05, "publiseres", ha="center", fontsize=7.5, color="#555")
 pil(ax, 10.8, 2.85, 10.8, 2.65, "")
-ax.text(0.2, 5.3, "Arkitektur: mønster 1b (frontend-only med egne statiske skyfiler)", fontsize=11, color=TEKST, va="top")
-ax.text(0.2, 0.1, "Ingen hemmeligheter i nettleseren (NOBIL-nøkkelen bare i GitHub Actions), ingen skriving fra brukeren, åpne data. PDF ligger ved som reserve.",
+if TITLER: ax.text(0.2, 5.3, "Arkitektur: mønster 1b (frontend-only med egne statiske skyfiler)", fontsize=11, color=TEKST, va="top")
+if TITLER: ax.text(0.2, 0.1, "Ingen hemmeligheter i nettleseren (NOBIL-nøkkelen bare i GitHub Actions), ingen skriving fra brukeren, åpne data. PDF ligger ved som reserve.",
         fontsize=8, color="#555")
 fig.savefig(UT / "skisse_arkitektur.png", dpi=200, bbox_inches="tight"); plt.close(fig)
 
@@ -80,8 +81,8 @@ for i, (nr, t) in enumerate(steg):
     boks(ax, x, 1.3, 1.38, 1.3, nr, t, aksent=(nr == "03 + 05"))
     if i:
         pil(ax, x - 0.28, 1.95, x - 0.02, 1.95)
-ax.text(0.2, 3.5, "Flyt: fra rådata til resultat (uv run skript/…)", fontsize=11, color=TEKST, va="top")
-ax.text(0.2, 0.9, "Kontrollpunkter underveis: antall objekter og km etter henting · andel av nettet som henger sammen (99,8 %) · "
+if TITLER: ax.text(0.2, 3.5, "Flyt: fra rådata til resultat (uv run skript/…)", fontsize=11, color=TEKST, va="top")
+if TITLER: ax.text(0.2, 0.9, "Kontrollpunkter underveis: antall objekter og km etter henting · andel av nettet som henger sammen (99,8 %) · "
         "plasser koblet til vegnettet (63/63)\n· km i hull lik i Python og DuckDB (1 155 km, også i Colab) · kjøretider mot Google (+8 %, docs/kontroll_kjoretid.md)"
         " · resultatet mot anslagene (docs/ANSLAG.md)",
         fontsize=8, color="#555", va="top")
