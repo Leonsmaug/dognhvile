@@ -62,3 +62,9 @@ body.skjult #panel { display: none; }
   background: var(--bg); color: var(--tekst); cursor: pointer; }
 .lenker { margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 13px; }
 @media (max-width: 640px) { #vis { top: auto; bottom: 12px; } }
+details h3 { font-size: 12px; margin: 10px 0 2px; color: var(--tekst); font-weight: 600; }
+details .flyt { margin: 2px 0 6px; padding-left: 18px; }
+details .flyt li { margin: 1px 0; }
+details table.valg { border-collapse: collapse; width: 100%; font-size: 12px; margin: 2px 0 4px; }
+details table.valg th, details table.valg td { text-align: left; padding: 2px 6px 2px 0; border-bottom: 1px solid var(--kant); vertical-align: top; }
+details table.valg th { font-weight: 600; color: var(--tekst); }
