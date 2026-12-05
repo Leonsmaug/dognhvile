@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["matplotlib>=3.8"]
+# dependencies = ["matplotlib>=3.8", "pillow"]
 # ///
 """
 Utkast til tre skisser for punkt 4 (løsningsskisse): konsept, arkitektur og flyt.
@@ -9,6 +9,7 @@ Tegnet med matplotlib, så teksten er lett å endre her. Skriver ut/skisse_*.png
 from pathlib import Path
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
+from PIL import Image, ImageChops
 
 UT = Path(__file__).resolve().parent.parent / "ut"
 TEKST, KANT, FYLL, AKSENT, AKSENT_FYLL = "#222222", "#888888", "#f4f4f4", "#1b64be", "#e3effc"
@@ -27,6 +28,16 @@ def pil(ax, x1, y1, x2, y2, tekst=""):
     ax.annotate("", (x2, y2), (x1, y1), arrowprops=dict(arrowstyle="-|>", color=KANT, lw=1.3))
     if tekst:
         ax.text((x1 + x2) / 2, (y1 + y2) / 2 + 0.12, tekst, ha="center", fontsize=7.5, color="#555")
+
+
+def lagre(fig, navn):
+    """Lagrer og klipper bort hvit kant (tittel og tekst står i figurteksten i rapporten)."""
+    fig.savefig(UT / navn, dpi=200, bbox_inches="tight"); plt.close(fig)
+    im = Image.open(UT / navn).convert("RGB")
+    boks_ = ImageChops.difference(im, Image.new("RGB", im.size, "white")).getbbox()
+    if boks_:
+        m = 30
+        im.crop((max(boks_[0] - m, 0), max(boks_[1] - m, 0), min(boks_[2] + m, im.width), min(boks_[3] + m, im.height))).save(UT / navn)
 
 
 def lerret(b, h):
@@ -50,7 +61,7 @@ for i, (t, s) in enumerate(bokser):
         pil(ax, 0.2 + i * 2.35 - 0.33, 1.25, 0.2 + i * 2.35 - 0.02, 1.25)
 TITLER = False  # Tittel og kilde står som figurtekst i rapporten, ikke i bildet.
 if TITLER: ax.text(0.2, 2.8, "Konseptskisse: fra behov til beslutning", fontsize=11, color=TEKST, va="top")
-fig.savefig(UT / "skisse_konsept.png", dpi=200, bbox_inches="tight"); plt.close(fig)
+lagre(fig, "skisse_konsept.png")
 
 # 2 Arkitektur: kilder -> prosessering -> filer -> statisk kart (mønster 1b)
 fig, ax = lerret(12, 5.4)
@@ -69,7 +80,7 @@ pil(ax, 10.8, 2.85, 10.8, 2.65, "")
 if TITLER: ax.text(0.2, 5.3, "Arkitektur: mønster 1b (frontend-only med egne statiske skyfiler)", fontsize=11, color=TEKST, va="top")
 if TITLER: ax.text(0.2, 0.1, "Ingen hemmeligheter i nettleseren (NOBIL-nøkkelen bare i GitHub Actions), ingen skriving fra brukeren, åpne data. PDF ligger ved som reserve.",
         fontsize=8, color="#555")
-fig.savefig(UT / "skisse_arkitektur.png", dpi=200, bbox_inches="tight"); plt.close(fig)
+lagre(fig, "skisse_arkitektur.png")
 
 # 3 Flyt: skriptene
 fig, ax = lerret(13.2, 3.6)
@@ -86,5 +97,5 @@ if TITLER: ax.text(0.2, 0.9, "Kontrollpunkter underveis: antall objekter og km e
         "plasser koblet til vegnettet (63/63)\n· km i hull lik i Python og DuckDB (1 155 km, også i Colab) · kjøretider mot Google (+8 %, docs/kontroll_kjoretid.md)"
         " · resultatet mot anslagene (docs/ANSLAG.md)",
         fontsize=8, color="#555", va="top")
-fig.savefig(UT / "skisse_flyt.png", dpi=200, bbox_inches="tight"); plt.close(fig)
+lagre(fig, "skisse_flyt.png")
 print("ok")

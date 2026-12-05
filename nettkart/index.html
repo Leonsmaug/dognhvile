@@ -52,6 +52,30 @@
 
   <details>
     <summary>Metode og kilder</summary>
+    <h3>Gangen i analysen</h3>
+    <ol class="flyt">
+      <li><b>Spørsmål:</b> hvor er det mer enn 2,5 t kjøretid mellom døgnhvileplasser (V136 kap. 4.1)?</li>
+      <li><b>Data:</b> NVDB (vegnett, fartsgrense, trafikk, 63 døgnhvileplasser, rasteplasser).</li>
+      <li><b>Analyse:</b> kjøretid for vogntog langs vegen, hull og forslag til nye plasser.</li>
+      <li><b>Kontroll:</b> datakvalitet, kjøretid mot Google og kontroll med et annet verktøy.</li>
+      <li><b>Formidling:</b> dette kartet.</li>
+    </ol>
+    <h3>Valgene som styrer svaret</h3>
+    <table class="valg">
+      <tr><th>Variant</th><th>Plass i nabolandet</th><th>Terskel</th><th>Andel i hull</th></tr>
+      <tr><td>Hovedvariant</td><td>ja</td><td>2,5 t</td><td>10,6 %</td></tr>
+      <tr><td>Uten nabolandet</td><td>nei</td><td>2,5 t</td><td>17,5 %</td></tr>
+      <tr><td>Etter tungtrafikk</td><td>ja</td><td>1 / 2,5 / 3,5 t</td><td>9,1 %</td></tr>
+    </table>
+    <p>Målt i luftlinje ville 2,9 % vært i hull, langs vegen i km 13,2 %.</p>
+    <h3>Kontroller</h3>
+    <ul class="flyt">
+      <li>Kjøretid mot Google Maps på seks strekninger: modellen er ca. 8 % tregere. Vinterstengte veger er ikke med.</li>
+      <li>Datakvalitet (ISO 19157): én dobbeltregistrering i NVDB (E39 Sokn). Overture kjenner bare 7 av 63 plasser.
+        Python og DuckDB gir samme km i hull (<a href="https://colab.research.google.com/github/Leonsmaug/dognhvile/blob/main/notebooks/kontroll_colab.ipynb" target="_blank" rel="noopener">kjør selv i Colab</a>).</li>
+      <li>KI-test: uten kilder svarte språkmodellen med km i stedet for timer; med fagkilde riktig (2,5 t).</li>
+    </ul>
+    <h3>Detaljer</h3>
     <p>Kjøretid for vogntog = lengde / (faktor × fartsgrense, høyst 80 km/t). Ferjer teller 0 kjøretid.
       Dijkstra fra alle døgnhvileplassene samtidig; et punkt er i hull når det er mer enn 1,25 t til nærmeste plass.
       Forslag: grådig valg som fjerner mest hull, først blant hovedrasteplasser dimensjonert for tungbil.
@@ -62,7 +86,9 @@
       hovednett avledet fra Prop. 71 LS (2025–2026).</p>
     <p>Data: NVDB API Les v4 (Statens vegvesen, NLOD 2.0), bakgrunnskart © Kartverket. Vegnettet leses som
       FlatGeobuf med HTTP range requests (bare utsnittet hentes).</p>
-    <p>Prototype i IS-930 (UiA), høst 2026. Ikke et offisielt kart fra Statens vegvesen.</p>
+    <p><b>Ikke bygget:</b> trinn 2 (finnes det areal ved forslagene?) og trinn 3 (er det nok kraft i nettet for lading?).</p>
+    <p>Kode og data: <a href="https://github.com/Leonsmaug/dognhvile" target="_blank" rel="noopener">github.com/Leonsmaug/dognhvile</a>.
+      Prototype i IS-930 (UiA), høst 2026. Ikke et offisielt kart fra Statens vegvesen eller Nye Veier.</p>
   </details>
 </aside>
 <button id="vis" type="button" aria-label="Vis panelet" hidden>☰ Døgnhvileplasser</button>
