@@ -6,6 +6,12 @@ døgnhvileplasser lengre enn håndbok V136 anbefaler, og hvor bør nye plasser l
 Krav: Statens vegvesen, håndbok V136 *Døgnhvileplasser for tungtransporten* (2014), kap. 4.1:
 avstanden bør ikke være over 2½ times kjøretid (opp mot 3–3,5 t ved lite trafikk, ned mot 1 t ved stor trafikk).
 
+**Prototype (nettkart):** https://dognhvile.leonsmaug.workers.dev ·
+**Kontroll i Colab:** se under · **Versjon ved levering 6.12.2026:** commit `8cff1b9` og senere ryddecommit på `main`.
+
+Hovedresultat (hovedvariant): 10,6 % av 10 911 km E- og riksveg ligger i hull (1 155 km). 21 nye plasser
+(14 på eksisterende hovedrasteplasser) tetter nesten alt (6,4 km igjen), gitt modellens forutsetninger.
+
 ## Kontroller resultatene selv i Colab
 
 [![Åpne i Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Leonsmaug/dognhvile/blob/main/notebooks/kontroll_colab.ipynb)

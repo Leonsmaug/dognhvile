@@ -79,10 +79,10 @@ Uten skill: 15 plasser oppgitt, 12 riktige; spm. 3 «150–200 km». Med skill: 
 ### Oppsett
 | Runde | Konto / modell | Nettsøk | Skill |
 |---|---|---|---|
-| A | Claude på jobb (Cowork, organisasjonsinstruksjoner) [sjekk modell] | av (prøvde NVDB, sperret) | [sjekk] |
+| A | Claude på jobb (Cowork, organisasjonsinstruksjoner) (modell ikke notert) | av (prøvde NVDB, sperret) | ikke notert |
 | B | Privat claude.ai, Opus 5.5, inkognito | **på** (søkte selv) | nei |
 | C | Privat claude.ai, Opus 5.5, inkognito | av | nei |
-| D | Privat claude.ai, Opus 5.5, inkognito | **på** (søkte selv) | ja, samlet md-fil vedlagt [sjekk] |
+| D | Privat claude.ai, Opus 5.5, inkognito | **på** (søkte selv) | ja, samlet md-fil vedlagt |
 | E | Privat claude.ai, Opus 5.5, inkognito | av («Ikke søk på nettet …» i meldingen) | ja, samlet md-fil vedlagt |
 
 Skillen ble lagt ved som fil (`sideanlegg-tungbil-samlet.md`), ikke installert. Da ser modellen alltid innholdet;

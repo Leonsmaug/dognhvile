@@ -1,7 +1,7 @@
 # Kontroll av kjøretidsmodellen (grill-me Q12)
 
 Modellen regner vogntogtid som lengde / (faktor × min(fartsgrense, 80 km/t)), med faktor 0,7–0,95 etter fartsgrense
-(kalibrert mot personbil i Norge krympet, ±8 %). Den er **ikke** kontrollert for vogntog. Denne tabellen fyller du ut selv.
+(kalibrert mot personbil i Norge krympet, ±8 %). Den er **ikke** kontrollert for vogntog. Tabellen under er fylt ut av Ole 1.12.2026.
 
 **Slik gjør du det:** søk opp strekningen mellom de to plassene i Google Maps (eller ORS, profil «driving-hgv» hvis du har nøkkel).
 Noter km og tid for bil. Google har ingen lastebilmodus, så forvent at modellen er **langsommere** enn Google (vogntog maks 80 km/t).
@@ -27,7 +27,7 @@ En systematisk feil på 10 % flytter terskelen fra 2,5 t til ca. 2,25 eller 2,75
 - **Nr. 1–4 (ren veg, ingen ferje):** modellen er 2–12 % tregere enn Google, i snitt ca. +8 %. Avviket går samme vei
   hver gang, som ventet: modellen regner vogntog med høyst 80 km/t, Google regner personbil.
 - **Nr. 5 (ferje Vestnes–Molde):** Google er tregere fordi den regner med overfart og ventetid. Modellen setter
-  ferjer til 0 kjøretid med vilje, fordi sjåføren kan ta pause om bord. Trekker man fra overfarten (ca. 35 min, [sjekk]),
+  ferjer til 0 kjøretid med vilje, fordi sjåføren kan ta pause om bord. Trekker man fra overfarten (ca. 35 min, ikke kontrollert),
   blir modellen igjen tregere enn Google, omtrent +15–20 %.
 - **Nr. 6:** Google valgte Fv. 51/E16 via Fagernes fordi Rv. 52 Hemsedalsfjellet var stengt. Modellen kjører Rv. 52
   og vet ikke om vinterstengte fjelloverganger. Det betyr at hull kan være **større om vinteren** enn kartet viser.
